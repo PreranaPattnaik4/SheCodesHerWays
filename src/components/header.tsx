@@ -9,6 +9,7 @@ import JoinCommunityDialog from './community/join-community-dialog';
 
 const navLinks = [
   { href: '/', label: 'Home' },
+  { href: '/member', label: 'Become a Member' },
   { href: '/sangini-udaan', label: 'Our Program' },
   { href: '/knowledge-hub', label: 'Knowledge Hub' },
   { href: '/ai-coaching', label: 'AI Coaching' },
@@ -40,9 +41,11 @@ export default function Header() {
           </nav>
           <div className="flex items-center gap-4">
             <div className="hidden md:block">
-              <Button onClick={() => setCommunityOpen(true)} className="rounded-full shadow-md">
-                <Users className="mr-2 h-4 w-4" />
-                Join Community
+              <Button asChild className="rounded-full shadow-md bg-gradient-to-r from-purple-700 to-indigo-700 hover:from-purple-800 hover:to-indigo-800 text-white font-bold">
+                <Link href="/member">
+                  <Users className="mr-2 h-4 w-4" />
+                  Become a Member
+                </Link>
               </Button>
             </div>
             
