@@ -1,0 +1,8 @@
+{
+  "name": "SheCodesHerWay",
+  "description": "Women-led digital empowerment platform for learning, leadership, and mentorship",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
