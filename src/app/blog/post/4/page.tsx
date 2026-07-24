@@ -16,7 +16,7 @@ const post = {
     id: '4',
     title: `${brand.name}: Where Women Build Their Path, Lead Their Way, and Leave Their Mark`,
     author: 'Prerana K.',
-    authorAvatar: 'https://i.postimg.cc/HkLGWcM4/1718292767884.jpg',
+    authorAvatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
     date: 'August 1, 2024',
     image: PlaceHolderImages.find((p) => p.id === 'hero-background'),
 };

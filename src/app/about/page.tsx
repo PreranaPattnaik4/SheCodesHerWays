@@ -149,7 +149,7 @@ export default function AboutPage() {
                                     <div className="flex items-center justify-center">
                                         <div className="relative w-[32rem] h-[32rem]">
                                             <Image
-                                                src="https://i.postimg.cc/VLnm9Pvt/Generated_Image_November_05_2025_8_01AM_Copy.png"
+                                                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
                                                 alt={`${brand.name} logo`}
                                                 fill
                                                 className="object-contain"
@@ -239,7 +239,7 @@ export default function AboutPage() {
                                 
                                     <div className="absolute top-0 left-0 w-4/5 h-4/5 rounded-lg overflow-hidden shadow-2xl">
                                     <Image
-                                        src="https://i.postimg.cc/sXLGCQ8M/my-photo.png"
+                                        src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
                                         alt={`Founder of ${brand.name}`}
                                         fill
                                         className="object-cover"
@@ -296,7 +296,7 @@ export default function AboutPage() {
                                     <CardContent className="p-0">
                                         <div className="relative aspect-square w-full">
                                             <Image
-                                                src="https://i.postimg.cc/VLnm9Pvt/Generated_Image_November_05_2025_8_01AM_Copy.png"
+                                                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
                                                 alt={`${brand.name} inspirational image`}
                                                 fill
                                                 className="object-contain"

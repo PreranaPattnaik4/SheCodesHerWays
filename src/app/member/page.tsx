@@ -3,6 +3,7 @@
 import React, { useState, useRef } from 'react';
 import Header from '@/components/header';
 import Footer from '@/components/footer';
+import MemberHero from '@/components/member/member-hero';
 import LogoIcon from '@/components/logo-icon';
 import { brand } from '@/lib/brand';
 import { Button } from '@/components/ui/button';
@@ -168,64 +169,26 @@ Join the community and grow with us!
       <Header />
 
       <main className="flex-1">
-        {/* HERO SECTION */}
-        <section className="relative overflow-hidden bg-gradient-to-b from-primary/10 via-secondary/40 to-background border-b border-primary/10 py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/15 via-transparent to-transparent -z-10"></div>
-          
-          <div className="container mx-auto max-w-5xl text-center">
-            <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 border border-primary/20 px-4 py-1.5 text-sm font-semibold text-primary mb-6 backdrop-blur-sm">
-              <Sparkles className="h-4 w-4 text-primary" /> Official SheCodesHerWays Membership
-            </div>
-            
-            <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-foreground mb-3">
-              Become a Member
-            </h1>
-            <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-6">
-              Join SheCodesHerWays
-            </h2>
-
-            <p className="text-xl sm:text-2xl font-semibold text-foreground/90 max-w-3xl mx-auto mb-6 leading-relaxed">
-              Empowering women to learn, build, lead, and thrive through technology, AI, innovation, and entrepreneurship.
-            </p>
-
-            <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed mb-6">
-              Become part of a growing global community where women connect, learn new skills, collaborate on projects, find mentors, share opportunities, and build impactful careers in technology.
-            </p>
-
-            <p className="text-base sm:text-lg font-medium text-primary/90 max-w-3xl mx-auto leading-relaxed mb-10 italic">
-              Whether you&apos;re a student, beginner, professional, researcher, founder, or simply passionate about technology—you belong here.
-            </p>
-
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Button
-                onClick={handleJoinClick}
-                size="lg"
-                className="w-full sm:w-auto text-lg px-8 py-6 rounded-full bg-primary hover:bg-primary/90 text-primary-foreground font-bold shadow-lg hover:shadow-xl transition-all duration-200"
-              >
-                💜 Join as a Member
-              </Button>
-            </div>
-          </div>
-        </section>
+        {/* NEW PREMIUM HERO SECTION */}
+        <MemberHero
+          onJoinClick={handleJoinClick}
+          onLearnMoreClick={handleCreateCardClick}
+        />
 
         {/* MAIN CONTAINER WITH MATCHED CARD DESIGN */}
         <div className="container mx-auto px-4 py-12 sm:px-6 lg:px-8 max-w-7xl">
-          {/* WHY JOIN SHECODESHERWAYS? */}
+          {/* MORE DETAILED MEMBER BENEFITS */}
           <section className="py-8">
             <div className="text-center max-w-3xl mx-auto mb-12">
               <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground mb-4">
-                Why Join SheCodesHerWays?
+                Full Member Track & Perks
               </h2>
               <p className="text-lg text-muted-foreground">
-                As a member, you&apos;ll gain access to a supportive community designed to help women grow personally and professionally.
+                In addition to core community benefits, explore all the exclusive perks included with your membership.
               </p>
             </div>
 
             <div className="mb-12">
-              <h3 className="text-2xl font-bold text-primary mb-8 text-center font-headline">
-                Member Benefits
-              </h3>
-
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {benefits.map((benefit, index) => (
                   <Card key={index} className="border-primary/20 bg-card hover:border-primary/50 transition-all duration-200 hover:shadow-md flex flex-col justify-between">

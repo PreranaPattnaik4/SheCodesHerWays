@@ -109,7 +109,7 @@ export default function SanginiUdaanPage() {
                                 
                                     <div className="absolute top-0 left-0 w-4/5 h-4/5 rounded-lg overflow-hidden shadow-2xl">
                                     <Image
-                                        src="https://i.postimg.cc/1tVR2cbZ/Sangini-Udaan-students-post.png"
+                                        src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
                                         alt="A group of Sangini Udaan students"
                                         fill
                                         className="object-cover"

@@ -39,7 +39,7 @@ export default function ImpactEcosystemPage() {
             <main className="flex-1">
                 <section className="relative bg-secondary py-16 md:py-24">
                     <Image
-                        src="https://i.postimg.cc/SNChpq4n/Brown-Neutral-Minimalist-Free-Download-Mockup-Banner.png"
+                        src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
                         alt="Impact and Ecosystem banner"
                         fill
                         className="object-cover opacity-20"

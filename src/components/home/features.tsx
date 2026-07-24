@@ -62,7 +62,7 @@ const features = [
     id: 'empowerfly-assistant',
     title: 'Chat with EmpowerFly Assistant',
     image: {
-        imageUrl: "https://i.postimg.cc/DzBLMHBS/man-using-laptop-with-chatbot-interface-(1).jpg",
+        imageUrl: "https://images.unsplash.com/photo-1531482615713-2afd69097998?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
         description: "A person interacting with a chatbot on a laptop.",
         imageHint: "human chatbot",
     },
@@ -120,7 +120,7 @@ const features = [
     id: 'our-program',
     title: 'Our Program',
     image: {
-        imageUrl: "https://i.postimg.cc/1tVR2cbZ/Sangini_Udaan_students_post.png",
+        imageUrl: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
         description: "A group of Sangini Udaan students.",
         imageHint: "women students",
     },
@@ -134,7 +134,7 @@ const features = [
     id: 'our-blogs',
     title: 'Our Blogs',
     image: {
-        imageUrl: "https://i.postimg.cc/1RqPqqfF/Banners3.png",
+        imageUrl: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
         description: "From Prompt to Prototype",
         imageHint: "startup journey",
     },
@@ -148,7 +148,7 @@ const features = [
     id: 'resources',
     title: 'Resources',
     image: {
-        imageUrl: "https://i.postimg.cc/y8v0QW11/download.jpg",
+        imageUrl: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
         description: "A collection of resources.",
         imageHint: "resources library",
     },

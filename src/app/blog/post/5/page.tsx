@@ -15,10 +15,10 @@ const post = {
     id: '5',
     title: '𝐌𝐲 𝐆𝐨𝐨𝐠𝐥𝐞 𝐒𝐭𝐚𝐫𝐭𝐮𝐩 𝐒𝐜𝐡𝐨𝐨𝐥: 𝐏𝐫𝐨𝐦𝐩𝐭 𝐭𝐨 𝐏𝐫𝐨𝐭𝐨𝐭𝐲𝐩𝐞 𝐉𝐨𝐮𝐫𝐧𝐞𝐲!',
     author: 'Prerana K.',
-    authorAvatar: 'https://i.postimg.cc/HkLGWcM4/1718292767884.jpg',
+    authorAvatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
     date: 'August 5, 2024',
     image: {
-        imageUrl: "https://i.postimg.cc/1RqPqqfF/Banners3.png",
+        imageUrl: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
         description: "From Prompt to Prototype",
         imageHint: "startup journey",
     },

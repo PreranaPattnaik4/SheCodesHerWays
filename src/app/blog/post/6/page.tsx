@@ -16,10 +16,10 @@ const post = {
     id: '6',
     title: 'Next-Gen Creativity: Trending AI Tools for Images, Infographics & Video in 2025',
     author: 'Prerana K.',
-    authorAvatar: 'https://i.postimg.cc/HkLGWcM4/1718292767884.jpg',
+    authorAvatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
     date: 'August 6, 2024',
     image: {
-        imageUrl: "https://i.postimg.cc/3wc105jw/Whats-App-Image-2025-12-02-at-3-55-38-PM.jpg",
+        imageUrl: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
         description: "AI tools banner",
         imageHint: "AI tools",
     },

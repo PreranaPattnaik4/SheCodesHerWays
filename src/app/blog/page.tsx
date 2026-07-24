@@ -18,7 +18,7 @@ const blogPosts = [
     date: 'August 5, 2024',
     excerpt: 'Every startup begins with an idea. Mine began with a prompt. This blog is a reflection of my startup-building journey — how I moved from thinking about ideas to actually prototyping and shipping them...',
     image: {
-        imageUrl: "https://i.postimg.cc/1RqPqqfF/Banners3.png",
+        imageUrl: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
         description: "From Prompt to Prototype",
         imageHint: "startup journey",
     },
@@ -58,7 +58,7 @@ const blogPosts = [
     date: 'August 6, 2024',
     excerpt: 'The digital content landscape is evolving faster than ever. AI no longer just writes text — it generates stunning visuals, infographics, and cinematic videos...',
     image: {
-        imageUrl: "https://i.postimg.cc/3wc105jw/Whats-App-Image-2025-12-02-at-3-55-38-PM.jpg",
+        imageUrl: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
         description: "AI tools banner",
         imageHint: "AI tools",
     },

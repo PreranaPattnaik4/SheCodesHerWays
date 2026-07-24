@@ -274,7 +274,7 @@ export default function Home() {
                   <Card className="shadow-lg overflow-hidden h-full">
                       <div className="relative h-80 w-full">
                           <Image 
-                              src="https://i.postimg.cc/SNChpq4n/Brown_Neutral_Minimalist_Free_Download_Mockup_Banner.png" 
+                              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" 
                               alt="Impact and Ecosystem banner" 
                               fill
                               className="object-cover"

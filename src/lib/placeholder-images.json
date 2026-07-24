@@ -9,7 +9,7 @@
     {
       "id": "founder-portrait",
       "description": "A professional and friendly portrait of the founder, Prerana Kailash Pattnaik.",
-      "imageUrl": "https://i.postimg.cc/HkLGWcM4/1718292767884.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
       "imageHint": "woman portrait"
     },
     {
@@ -147,7 +147,7 @@
     {
       "id": "feature-palai",
       "description": "A woman interacting with a futuristic chatbot interface on a transparent screen.",
-      "imageUrl": "https://i.postimg.cc/DzBLMHBS/man-using-laptop-with-chatbot-interface-(1).jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1531482615713-2afd69097998?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
       "imageHint": "human chatbot"
     },
     {
@@ -236,25 +236,25 @@
     },
     {
       "id": "inclusive-approach-1",
-      "imageUrl": "https://i.postimg.cc/mkpGvRhK/unnamed-(1).jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
       "description": "A diverse group of people collaborating in a meeting.",
       "imageHint": "diverse team"
     },
     {
       "id": "inclusive-approach-2",
-      "imageUrl": "https://i.postimg.cc/GhrjTY7D/front-view-young-colleagues-smiling.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
       "description": "A young woman smiling, representing program participants.",
       "imageHint": "woman smiling"
     },
     {
       "id": "inclusive-approach-3",
-      "imageUrl": "https://i.postimg.cc/B6H9nyNp/industrial-designers-working-3d-model.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
       "description": "People collaborating on a project, symbolizing hackathons and events.",
       "imageHint": "community event"
     },
     {
       "id": "inclusive-approach-4",
-      "imageUrl": "https://i.postimg.cc/R0Zjwhd0/a90169a1-9831-407f-97c9-0e270dcca46f.png",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
       "description": "Early core contributors working together.",
       "imageHint": "team collaboration"
     }
