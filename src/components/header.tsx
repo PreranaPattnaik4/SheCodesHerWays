@@ -73,10 +73,17 @@ export default function Header() {
                       </Link>
                     ))}
                   </nav>
-                  <Button onClick={() => { setOpen(false); setCommunityOpen(true); }} size="lg" className="rounded-full mt-4">
-                    <Users className="mr-2 h-5 w-5" />
-                    Join Community
-                  </Button>
+                  <div className="flex flex-col gap-3 w-full max-w-xs mt-4">
+                    <Button asChild variant="outline" size="lg" className="rounded-full font-semibold border-primary/30 hover:bg-primary/10 w-full" onClick={() => setOpen(false)}>
+                      <Link href="/member">
+                        Become a Member
+                      </Link>
+                    </Button>
+                    <Button onClick={() => { setOpen(false); setCommunityOpen(true); }} size="lg" className="rounded-full w-full shadow-md bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
+                      <Users className="mr-2 h-5 w-5" />
+                      Join Community
+                    </Button>
+                  </div>
                 </div>
               </SheetContent>
             </Sheet>
