@@ -87,7 +87,7 @@ export default function MemberHero({ onJoinClick, onLearnMoreClick }: MemberHero
           fill
           priority
           referrerPolicy="no-referrer"
-          className="object-cover object-center opacity-30 sm:opacity-40"
+          className="object-contain object-right opacity-80 sm:opacity-90 transition-opacity duration-300"
         />
         {/* Soft elegant overlay to ensure WCAG contrast and readability */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#FCFAF8] via-[#FCFAF8]/90 to-[#FCFAF8]/75 sm:via-[#FCFAF8]/85 sm:to-[#FCFAF8]/60 backdrop-blur-[1px]" />
