@@ -125,10 +125,10 @@ export default function MemberHero({ onJoinClick, onLearnMoreClick }: MemberHero
             </div>
             <div className="hidden xs:block text-left">
               <span className="text-[10px] sm:text-xs font-bold text-[#1F1F1F] block leading-none">
-                Official Badge
+                Member
               </span>
               <span className="text-[9px] sm:text-[10px] text-[#5C9E7E] font-bold block">
-                SCHW • 2026 Member
+                SCHW Community
               </span>
             </div>
           </motion.div>

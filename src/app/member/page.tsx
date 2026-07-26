@@ -48,7 +48,9 @@ import {
   Calendar,
   UserCheck,
   Award,
-  ArrowRight
+  ArrowRight,
+  AlertTriangle,
+  ShieldAlert
 } from 'lucide-react';
 
 export default function BecomeAMemberPage() {
@@ -273,6 +275,20 @@ Join the community and grow with us!
             </div>
 
             <Card className="border-primary/20 bg-card shadow-xl max-w-3xl mx-auto p-6 sm:p-10 rounded-2xl">
+              
+              {/* IMPORTANT NOTICE AT TOP */}
+              <div className="mb-8 p-4 sm:p-5 rounded-2xl bg-amber-500/10 border-2 border-amber-500/30 text-amber-950 dark:text-amber-100 text-sm font-medium flex items-start gap-3.5 shadow-sm">
+                <ShieldAlert className="h-6 w-6 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
+                <div className="space-y-1">
+                  <span className="font-bold text-xs sm:text-sm uppercase tracking-wider block text-amber-800 dark:text-amber-300">
+                    ⚠️ IMPORTANT NOTICE
+                  </span>
+                  <p className="text-xs sm:text-sm leading-relaxed">
+                    This membership card is solely for community identification and recognition as a member of SheCodesHerWays. <strong className="font-semibold underline underline-offset-2">It is not valid for any money transactions, payments, financial services, or commercial claims.</strong> Any misuse or fraudulent claim is strictly prohibited.
+                  </p>
+                </div>
+              </div>
+
               <div className="space-y-6">
                 <div>
                   <label className="block text-sm font-bold text-foreground mb-2">
@@ -301,18 +317,18 @@ Join the community and grow with us!
                 </div>
               </div>
 
-              {/* OFFICIAL MEMBERSHIP CARD DISPLAY */}
+              {/* MEMBERSHIP CARD DISPLAY */}
               <div className="mt-10 pt-6 border-t border-border">
                 <h3 className="text-center font-bold text-muted-foreground uppercase tracking-wider text-xs mb-6">
-                  Official Membership Card
+                  Membership Card
                 </h3>
 
-                <div className="flex justify-center">
+                <div className="flex flex-col items-center">
                   {/* CARD CONTAINER FOR PNG EXPORT */}
                   <div
                     ref={cardRef}
                     id="official-membership-card"
-                    className="w-full max-w-md aspect-[1.586/1] rounded-2xl bg-gradient-to-br from-slate-900 via-emerald-950 to-slate-950 text-white p-6 sm:p-7 shadow-2xl relative overflow-hidden border border-emerald-500/40 flex flex-col justify-between"
+                    className="w-full max-w-md aspect-[1.586/1] rounded-2xl bg-gradient-to-br from-slate-900 via-emerald-950 to-slate-950 text-white p-5 sm:p-6 shadow-2xl relative overflow-hidden border border-emerald-500/40 flex flex-col justify-between"
                     style={{ printColorAdjust: 'exact' }}
                   >
                     <div className="absolute top-0 right-0 -mt-10 -mr-10 w-40 h-40 bg-emerald-500/20 rounded-full blur-2xl pointer-events-none"></div>
@@ -320,28 +336,28 @@ Join the community and grow with us!
                     <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
 
                     {/* Header Row */}
-                    <div className="relative z-10 flex items-center justify-between border-b border-emerald-500/30 pb-3">
+                    <div className="relative z-10 flex items-center justify-between border-b border-emerald-500/30 pb-2.5">
                       <div className="flex items-center gap-2">
-                        <div className="bg-emerald-500/20 p-2 rounded-xl border border-emerald-400/30">
-                          <LogoIcon className="h-6 w-6 text-emerald-300" />
+                        <div className="bg-emerald-500/20 p-1.5 rounded-xl border border-emerald-400/30">
+                          <LogoIcon className="h-5 w-5 sm:h-6 sm:w-6 text-emerald-300" />
                         </div>
                         <div>
-                          <h4 className="font-headline font-extrabold text-xl tracking-tight text-white leading-none">
+                          <h4 className="font-headline font-extrabold text-lg sm:text-xl tracking-tight text-white leading-none">
                             SheCodesHerWays
                           </h4>
-                          <span className="text-[10px] text-emerald-300 tracking-wider font-semibold uppercase">
+                          <span className="text-[9px] sm:text-[10px] text-emerald-300 tracking-wider font-semibold uppercase">
                             Women in Tech Global Network
                           </span>
                         </div>
                       </div>
                       <Badge className="bg-emerald-500/30 text-emerald-200 border border-emerald-400/40 text-[10px] font-bold tracking-wider px-2.5 py-0.5 rounded-full uppercase">
-                        OFFICIAL MEMBER
+                        MEMBER
                       </Badge>
                     </div>
 
                     {/* Center Name Row */}
-                    <div className="relative z-10 py-2">
-                      <span className="text-[10px] text-emerald-300 uppercase tracking-widest font-semibold block mb-0.5">
+                    <div className="relative z-10 py-1.5">
+                      <span className="text-[9px] sm:text-[10px] text-emerald-300 uppercase tracking-widest font-semibold block mb-0.5">
                         Member Name
                       </span>
                       <h3 className="font-headline font-bold text-2xl sm:text-3xl text-white tracking-wide truncate drop-shadow-md">
@@ -350,26 +366,38 @@ Join the community and grow with us!
                       <p className="text-[10px] sm:text-[11px] text-emerald-200/90 mt-1 font-medium leading-snug">
                         Empowering Women Through
                         <br />
-                        Technology • AI • Innovation
-                        <br />
-                        Leadership • Entrepreneurship
+                        Technology • AI • Innovation • Leadership
                       </p>
                     </div>
 
                     {/* Footer Row */}
-                    <div className="relative z-10 border-t border-emerald-500/30 pt-3 flex items-end justify-between text-[11px]">
+                    <div className="relative z-10 border-t border-emerald-500/30 pt-2 flex items-end justify-between text-[11px]">
                       <div>
-                        <span className="text-emerald-400 text-[9px] uppercase font-semibold block">Member Since</span>
-                        <span className="font-bold text-white text-sm">2026</span>
+                        <span className="text-emerald-400 text-[8px] sm:text-[9px] uppercase font-semibold block">Member Since</span>
+                        <span className="font-bold text-white text-xs sm:text-sm">2026</span>
                       </div>
                       <div className="text-center">
-                        <span className="text-emerald-400 text-[9px] uppercase font-semibold block">Member ID</span>
+                        <span className="text-emerald-400 text-[8px] sm:text-[9px] uppercase font-semibold block">Member ID</span>
                         <span className="font-mono text-emerald-200 text-xs font-semibold">{memberId}</span>
                       </div>
                       <div className="text-right">
                         <span className="font-bold text-emerald-300 text-xs">www.shecodesherways.com</span>
                       </div>
                     </div>
+
+                    {/* CARD NON-FINANCIAL WATERMARK LINE */}
+                    <div className="relative z-10 text-[7.5px] sm:text-[8.5px] text-emerald-300/80 text-center border-t border-emerald-500/20 pt-1 mt-1 font-mono uppercase tracking-tight">
+                      Community Member Card • Not Valid For Any Money Transaction Or Payment
+                    </div>
+                  </div>
+
+                  {/* DISCLAIMER NOTICE BELOW CARD */}
+                  <div className="mt-5 p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/25 text-center text-xs text-amber-900 dark:text-amber-200 max-w-md mx-auto leading-relaxed shadow-xs">
+                    <span className="font-bold text-amber-700 dark:text-amber-300 block mb-1 flex items-center justify-center gap-1.5">
+                      <AlertTriangle className="h-4 w-4 text-amber-600 dark:text-amber-400 inline" />
+                      Community Use Only
+                    </span>
+                    This card will not be used for any kind of money transaction, payment, financial processing, or commercial claims. It is solely and strictly for members of this community.
                   </div>
                 </div>
 
