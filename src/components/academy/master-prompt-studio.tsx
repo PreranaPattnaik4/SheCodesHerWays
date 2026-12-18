@@ -16,7 +16,10 @@ import { Check, Copy, FileCode2, Layers, ListChecks } from 'lucide-react';
 export default function MasterPromptStudio() {
   const { toast } = useToast();
   const [selectedDeptId, setSelectedDeptId] = useState(DEPARTMENTS[0].id);
-  const [customTopic, setCustomTopic] = useState('Computer Fundamentals for Beginners');
+  const [customTopic, setCustomTopic] = useState(
+    DEPARTMENTS[0]?.tutorials[0]?.title ||
+      'Vibe Coding Fundamentals: Building Software With Natural Language'
+  );
   const [audience, setAudience] = useState<'BEGINNER' | 'INTERMEDIATE' | 'ADVANCED'>('BEGINNER');
   const [copied, setCopied] = useState(false);
 
@@ -26,7 +29,10 @@ export default function MasterPromptStudio() {
   );
 
   const populatedPrompt = useMemo(() => {
-    return MASTER_PROMPT_TEMPLATE.replace('[INSERT TOPIC]', customTopic || 'Computer Fundamentals for Beginners')
+    return MASTER_PROMPT_TEMPLATE.replace(
+      '[INSERT TOPIC]',
+      customTopic || 'Vibe Coding Fundamentals: Building Software With Natural Language'
+    )
       .replace('[INSERT DEPARTMENT]', selectedDept.title)
       .replace('[BEGINNER / INTERMEDIATE / ADVANCED]', audience)
       .replace('[LEVEL]', audience.charAt(0) + audience.slice(1).toLowerCase());
@@ -62,15 +68,14 @@ export default function MasterPromptStudio() {
     <section id="curriculum-standards" className="py-16 border-t border-border/60">
       <div className="max-w-3xl mb-12">
         <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-2">
-          Educational Architecture & Production System
+          Practical Builder Architecture & Prompt System
         </p>
         <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground mb-3">
           Consistent Standards, Three Phases & Master Prompt
         </h2>
         <p className="text-lg text-muted-foreground leading-relaxed">
-          Every tutorial follows a 12-section educational standard—never assuming prior technical
-          knowledge, explaining terminology clearly, and moving learners from concepts to real-world
-          application.
+          Every module prioritizes practical execution and real deliverables—moving learners cleanly
+          across tech, AI, design, freelancing, communication, startups, finance, and leadership.
         </p>
       </div>
 
@@ -103,13 +108,15 @@ export default function MasterPromptStudio() {
           <div className="flex items-center gap-2 mb-5">
             <Layers className="h-5 w-5 text-primary" />
             <h3 className="font-headline text-xl font-bold text-foreground">
-              Three-Phase Academy Rollout
+              Four-Phase Academy Architecture
             </h3>
           </div>
           <div className="divide-y divide-border">
             {ACADEMY_PHASES.map((p) => (
               <div key={p.phase} className="py-4 first:pt-0 last:pb-0">
-                <h4 className="font-bold text-base text-foreground">{p.phase}</h4>
+                <h4 className="font-bold text-base text-foreground">
+                  {p.phase} · <span className="font-medium text-primary">{p.subtitle}</span>
+                </h4>
                 <p className="text-base text-muted-foreground mt-1 leading-relaxed">{p.focus}</p>
                 <p className="text-sm text-primary/90 mt-2 font-medium">
                   {p.departments.join(' · ')}

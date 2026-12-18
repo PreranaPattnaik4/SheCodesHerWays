@@ -81,14 +81,15 @@ export default function KnowledgeHubPage() {
           <div className="rounded-2xl border border-primary/25 bg-white p-6 sm:p-8 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div className="max-w-2xl space-y-1.5">
               <p className="text-xs font-semibold uppercase tracking-widest text-primary">
-                Structured Curriculum · 12 Departments · 192 Tutorials
+                10 Outcome-Aligned Departments · 182 Practical Tutorials
               </p>
               <h2 className="font-headline text-2xl sm:text-3xl font-bold text-foreground">
                 SheCodesHerWay Learning Academy
               </h2>
               <p className="text-base sm:text-lg leading-relaxed text-muted-foreground">
-                Explore step-by-step courses across digital literacy, AI, coding, career readiness,
-                entrepreneurship, and real-brand case studies (Bella Cult, Carmen & Essénora).
+                A structured journey from learning to employment, entrepreneurship and leadership—spanning
+                Communication, AI, Design, Career Readiness, Freelancing, Startups, Branding,
+                App &amp; Product Building, Finance, and Global Scaling.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3 shrink-0">
@@ -99,7 +100,7 @@ export default function KnowledgeHubPage() {
                 </Link>
               </Button>
               <Button asChild variant="outline" className="rounded-full">
-                <Link href="/learning-academy#real-brands">Real-Brand Case Studies</Link>
+                <Link href="/entrepreneur-path">Explore Entrepreneur Path</Link>
               </Button>
             </div>
           </div>

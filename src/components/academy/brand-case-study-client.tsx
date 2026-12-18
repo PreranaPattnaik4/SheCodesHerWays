@@ -18,16 +18,16 @@ const BRAND_IMAGES: Record<string, typeof bellaCultImg> = {
 };
 
 const RELATED_TUTORIAL_IDS: Record<string, string[]> = {
-  'bella-cult': ['CREATIVE02', 'CREATIVE09', 'BRAND02', 'BRAND10'],
-  carmen: ['START04', 'BRAND07', 'FIN11', 'BRAND18'],
-  essenora: ['START04', 'BRAND04', 'BRAND07', 'FIN11'],
+  'bella-cult': ['CRE04', 'DES01', 'CRE03', 'MKT05'],
+  carmen: ['PROD09', 'PROD11', 'FIN06', 'MKT15'],
+  essenora: ['PROD10', 'PROD12', 'MKT03', 'MKT16'],
 };
 
 export default function BrandCaseStudyClient({ brandItem }: { brandItem: RealBrandItem }) {
   const [checkedSteps, setCheckedSteps] = useState<Record<number, boolean>>({});
   const heroImg = BRAND_IMAGES[brandItem.id];
   const otherBrands = REAL_BRANDS.filter((b) => b.id !== brandItem.id);
-  const relatedTutorials = (RELATED_TUTORIAL_IDS[brandItem.id] || ['START01', 'BRAND02', 'CREATIVE02', 'FIN11'])
+  const relatedTutorials = (RELATED_TUTORIAL_IDS[brandItem.id] || ['TECH01', 'TECH03', 'TECH04', 'TECH14'])
     .map((tid) => getTutorialById(tid))
     .filter((entry): entry is NonNullable<ReturnType<typeof getTutorialById>> => entry !== null);
 

@@ -7,7 +7,7 @@ import LearningAcademyClient from '@/components/academy/learning-academy-client'
 export const metadata: Metadata = {
   title: 'Learning Academy | SheCodesHerWay',
   description:
-    'Explore 12 structured learning departments, 192 beginner-friendly tutorials, real-brand case studies (Bella Cult, Carmen, Essénora), and career-ready projects.',
+    'Explore 10 outcome-aligned departments and 182 hands-on tutorials across Career Development, Entrepreneurship, AI & Emerging Tech, Design & Creative Tools, Freelancing, Branding, Prototype Building, Finance, and Leadership.',
 };
 
 export default function LearningAcademyPage() {

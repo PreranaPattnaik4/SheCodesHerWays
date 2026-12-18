@@ -25,6 +25,7 @@ export default function Footer() {
             <p className="font-semibold">Quick Links</p>
             <nav className="mt-4 grid grid-cols-2 gap-2 text-sm text-secondary-foreground/80">
               <Link href="/learning-academy" className="transition-colors hover:text-primary">Learning Academy</Link>
+              <Link href="/entrepreneur-path" className="transition-colors hover:text-primary">Entrepreneur Path</Link>
               <Link href="/about" className="transition-colors hover:text-primary">About Us</Link>
               <Link href="/sangini-udaan" className="transition-colors hover:text-primary">Our Program</Link>
               <Link href="/impact-ecosystem" className="transition-colors hover:text-primary">Impact & Ecosystem</Link>

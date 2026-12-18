@@ -7,7 +7,7 @@ import LearningAcademyClient from '@/components/academy/learning-academy-client'
 export const metadata: Metadata = {
   title: 'Courses & Learning Academy | SheCodesHerWay',
   description:
-    'Browse 12 departments and 192 beginner-friendly tutorials across careers, AI, programming, freelancing, entrepreneurship, and real-brand case studies.',
+    'Browse 10 outcome-aligned departments and 182 hands-on tutorials covering Career Readiness, Entrepreneurship, AI & Vibe Coding, Design & Creative Tools, Freelancing, Branding, Finance, and Leadership.',
 };
 
 export default function CoursesPage() {

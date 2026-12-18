@@ -1,7 +1,8 @@
 export type AcademyPhase =
   | 'Phase 1 – Foundation'
-  | 'Phase 2 – Practical Skills'
-  | 'Phase 3 – Advanced Learning';
+  | 'Phase 2 – Career & Independent Work'
+  | 'Phase 3 – Entrepreneurship & Business Building'
+  | 'Phase 4 – Advanced Growth';
 
 export type DifficultyLevel = 'Beginner' | 'Intermediate' | 'Advanced';
 
@@ -26,6 +27,7 @@ export interface Department {
   phase: AcademyPhase;
   practicalLabel: 'Practical activities' | 'Practical projects';
   practicalSummary: string;
+  learningOutcomes: string[];
   journeyIds: ('career' | 'business' | 'independent')[];
   tutorials: TutorialItem[];
 }
@@ -63,438 +65,678 @@ export interface RealBrandItem {
   };
 }
 
+export interface FlagshipProgrammeDeliverable {
+  title: string;
+  departmentRef: string;
+  tutorialId: string;
+  summary: string;
+}
+
+export const PRIMARY_OUTCOMES = [
+  {
+    number: '01',
+    id: 'career' as const,
+    title: 'Career Development',
+    summary:
+      'Prepare women to enter organisations, build standout CVs and portfolios, crack interviews, and grow professionally.',
+    departmentNums: 'Departments 01, 02, 03, 04',
+  },
+  {
+    number: '02',
+    id: 'business' as const,
+    title: 'Entrepreneurship',
+    summary:
+      'Help women research ideas, design brands, build AI prototypes and products, and operate sustainable businesses.',
+    departmentNums: 'Departments 02, 06, 07, 08, 09',
+  },
+  {
+    number: '03',
+    id: 'independent' as const,
+    title: 'Independence & Leadership',
+    summary:
+      'Help women earn independently through freelancing and digital services, master money, and lead with confidence.',
+    departmentNums: 'Departments 01, 03, 05, 09, 10',
+  },
+];
+
+export const AI_BUSINESS_BUILDER_PROGRAMME = {
+  eyebrow: 'Signature Flagship Programme',
+  title: 'AI BUSINESS BUILDER',
+  subtitle: 'From Idea to Enterprise',
+  description:
+    'An integrated practical learning programme to help women research, plan, build, launch and grow their own businesses using AI and emerging technologies.',
+  connectedDepartmentsLabel: 'Connects Departments 02, 06, 07, 08, 09 & 10',
+  deliverables: [
+    {
+      title: 'Business opportunity report',
+      departmentRef: 'Dept 02 · AI & Emerging Tech',
+      tutorialId: 'AI15',
+      summary: 'Use AI market scanning to spot high-potential business problems and opportunities.',
+    },
+    {
+      title: 'Market research',
+      departmentRef: 'Dept 06 · Entrepreneurship',
+      tutorialId: 'ENT04',
+      summary: 'Combine customer discovery interviews with AI synthesis to validate real buyer demand.',
+    },
+    {
+      title: 'Business model and business plan',
+      departmentRef: 'Dept 06 · Entrepreneurship',
+      tutorialId: 'ENT07',
+      summary: 'Structure revenue streams, pricing, and lean execution inside a one-page Business Model Canvas.',
+    },
+    {
+      title: 'Brand identity',
+      departmentRef: 'Dept 07 · Branding & Marketing',
+      tutorialId: 'MKT03',
+      summary: 'Craft a distinct name, positioning, visual palette, and voice guide that customers trust.',
+    },
+    {
+      title: 'Product or service concept',
+      departmentRef: 'Dept 08 · Build & Create',
+      tutorialId: 'PROD01',
+      summary: 'Shape your digital tool, physical good, or service offer with clear user specifications.',
+    },
+    {
+      title: 'Website or prototype',
+      departmentRef: 'Dept 08 · Build & Create',
+      tutorialId: 'TECH03',
+      summary: 'Build a working AI-powered web prototype or landing page using vibe coding & no-code tools.',
+    },
+    {
+      title: 'Financial plan',
+      departmentRef: 'Dept 09 · Business Finance',
+      tutorialId: 'FIN06',
+      summary: 'Calculate unit economics, startup budget, margins, and 12-month cash flow clarity.',
+    },
+    {
+      title: 'Marketing strategy',
+      departmentRef: 'Dept 07 · Branding & Marketing',
+      tutorialId: 'MKT20',
+      summary: 'Launch an organic content, SEO, WhatsApp, and e-commerce customer acquisition plan.',
+    },
+    {
+      title: 'Business launch plan',
+      departmentRef: 'Dept 10 · Leadership & Scaling',
+      tutorialId: 'ADV12',
+      summary: 'Assemble SOPs, partnerships, and a 90-day enterprise launch roadmap.',
+    },
+  ] as FlagshipProgrammeDeliverable[],
+};
+
 export const THREE_JOURNEYS: JourneyPath[] = [
   {
     id: 'career',
     number: '01',
-    title: 'Get Ready for a Career',
-    pillarLabel: 'Grow · Careers',
-    subtitle: 'Learn skills, prepare for interviews and become workplace-ready.',
+    title: 'Career Development',
+    pillarLabel: 'Outcome 01 · Jobs & Organisational Growth',
+    subtitle: 'Enter organisations, ace interviews, master AI & design tools, and advance confidently.',
     description:
-      'Build technical and digital confidence from the ground up, craft an ATS-friendly resume and LinkedIn profile, practice mock interviews, and transition smoothly—even after a career break.',
+      'Build workplace confidence, executive communication, ATS-ready CVs, LinkedIn visibility, technical/HR interview readiness, and AI + creative digital skills to thrive inside modern teams.',
     outcomes: [
-      'Master everyday computer & AI productivity tools',
-      'Build a job-ready resume, portfolio & LinkedIn presence',
-      'Prepare for HR, technical, and remote interviews',
-      'Develop workplace communication & leadership presence',
+      'Craft ATS-friendly resumes, LinkedIn profiles, and proof-of-work portfolios',
+      'Master HR, behavioral, aptitude, group discussion & technical interviews',
+      'Build practical AI literacy and Canva/Adobe digital productivity',
+      'Transition smoothly into first jobs, internships, or return-to-work roles',
     ],
     recommendedDepartments: [
-      'digital-literacy',
-      'programming',
-      'ai-tech',
-      'career-development',
-      'personality-development',
+      'personality-communication',
+      'ai-emerging-tech',
+      'design-creative-tools',
+      'career-development-job-readiness',
+      'build-create-products',
+      'advanced-scaling-leadership',
     ],
-    starterTutorialIds: ['DL01', 'CAREER03', 'CAREER09', 'PD01'],
+    starterTutorialIds: ['CAR01', 'CAR02', 'PERS13', 'AI10'],
   },
   {
     id: 'business',
     number: '02',
-    title: 'Build Your Own Business',
-    pillarLabel: 'Build · Businesses',
-    subtitle: 'Learn entrepreneurship, create products and launch startups.',
+    title: 'Entrepreneurship',
+    pillarLabel: 'Outcome 02 · Start & Operate Businesses',
+    subtitle: 'Turn ideas into validated startups, compelling brands, live AI products, and profitable ventures.',
     description:
-      'Turn ideas into real products and brands. Validate markets, design your brand identity, build no-code or AI prototypes, manage startup finances, and learn from real brand journeys.',
+      'Move step-by-step from spotting opportunities and customer validation to Business Model Canvas, brand identity, vibe-coded prototypes, online stores, and sound financial management.',
     outcomes: [
-      'Validate ideas with market & competitor research',
-      'Build MVPs, websites & AI-powered prototypes',
-      'Create brand identity, packaging & e-commerce stores',
-      'Study real brands: Bella Cult, Carmen & Essénora',
+      'Validate customer demand and build lean startup business plans',
+      'Build AI-powered websites, prototypes, and digital/physical products',
+      'Launch cohesive brands, content engines, and online stores',
+      'Manage unit economics, startup budgets, cash flow, and launch strategy',
     ],
     recommendedDepartments: [
-      'entrepreneurship',
-      'branding-marketing',
-      'build-create',
-      'financial-literacy',
+      'entrepreneurship-startups',
+      'branding-marketing-ecommerce',
+      'build-create-products',
+      'financial-literacy-business-finance',
+      'ai-emerging-tech',
+      'advanced-scaling-leadership',
     ],
-    starterTutorialIds: ['START01', 'START04', 'BUILD01', 'BRAND02'],
+    starterTutorialIds: ['ENT01', 'ENT07', 'TECH03', 'MKT01'],
   },
   {
     id: 'independent',
     number: '03',
-    title: 'Become Independent',
-    pillarLabel: 'Learn · Knowledge',
-    subtitle: 'Develop digital skills, freelance, create services and earn independently.',
+    title: 'Independence & Leadership',
+    pillarLabel: 'Outcome 03 · Freelance, Finance & Lead',
+    subtitle: 'Earn independently through remote work & digital services while mastering money and leadership.',
     description:
-      'Package your creative, technical, or consulting skills into freelance services and digital products. Learn pricing, client communication, invoicing, and personal financial planning.',
+      'Achieve lasting financial and professional autonomy by turning design, content, and technical skills into freelance services, pricing profitably, and growing into a capable leader.',
     outcomes: [
-      'Package skills into clear freelance offerings',
-      'Win clients with strong portfolios & proposals',
-      'Create Canva designs, content & digital products',
-      'Manage budgets, savings, invoicing & cash flow',
+      'Deliver client-ready design, content, and digital service packages',
+      'Win international freelance contracts and remote work with strong pitches',
+      'Master personal wealth, taxes, invoicing, and business financial clarity',
+      'Scale teams, win fellowships, and lead with sustainable social impact',
     ],
     recommendedDepartments: [
-      'freelancing',
-      'creative-skills',
-      'financial-literacy',
-      'women-leadership',
+      'freelancing-remote-work',
+      'design-creative-tools',
+      'financial-literacy-business-finance',
+      'personality-communication',
+      'advanced-scaling-leadership',
     ],
-    starterTutorialIds: ['FREE01', 'CREATIVE02', 'FIN01', 'EMPOWER03'],
+    starterTutorialIds: ['FREE01', 'DES01', 'FIN01', 'ADV01'],
   },
 ];
 
 export const DEPARTMENTS: Department[] = [
   {
     number: '01',
-    id: 'digital-literacy',
-    title: 'Digital Literacy & Computer Fundamentals',
-    shortName: 'Digital Literacy',
-    purpose: 'Help beginners become confident using computers and digital tools.',
-    badgeNote: 'Beginner friendly',
+    id: 'personality-communication',
+    title: 'Personality Development & Communication',
+    shortName: 'Personality & Communication',
+    purpose: 'Confidence, communication, professional presence and leadership foundations.',
+    badgeNote: 'Phase 1 · Foundation',
     phase: 'Phase 1 – Foundation',
     practicalLabel: 'Practical activities',
     practicalSummary:
-      'Create a professional document, prepare a spreadsheet, organise digital files and send a professional email.',
-    journeyIds: ['career', 'independent'],
+      '60-second personal elevator pitch, mock STAR behavioral interview practice, vocal & camera confidence drills, assertive workplace boundary scripts, and a 5-minute leadership talk.',
+    learningOutcomes: [
+      'Speak clearly and project calm confidence in meetings, pitches, and interviews.',
+      'Build emotional intelligence, active listening, and assertive communication habits.',
+      'Deliver structured stories, executive presence, and everyday leadership.',
+    ],
+    journeyIds: ['career', 'business', 'independent'],
     tutorials: [
-      { id: 'DL01', title: 'Computer Fundamentals for Beginners', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '60–75 min', isPriorityLaunch: true, priorityRank: 1, whyFirst: 'Supports absolute beginners' },
-      { id: 'DL02', title: 'Understanding Hardware and Software', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'DL03', title: 'Windows Operating System Basics', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'DL04', title: 'Managing Files and Folders', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '40 min' },
-      { id: 'DL05', title: 'Internet and Web Browsing', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'DL06', title: 'Email Writing and Management', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'DL07', title: 'Google Workspace Essentials', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'DL08', title: 'Microsoft Word, Excel and PowerPoint', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '90 min' },
-      { id: 'DL09', title: 'Online Safety and Cybersecurity', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'DL10', title: 'Digital Productivity Tools', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'DL11', title: 'Cloud Storage and File Sharing', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '40 min' },
-      { id: 'DL12', title: 'Essential Digital Skills for the Workplace', departmentId: 'digital-literacy', difficulty: 'Beginner', estimatedTime: '60 min' },
+      { id: 'PERS01', title: 'Self-Awareness, Values & Discovering Your Core Strengths', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '40 min' },
+      { id: 'PERS02', title: 'Building Lasting Self-Confidence & Overcoming Imposter Syndrome', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'PERS03', title: 'Active Listening & Empathetic Communication in Teams', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '40 min' },
+      { id: 'PERS04', title: 'Speaking Clearly & Structuring Your Thoughts Under Pressure', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'PERS05', title: 'Body Language, Eye Contact, Posture & Vocal Modulation', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'PERS06', title: 'Public Speaking & Storytelling Without Stage Anxiety', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'PERS07', title: 'On-Camera Confidence & Leading Effective Virtual Meetings', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '40 min' },
+      { id: 'PERS08', title: 'Professional Emails, Chat Messages & Clear Workplace Writing', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'PERS09', title: 'Emotional Intelligence: Self-Regulation, Resilience & Stress Habits', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'PERS10', title: 'Assertive Communication: Setting Healthy Boundaries Gracefully', departmentId: 'personality-communication', difficulty: 'Intermediate', estimatedTime: '45 min' },
+      { id: 'PERS11', title: 'Personal Branding & Delivering a Memorable 60-Second Elevator Pitch', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'PERS12', title: 'Professional Networking, Mentorship Outreach & LinkedIn Etiquette', departmentId: 'personality-communication', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'PERS13', title: 'Interview Mastery: Answering HR & Behavioral Questions Using STAR', departmentId: 'personality-communication', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'PERS14', title: 'Negotiating Salaries, Promotions & Freelance Rates Confidently', departmentId: 'personality-communication', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'PERS15', title: 'Giving & Receiving Constructive Feedback Without Tension', departmentId: 'personality-communication', difficulty: 'Intermediate', estimatedTime: '45 min' },
+      { id: 'PERS16', title: 'Conflict Resolution & Collaborative Problem-Solving at Work', departmentId: 'personality-communication', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'PERS17', title: 'Executive Presence, Accountability & Everyday Leadership Habits', departmentId: 'personality-communication', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'PERS18', title: 'Capstone: Deliver & Review Your 5-Minute Leadership Presence Talk', departmentId: 'personality-communication', difficulty: 'Intermediate', estimatedTime: '60 min' },
     ],
   },
   {
     number: '02',
-    id: 'programming',
-    title: 'Programming, Technology & Software Development',
-    shortName: 'Programming',
-    purpose: 'Help women enter technology careers and develop software.',
-    phase: 'Phase 2 – Practical Skills',
+    id: 'ai-emerging-tech',
+    title: 'Artificial Intelligence & Emerging Technologies',
+    shortName: 'AI & Emerging Tech',
+    purpose: 'AI literacy, AI assistants, prompt engineering and emerging technologies.',
+    badgeNote: 'Phase 1 · Foundation',
+    phase: 'Phase 1 – Foundation',
     practicalLabel: 'Practical projects',
     practicalSummary:
-      'Personal portfolio website, calculator, task manager, database application and a simple full-stack application.',
-    journeyIds: ['career', 'business'],
+      'Personal prompt playbook, NotebookLM research notebook, automated no-code AI workflow, custom GPT/Gem assistant, and a validated AI micro-product concept.',
+    learningOutcomes: [
+      'Use Gemini, ChatGPT, Claude, and NotebookLM for faster research and daily work.',
+      'Write structured role-and-constraint prompts and verify AI accuracy responsibly.',
+      'Design automated workflows and identify profitable AI business opportunities.',
+    ],
+    journeyIds: ['career', 'business', 'independent'],
     tutorials: [
-      { id: 'TECH01', title: 'Introduction to Programming', departmentId: 'programming', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'TECH02', title: 'HTML for Beginners', departmentId: 'programming', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'TECH03', title: 'CSS and Website Styling', departmentId: 'programming', difficulty: 'Beginner', estimatedTime: '75 min' },
-      { id: 'TECH04', title: 'JavaScript Fundamentals', departmentId: 'programming', difficulty: 'Beginner', estimatedTime: '90 min' },
-      { id: 'TECH05', title: 'Python Programming', departmentId: 'programming', difficulty: 'Beginner', estimatedTime: '90 min' },
-      { id: 'TECH06', title: 'Python Projects for Beginners', departmentId: 'programming', difficulty: 'Intermediate', estimatedTime: '90 min' },
-      { id: 'TECH07', title: 'SQL and Database Fundamentals', departmentId: 'programming', difficulty: 'Beginner', estimatedTime: '75 min' },
-      { id: 'TECH08', title: 'Git and GitHub', departmentId: 'programming', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'TECH09', title: 'Data Structures and Algorithms', departmentId: 'programming', difficulty: 'Intermediate', estimatedTime: '120 min' },
-      { id: 'TECH10', title: 'React.js Fundamentals', departmentId: 'programming', difficulty: 'Intermediate', estimatedTime: '90 min' },
-      { id: 'TECH11', title: 'API Development and Integration', departmentId: 'programming', difficulty: 'Intermediate', estimatedTime: '90 min' },
-      { id: 'TECH12', title: 'Backend Development with Python', departmentId: 'programming', difficulty: 'Intermediate', estimatedTime: '90 min' },
-      { id: 'TECH13', title: 'Web Application Development', departmentId: 'programming', difficulty: 'Intermediate', estimatedTime: '120 min' },
-      { id: 'TECH14', title: 'Software Testing Fundamentals', departmentId: 'programming', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'TECH15', title: 'Deploying Your First Website', departmentId: 'programming', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'AI01', title: 'AI Foundations in Plain English: How Modern AI Actually Works', departmentId: 'ai-emerging-tech', difficulty: 'Beginner', estimatedTime: '40 min' },
+      { id: 'AI02', title: 'Exploring Gemini, ChatGPT & Claude: Choosing the Right AI Partner', departmentId: 'ai-emerging-tech', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'AI03', title: 'Prompt Engineering Essentials: Role, Context, Constraints & Examples', departmentId: 'ai-emerging-tech', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'AI04', title: 'Smart Research, Study & Synthesis With NotebookLM & Gemini', departmentId: 'ai-emerging-tech', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'AI05', title: 'Everyday AI Productivity: Emails, Meeting Notes, Summaries & Planning', departmentId: 'ai-emerging-tech', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'AI06', title: 'AI Visuals & Presentations: Generating Images, Slides & Mockups', departmentId: 'ai-emerging-tech', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'AI07', title: 'Building Custom AI Assistants & Gems for Repeated Workflows', departmentId: 'ai-emerging-tech', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'AI08', title: 'No-Code AI Automation With Zapier, Make & Google Workspace', departmentId: 'ai-emerging-tech', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'AI09', title: 'Multimodal AI: Voice, Audio, Video & Document Analysis Workflows', departmentId: 'ai-emerging-tech', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'AI10', title: 'AI for Career Transitions: Tailoring Resumes, Portfolios & Interview Prep', departmentId: 'ai-emerging-tech', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'AI11', title: 'AI for Small Businesses: Customer Support, Content & Operations', departmentId: 'ai-emerging-tech', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'AI12', title: 'Spotting AI Hallucinations, Fact-Checking & Verification Habits', departmentId: 'ai-emerging-tech', difficulty: 'Beginner', estimatedTime: '40 min' },
+      { id: 'AI13', title: 'Responsible AI, Copyright, Bias & Data Privacy for Creators', departmentId: 'ai-emerging-tech', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'AI14', title: 'Emerging Tech Landscape: AI Agents, Cloud APIs, IoT & Spatial Tools', departmentId: 'ai-emerging-tech', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'AI15', title: 'AI Entrepreneurship: Spotting Profitable AI Micro-Product Ideas', departmentId: 'ai-emerging-tech', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'AI16', title: 'Capstone: Build & Present Your Personal AI Workflow or Micro-Tool', departmentId: 'ai-emerging-tech', difficulty: 'Advanced', estimatedTime: '75 min' },
     ],
   },
   {
     number: '03',
-    id: 'ai-tech',
-    title: 'Artificial Intelligence & Emerging Technologies',
-    shortName: 'AI & Technology',
-    purpose: 'Make AI accessible to beginners, professionals and aspiring AI entrepreneurs.',
+    id: 'design-creative-tools',
+    title: 'Design, Digital Skills & Creative Tools',
+    shortName: 'Design & Creative Tools',
+    purpose: 'Canva, Adobe, graphic design, editorial art direction and digital productivity.',
+    badgeNote: 'Canva, Adobe & Creative Systems',
     phase: 'Phase 1 – Foundation',
     practicalLabel: 'Practical projects',
     practicalSummary:
-      'AI content assistant, AI chatbot, image-generation project, business automation and an AI-powered prototype.',
-    journeyIds: ['career', 'business', 'independent'],
+      'Canva brand kit, high-converting social graphic series, Adobe Photoshop & Illustrator assets, BELLA CULT-style editorial spread, presentation deck, and visual portfolio.',
+    learningOutcomes: [
+      'Apply typography, layout hierarchy, color harmony, and visual art direction.',
+      'Produce clean visual assets across Canva, Adobe Photoshop, Illustrator, and Express.',
+      'Design client-ready presentations, editorial spreads, and visual portfolios.',
+    ],
+    journeyIds: ['career', 'independent', 'business'],
     tutorials: [
-      { id: 'AI01', title: 'Introduction to Artificial Intelligence', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'AI02', title: 'Understanding Machine Learning', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'AI03', title: 'Introduction to Generative AI', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'AI04', title: 'Prompt Engineering Fundamentals', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '60–75 min', isPriorityLaunch: true, priorityRank: 2, whyFirst: 'Useful across careers and businesses' },
-      { id: 'AI05', title: 'ChatGPT for Everyday Productivity', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'AI06', title: 'Gemini and Google AI Tools', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'AI07', title: 'AI for Content Creation', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'AI08', title: 'AI Image Generation', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'AI09', title: 'AI for Presentations and Documents', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'AI10', title: 'Python for Machine Learning', departmentId: 'ai-tech', difficulty: 'Intermediate', estimatedTime: '90 min' },
-      { id: 'AI11', title: 'Introduction to NLP', departmentId: 'ai-tech', difficulty: 'Intermediate', estimatedTime: '75 min' },
-      { id: 'AI12', title: 'Building AI Applications', departmentId: 'ai-tech', difficulty: 'Intermediate', estimatedTime: '90 min' },
-      { id: 'AI13', title: 'Introduction to AI Agents', departmentId: 'ai-tech', difficulty: 'Intermediate', estimatedTime: '75 min' },
-      { id: 'AI14', title: 'No-Code AI Automation', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'AI15', title: 'AI for Small Business', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'AI16', title: 'Responsible AI and AI Ethics', departmentId: 'ai-tech', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'DES01', title: 'Canva Fundamentals', departmentId: 'design-creative-tools', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'DES02', title: 'Graphic Design Principles', departmentId: 'design-creative-tools', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'DES03', title: 'Social Media Design', departmentId: 'design-creative-tools', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'DES04', title: 'Adobe Photoshop', departmentId: 'design-creative-tools', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'DES05', title: 'Adobe Illustrator', departmentId: 'design-creative-tools', difficulty: 'Intermediate', estimatedTime: '65 min' },
+      { id: 'DES06', title: 'Adobe Express', departmentId: 'design-creative-tools', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'DES07', title: 'Presentation Design', departmentId: 'design-creative-tools', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'DES08', title: 'Digital Content Creation & Visual Asset Systems', departmentId: 'design-creative-tools', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'DES09', title: 'Portfolio Design', departmentId: 'design-creative-tools', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'CRE04', title: 'Real Brand Lab: Editorial Magazine Layout & Flat-Planning (BELLA CULT)', departmentId: 'design-creative-tools', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'CRE10', title: 'Art Direction, Moodboards & Visual Consistency Across Channels', departmentId: 'design-creative-tools', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'CRE11', title: 'Using AI as a Brainstorming & Creative Repurposing Co-Pilot Ethically', departmentId: 'design-creative-tools', difficulty: 'Beginner', estimatedTime: '45 min' },
     ],
   },
   {
     number: '04',
-    id: 'career-development',
+    id: 'career-development-job-readiness',
     title: 'Career Development & Job Readiness',
-    shortName: 'Career Development',
-    purpose: 'Prepare women to apply for jobs, join organisations and grow professionally.',
-    badgeNote: 'Core department',
-    phase: 'Phase 1 – Foundation',
+    shortName: 'Career & Job Readiness',
+    purpose: 'Resume, LinkedIn, interviews, aptitude, portfolios and workplace readiness.',
+    badgeNote: 'Key Employment Department',
+    phase: 'Phase 2 – Career & Independent Work',
     practicalLabel: 'Practical projects',
     practicalSummary:
-      'Create a resume, complete a mock interview, build a LinkedIn profile and prepare a professional portfolio.',
+      'Targeted career roadmap, ATS-compliant CV & cover letter, optimised LinkedIn profile, 3-project career portfolio, mock HR + technical interview bank, and offer negotiation sheet.',
+    learningOutcomes: [
+      'Build ATS-optimized resumes, LinkedIn profiles, and verifiable work portfolios.',
+      'Navigate aptitude tests, group discussions, HR interviews, and technical rounds calmly.',
+      'Prepare confidently for internships, return-to-work transitions, and salary negotiations.',
+    ],
     journeyIds: ['career'],
     tutorials: [
-      { id: 'CAREER01', title: 'Discover Your Strengths and Career Interests', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'CAREER02', title: 'How to Choose the Right Career', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'CAREER03', title: 'Creating a Professional Resume', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '60–90 min', isPriorityLaunch: true, priorityRank: 3, whyFirst: 'Immediate career value' },
-      { id: 'CAREER04', title: 'Writing an Effective Cover Letter', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'CAREER05', title: 'Building a LinkedIn Profile', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'CAREER06', title: 'Creating a Professional Portfolio', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '75 min' },
-      { id: 'CAREER07', title: 'Understanding Job Descriptions', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '40 min' },
-      { id: 'CAREER08', title: 'How to Apply for Jobs', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'CAREER09', title: 'Interview Preparation Fundamentals', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '60–75 min', isPriorityLaunch: true, priorityRank: 5, whyFirst: 'Helps job seekers' },
-      { id: 'CAREER10', title: 'Common HR Interview Questions', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'CAREER11', title: 'Technical Interview Preparation', departmentId: 'career-development', difficulty: 'Intermediate', estimatedTime: '90 min' },
-      { id: 'CAREER12', title: 'Aptitude and Logical Reasoning', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'CAREER13', title: 'Group Discussion Preparation', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'CAREER14', title: 'Mock Interview Practice', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'CAREER15', title: 'Salary Negotiation Fundamentals', departmentId: 'career-development', difficulty: 'Intermediate', estimatedTime: '50 min' },
-      { id: 'CAREER16', title: 'Understanding Corporate Culture', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '40 min' },
-      { id: 'CAREER17', title: 'Workplace Communication', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'CAREER18', title: 'Remote Work Readiness', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'CAREER19', title: 'Career Restart After a Break', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'CAREER20', title: 'Returning to Work After Motherhood or Caregiving', departmentId: 'career-development', difficulty: 'Beginner', estimatedTime: '60 min' },
+      { id: 'CAR01', title: 'Career Exploration & Strategic Career Planning', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'CAR02', title: 'Resume & ATS-Friendly CV Writing', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'CAR03', title: 'LinkedIn Profile Development & Recruiter Visibility', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'CAR04', title: 'Portfolio Development & Proof-of-Work Case Studies', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'CAR05', title: 'Job Search Strategies, Referrals & Hidden Opportunities', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'CAR06', title: 'Interview Preparation Framework & Company Research', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'CAR07', title: 'HR Interview Questions & Behavioral Storytelling', departmentId: 'career-development-job-readiness', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'CAR08', title: 'Technical & Role-Based Interview Preparation', departmentId: 'career-development-job-readiness', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'CAR09', title: 'Aptitude, Logical Reasoning & Assessment Tests', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'CAR10', title: 'Group Discussion Strategy & Collaborative Speaking', departmentId: 'career-development-job-readiness', difficulty: 'Intermediate', estimatedTime: '45 min' },
+      { id: 'CAR11', title: 'Professional English & Clear Business Communication', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'CAR12', title: 'Workplace Etiquette, Hybrid Teamwork & Professional Ethics', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'CAR13', title: 'Salary Negotiation, Benefits Review & Offer Evaluation', departmentId: 'career-development-job-readiness', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'CAR14', title: 'Return-to-Work Preparation After a Career Break', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'CAR15', title: 'Internship Readiness & First-90-Days Job Success', departmentId: 'career-development-job-readiness', difficulty: 'Beginner', estimatedTime: '50 min' },
     ],
   },
   {
     number: '05',
-    id: 'personality-development',
-    title: 'Personality Development & Communication',
-    shortName: 'Personality Development',
-    purpose: 'Develop confidence, communication, professional presence and leadership.',
-    phase: 'Phase 1 – Foundation',
-    practicalLabel: 'Practical activities',
+    id: 'freelancing-remote-work',
+    title: 'Freelancing, Remote Work & Digital Services',
+    shortName: 'Freelancing & Remote Work',
+    purpose: 'Find clients, build portfolios, pitch services, monetize digital skills and work independently.',
+    badgeNote: 'Independent Earning & Creator Services',
+    phase: 'Phase 2 – Career & Independent Work',
+    practicalLabel: 'Practical projects',
     practicalSummary:
-      'Daily speaking exercises, self-introduction practice, presentation recording and confidence-building challenges.',
-    journeyIds: ['career', 'independent', 'business'],
+      'Skill-to-service offer sheet, freelance portfolio, Upwork/Fiverr/LinkedIn profile setup, client proposal template, pricing matrix, brand media kit, and remote readiness toolkit.',
+    learningOutcomes: [
+      'Package design, writing, content, or tech abilities into sellable service offers.',
+      'Write persuasive client proposals, set fair international rates, and manage scope cleanly.',
+      'Build recurring freelance, digital goods, and global remote work income streams.',
+    ],
+    journeyIds: ['career', 'independent'],
     tutorials: [
-      { id: 'PD01', title: 'From Self-Doubt to Self-Belief', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '50–60 min', isPriorityLaunch: true, priorityRank: 4, whyFirst: 'Builds confidence' },
-      { id: 'PD02', title: 'Building Self-Confidence', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'PD03', title: 'Developing a Positive Mindset', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'PD04', title: 'Effective Communication Skills', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'PD05', title: 'Professional English for the Workplace', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'PD06', title: 'Public Speaking for Beginners', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'PD07', title: 'Presentation Skills', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'PD08', title: 'Body Language and Professional Presence', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'PD09', title: 'Active Listening', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '40 min' },
-      { id: 'PD10', title: 'Emotional Intelligence', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'PD11', title: 'Time Management', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'PD12', title: 'Decision-Making Skills', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'PD13', title: 'Problem-Solving Skills', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'PD14', title: 'Conflict Resolution', departmentId: 'personality-development', difficulty: 'Intermediate', estimatedTime: '50 min' },
-      { id: 'PD15', title: 'Leadership Fundamentals', departmentId: 'personality-development', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'PD16', title: 'Personal Branding', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'PD17', title: 'Networking and Relationship Building', departmentId: 'personality-development', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'PD18', title: 'Handling Workplace Challenges', departmentId: 'personality-development', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'FREE01', title: 'Introduction to Freelancing', departmentId: 'freelancing-remote-work', difficulty: 'Beginner', estimatedTime: '40 min' },
+      { id: 'FREE02', title: 'Identifying Marketable Skills', departmentId: 'freelancing-remote-work', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'FREE03', title: 'Building a Freelance Portfolio', departmentId: 'freelancing-remote-work', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'FREE04', title: 'Finding Freelance Opportunities', departmentId: 'freelancing-remote-work', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'FREE05', title: 'Freelance Platforms', departmentId: 'freelancing-remote-work', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'FREE06', title: 'Client Communication', departmentId: 'freelancing-remote-work', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'FREE07', title: 'Writing Proposals and Pitches', departmentId: 'freelancing-remote-work', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'FREE08', title: 'Pricing Your Services', departmentId: 'freelancing-remote-work', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'FREE09', title: 'Personal Branding for Freelancers', departmentId: 'freelancing-remote-work', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'FREE10', title: 'Remote Job Preparation', departmentId: 'freelancing-remote-work', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'FREE11', title: 'Working with International Clients', departmentId: 'freelancing-remote-work', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'FREE12', title: 'Building a Sustainable Freelance Career', departmentId: 'freelancing-remote-work', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'CRE13', title: 'Freelance Content Services & Monetization: Brand Deals, Digital Goods & Memberships', departmentId: 'freelancing-remote-work', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'CRE14', title: 'Capstone: Publish Your Multi-Format Creator Showcase & Service Media Kit', departmentId: 'freelancing-remote-work', difficulty: 'Advanced', estimatedTime: '70 min' },
     ],
   },
   {
     number: '06',
-    id: 'entrepreneurship',
-    title: 'Entrepreneurship & Startup Fundamentals',
-    shortName: 'Entrepreneurship',
-    purpose: 'Help women turn ideas into businesses.',
-    badgeNote: 'Core department',
-    phase: 'Phase 1 – Foundation',
+    id: 'entrepreneurship-startups',
+    title: 'Entrepreneurship & Startup Development',
+    shortName: 'Entrepreneurship & Startups',
+    purpose: 'Business ideas, market research, business models, validation and planning.',
+    badgeNote: 'Core Entrepreneurship',
+    phase: 'Phase 3 – Entrepreneurship & Business Building',
     practicalLabel: 'Practical projects',
     practicalSummary:
-      'Create a business concept, competitor research report, business model canvas, business plan and pitch deck.',
-    journeyIds: ['business'],
+      'Problem-solution validation worksheet, 10 customer discovery interview summaries, one-page Lean Business Model Canvas, pricing & pilot launch plan, and a 7-slide founder pitch deck.',
+    learningOutcomes: [
+      'Spot urgent customer problems and validate ideas before investing capital.',
+      'Build a complete Business Model Canvas, value proposition, and pricing strategy.',
+      'Prepare lean operations, registration basics, and an investor-ready startup plan.',
+    ],
+    journeyIds: ['business', 'independent'],
     tutorials: [
-      { id: 'START01', title: 'Introduction to Entrepreneurship', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '60 min', isPriorityLaunch: true, priorityRank: 7, whyFirst: 'Introduces entrepreneurship' },
-      { id: 'START02', title: 'Finding Your First Business Idea', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'START03', title: 'Identifying Business Opportunities', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'START04', title: 'Market Research for Beginners', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '60–75 min', isPriorityLaunch: true, priorityRank: 8, whyFirst: 'Helps validate ideas' },
-      { id: 'START05', title: 'Competitor Analysis', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'START06', title: 'Identifying Your Target Audience', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'START07', title: 'Understanding Business Models', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'START08', title: 'Creating a Business Plan', departmentId: 'entrepreneurship', difficulty: 'Intermediate', estimatedTime: '90 min' },
-      { id: 'START09', title: 'Validating Your Business Idea', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'START10', title: 'Starting a Business With a Small Budget', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'START11', title: 'Building a Minimum Viable Product (MVP)', departmentId: 'entrepreneurship', difficulty: 'Intermediate', estimatedTime: '75 min' },
-      { id: 'START12', title: 'Understanding Startup Costs', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'START13', title: 'Business Registration Fundamentals', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'START14', title: 'Finding Suppliers and Vendors', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'START15', title: 'Pricing Your Products and Services', departmentId: 'entrepreneurship', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'START16', title: 'Customer Acquisition', departmentId: 'entrepreneurship', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'START17', title: 'Building Customer Relationships', departmentId: 'entrepreneurship', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'START18', title: 'Startup Funding Fundamentals', departmentId: 'entrepreneurship', difficulty: 'Intermediate', estimatedTime: '65 min' },
-      { id: 'START19', title: 'Pitch Deck Creation', departmentId: 'entrepreneurship', difficulty: 'Intermediate', estimatedTime: '75 min' },
-      { id: 'START20', title: 'Scaling Your Business', departmentId: 'entrepreneurship', difficulty: 'Advanced', estimatedTime: '90 min' },
+      { id: 'ENT01', title: 'Entrepreneurial Mindset: Ownership, Initiative & Calculated Risk', departmentId: 'entrepreneurship-startups', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'ENT02', title: 'Finding Real Problems Worth Solving in Underserved Markets', departmentId: 'entrepreneurship-startups', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'ENT03', title: 'Evaluating Startup Ideas: Demand, Urgency & Founder Fit', departmentId: 'entrepreneurship-startups', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'ENT04', title: 'Customer Discovery Interviews: Asking Questions That Reveal Truth', departmentId: 'entrepreneurship-startups', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'ENT05', title: 'Defining Your Ideal Customer Profile & Sharp Value Proposition', departmentId: 'entrepreneurship-startups', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'ENT06', title: 'Competitor Mapping & Carving Out a Defensible Niche', departmentId: 'entrepreneurship-startups', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'ENT07', title: 'Completing Your One-Page Lean Business Model Canvas', departmentId: 'entrepreneurship-startups', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'ENT08', title: 'Business & Revenue Models: Services, Subscriptions & Physical Goods', departmentId: 'entrepreneurship-startups', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'ENT09', title: 'Validating Demand Without Capital: Smoke Tests & Waitlists', departmentId: 'entrepreneurship-startups', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'ENT10', title: 'Designing Your Minimum Viable Offer & Signing Your First Pilot', departmentId: 'entrepreneurship-startups', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'ENT11', title: 'Pricing Confidence: How to Price Products & Services for Margin', departmentId: 'entrepreneurship-startups', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'ENT12', title: 'Bootstrapping From Home: Launching Lean on a Small Budget', departmentId: 'entrepreneurship-startups', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'ENT13', title: 'Co-Founder Alignment, Equity Splits & Clear Founding Agreements', departmentId: 'entrepreneurship-startups', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'ENT14', title: 'Legal Basics: Business Structures, Registrations & Brand Protection', departmentId: 'entrepreneurship-startups', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'ENT15', title: 'Setting Up Lightweight Operations, Vendors & Quality Checklists', departmentId: 'entrepreneurship-startups', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'ENT16', title: 'Acquiring Your First 10 Paying Customers Through Trust & Networks', departmentId: 'entrepreneurship-startups', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'ENT17', title: 'Core Startup Metrics: Unit Economics, Retention & Monthly Profit', departmentId: 'entrepreneurship-startups', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'ENT18', title: 'Funding Options for Women Founders: Grants, Accelerators & Angels', departmentId: 'entrepreneurship-startups', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'ENT19', title: 'Building a Clear 7-Slide Startup Pitch Deck & Storytelling Flow', departmentId: 'entrepreneurship-startups', difficulty: 'Advanced', estimatedTime: '65 min' },
+      { id: 'ENT20', title: 'Capstone: Present Your Validated Startup Blueprint & 90-Day Launch Plan', departmentId: 'entrepreneurship-startups', difficulty: 'Advanced', estimatedTime: '75 min' },
     ],
   },
   {
     number: '07',
-    id: 'branding-marketing',
+    id: 'branding-marketing-ecommerce',
     title: 'Branding, Marketing & E-commerce',
-    shortName: 'Branding & Marketing',
-    purpose: 'Teach women to create, position and promote their own brands.',
-    phase: 'Phase 2 – Practical Skills',
+    shortName: 'Branding, Marketing & Content',
+    purpose: 'Brand identity, content creation, digital marketing, online stores and customer acquisition.',
+    badgeNote: 'Includes Content, Video & Blogging',
+    phase: 'Phase 3 – Entrepreneurship & Business Building',
     practicalLabel: 'Practical projects',
     practicalSummary:
-      'Create a brand identity, design product packaging, plan a social media calendar and build a basic online store.',
+      'Visual brand identity & voice guide, 30-day content calendar, blog/newsletter issue, short-form Reels/YouTube video edit, SEO map, WhatsApp funnel, and a live e-commerce store.',
+    learningOutcomes: [
+      'Build memorable brand identities, positioning, and trustworthy brand voices.',
+      'Produce blogs, newsletters, podcasts, and video content that attract loyal buyers.',
+      'Launch online stores, organic & paid campaigns, and repeatable sales funnels.',
+    ],
     journeyIds: ['business', 'independent'],
     tutorials: [
-      { id: 'BRAND01', title: 'How to Name Your Brand', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'BRAND02', title: 'Creating Brand Identity', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'BRAND03', title: 'Logo Design Fundamentals', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'BRAND04', title: 'Understanding Brand Positioning', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'BRAND05', title: 'Creating a Brand Story', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'BRAND06', title: 'Colour Psychology in Branding', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'BRAND07', title: 'Packaging and Label Design', departmentId: 'branding-marketing', difficulty: 'Intermediate', estimatedTime: '65 min' },
-      { id: 'BRAND08', title: 'Product Photography', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'BRAND09', title: 'Canva for Business', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'BRAND10', title: 'Social Media Marketing', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'BRAND11', title: 'Instagram Marketing', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'BRAND12', title: 'LinkedIn Marketing', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'BRAND13', title: 'Content Marketing', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'BRAND14', title: 'SEO Fundamentals', departmentId: 'branding-marketing', difficulty: 'Intermediate', estimatedTime: '70 min' },
-      { id: 'BRAND15', title: 'Email Marketing', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'BRAND16', title: 'Building a Business Website', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '75 min' },
-      { id: 'BRAND17', title: 'E-commerce Fundamentals', departmentId: 'branding-marketing', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'BRAND18', title: 'Online Store Setup', departmentId: 'branding-marketing', difficulty: 'Intermediate', estimatedTime: '90 min' },
-      { id: 'BRAND19', title: 'Influencer Marketing', departmentId: 'branding-marketing', difficulty: 'Intermediate', estimatedTime: '50 min' },
-      { id: 'BRAND20', title: 'Marketing Campaign Planning', departmentId: 'branding-marketing', difficulty: 'Intermediate', estimatedTime: '70 min' },
+      { id: 'MKT01', title: 'Brand Strategy 101: Positioning, Promise & Emotional Connection', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'MKT02', title: 'Brand Naming, Storytelling, Taglines & Distinct Brand Voice', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'MKT03', title: 'Creating a Visual Brand Identity Guide: Palette, Fonts & Lookbook', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'MKT04', title: 'Customer Psychology & Mapping Awareness-to-Purchase Journeys', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'MKT05', title: 'Organic Growth Playbook for Instagram, LinkedIn & Pinterest', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'MKT06', title: 'High-Retention Carousels, Reels Hooks & Community Engagement', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'MKT07', title: 'Persuasive Copywriting: Landing Pages, Headlines & Calls to Action', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'MKT08', title: 'SEO Basics: Ranking Product Pages & Blogs Organically on Google', departmentId: 'branding-marketing-ecommerce', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'MKT09', title: 'Email Newsletters & Lead Magnets That Turn Subscribers Into Buyers', departmentId: 'branding-marketing-ecommerce', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'MKT10', title: 'WhatsApp Business Catalogs & Conversational Commerce Funnels', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'MKT11', title: 'Micro-Influencer Collaborations, Seeding & Brand Partnerships', departmentId: 'branding-marketing-ecommerce', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'MKT12', title: 'Paid Advertising Basics: Meta & Google Campaigns on Small Budgets', departmentId: 'branding-marketing-ecommerce', difficulty: 'Intermediate', estimatedTime: '65 min' },
+      { id: 'MKT13', title: 'E-commerce Platforms Compared: Shopify, WooCommerce & Marketplaces', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'MKT14', title: 'Setting Up Your Online Store, Checkout & Secure Payment Gateways', departmentId: 'branding-marketing-ecommerce', difficulty: 'Intermediate', estimatedTime: '70 min' },
+      { id: 'MKT15', title: 'DIY Product Photography With Smartphone Lighting & Styling Props', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'MKT16', title: 'Writing Benefit-Driven Product Pages, FAQs & Social Proof Blocks', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'MKT17', title: 'Fulfillment, Packaging, Returns Policy & Memorable Unboxing', departmentId: 'branding-marketing-ecommerce', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'MKT18', title: 'Reading Store Analytics: Traffic, Conversion Rate, AOV & Repeat Buyers', departmentId: 'branding-marketing-ecommerce', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'MKT19', title: 'Launching Product Drops, Bundles & Seasonal Loyalty Offers', departmentId: 'branding-marketing-ecommerce', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'MKT20', title: 'Capstone: Complete Brand Kit + Live E-Commerce Launch Campaign', departmentId: 'branding-marketing-ecommerce', difficulty: 'Advanced', estimatedTime: '75 min' },
+      { id: 'CRE01', title: 'Content Strategy: Discovering Your Niche & Authentic Brand Voice', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'CRE02', title: 'Content Writing & Storytelling: Hooks, Arc & Reader Retention', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'CRE03', title: 'Blogging, Substack & Editorial Publishing That Builds Trust', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'CRE07', title: 'Smartphone Filming Basics: Natural Light, Audio & Crisp Framing', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'CRE08', title: 'Video Editing With CapCut & Descript for Reels & YouTube', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'CRE09', title: 'Podcasting & Voice Content Creation From a Quiet Room', departmentId: 'branding-marketing-ecommerce', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'CRE12', title: 'Batch Creating a 30-Day Social Content Calendar Without Burnout', departmentId: 'branding-marketing-ecommerce', difficulty: 'Beginner', estimatedTime: '45 min' },
     ],
   },
   {
     number: '08',
-    id: 'build-create',
-    title: 'Build & Create – Prototypes, Apps and Products',
-    shortName: 'Build & Create',
-    purpose: 'Help women turn ideas into tangible digital and physical products.',
-    phase: 'Phase 2 – Practical Skills',
+    id: 'build-create-products',
+    title: 'Build & Create – AI Prototypes, Apps & Products',
+    shortName: 'Build & Create Products',
+    purpose: 'Vibe coding, no-code tools, websites, applications, digital goods and physical MVP development.',
+    badgeNote: 'Vibe Coding + Digital & Physical MVPs',
+    phase: 'Phase 3 – Entrepreneurship & Business Building',
     practicalLabel: 'Practical projects',
     practicalSummary:
-      'Website prototype, mobile application prototype, AI chatbot, digital product and business MVP.',
-    journeyIds: ['business', 'career'],
+      'Startup landing page & waitlist, AI web prototype in Google AI Studio / Lovable / Bolt, no-code app, Figma wireframe, self-published digital products, and CARMEN / ESSÉNORA physical product labs.',
+    learningOutcomes: [
+      'Build websites, web apps, and AI-powered startup prototypes using vibe coding & no-code tools.',
+      'Turn concepts into sellable digital templates, e-books, or tested physical consumer goods.',
+      'Sync prototypes to GitHub, debug cleanly, and deploy live product demos.',
+    ],
+    journeyIds: ['career', 'business', 'independent'],
     tutorials: [
-      { id: 'BUILD01', title: 'From Idea to Prototype', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '60–75 min', isPriorityLaunch: true, priorityRank: 10, whyFirst: 'Demonstrates practical building' },
-      { id: 'BUILD02', title: 'Introduction to Design Thinking', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'BUILD03', title: 'Understanding UI and UX', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'BUILD04', title: 'Creating Wireframes', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'BUILD05', title: 'Designing App Interfaces', departmentId: 'build-create', difficulty: 'Intermediate', estimatedTime: '75 min' },
-      { id: 'BUILD06', title: 'Figma for Beginners', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '75 min' },
-      { id: 'BUILD07', title: 'Building No-Code Websites', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '60–75 min', isPriorityLaunch: true, priorityRank: 9, whyFirst: 'Helps careers and startups' },
-      { id: 'BUILD08', title: 'Creating No-Code Applications', departmentId: 'build-create', difficulty: 'Intermediate', estimatedTime: '80 min' },
-      { id: 'BUILD09', title: 'Building AI-Powered Prototypes', departmentId: 'build-create', difficulty: 'Intermediate', estimatedTime: '75 min' },
-      { id: 'BUILD10', title: 'Introduction to Firebase', departmentId: 'build-create', difficulty: 'Intermediate', estimatedTime: '75 min' },
-      { id: 'BUILD11', title: 'Creating a Website With AI', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'BUILD12', title: 'Developing an MVP', departmentId: 'build-create', difficulty: 'Intermediate', estimatedTime: '90 min' },
-      { id: 'BUILD13', title: 'Product Testing', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'BUILD14', title: 'User Feedback and Iteration', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'BUILD15', title: 'Deploying Your First Application', departmentId: 'build-create', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'BUILD16', title: 'Creating Digital Products', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '65 min' },
-      { id: 'BUILD17', title: 'Developing Physical Product Concepts', departmentId: 'build-create', difficulty: 'Intermediate', estimatedTime: '75 min' },
-      { id: 'BUILD18', title: 'Product Photography and Presentation', departmentId: 'build-create', difficulty: 'Beginner', estimatedTime: '55 min' },
+      {
+        id: 'TECH01',
+        title: 'Vibe Coding Fundamentals: Building Software With Natural Language',
+        departmentId: 'build-create-products',
+        difficulty: 'Beginner',
+        estimatedTime: '45–60 min',
+        isPriorityLaunch: true,
+        priorityRank: 1,
+        whyFirst: 'Core vibe coding foundation without CS theory',
+      },
+      {
+        id: 'TECH02',
+        title: 'From Startup Idea to Clickable Prototype: Mapping User Flows',
+        departmentId: 'build-create-products',
+        difficulty: 'Beginner',
+        estimatedTime: '50 min',
+        isPriorityLaunch: true,
+        priorityRank: 2,
+        whyFirst: 'Turns startup ideas into buildable screens fast',
+      },
+      {
+        id: 'TECH03',
+        title: 'Building Startup Prototypes in Google AI Studio & Firebase Studio',
+        departmentId: 'build-create-products',
+        difficulty: 'Beginner',
+        estimatedTime: '60–75 min',
+        isPriorityLaunch: true,
+        priorityRank: 3,
+        whyFirst: 'Hands-on full-stack prototype generation',
+      },
+      {
+        id: 'TECH04',
+        title: 'Rapid UI & Web App Prototyping With v0, Lovable & Bolt.new',
+        departmentId: 'build-create-products',
+        difficulty: 'Beginner',
+        estimatedTime: '60 min',
+        isPriorityLaunch: true,
+        priorityRank: 4,
+        whyFirst: 'Compare top multi-platform vibe coding tools',
+      },
+      {
+        id: 'TECH05',
+        title: 'No-Code & Visual Platforms: Framer, Webflow, Glide & FlutterFlow',
+        departmentId: 'build-create-products',
+        difficulty: 'Beginner',
+        estimatedTime: '60 min',
+      },
+      {
+        id: 'TECH06',
+        title: 'Prompt Specs for Vibe Coding: Writing Clear UI & Feature Prompts',
+        departmentId: 'build-create-products',
+        difficulty: 'Beginner',
+        estimatedTime: '55 min',
+        isPriorityLaunch: true,
+        priorityRank: 5,
+        whyFirst: 'Prevents broken prompts and messy app outputs',
+      },
+      {
+        id: 'TECH07',
+        title: 'Iterating & Customizing Startup MVPs in Replit and Cursor',
+        departmentId: 'build-create-products',
+        difficulty: 'Intermediate',
+        estimatedTime: '75 min',
+      },
+      {
+        id: 'TECH08',
+        title: 'Building High-Converting Startup Landing Pages & Waitlists',
+        departmentId: 'build-create-products',
+        difficulty: 'Beginner',
+        estimatedTime: '50 min',
+        isPriorityLaunch: true,
+        priorityRank: 6,
+        whyFirst: 'Validate startup demand before full build',
+      },
+      {
+        id: 'TECH09',
+        title: 'Adding User Login, Profiles & Databases With Firebase & Supabase',
+        departmentId: 'build-create-products',
+        difficulty: 'Intermediate',
+        estimatedTime: '75 min',
+      },
+      {
+        id: 'TECH10',
+        title: 'Connecting AI APIs, Forms & Payment Links to Your Prototype',
+        departmentId: 'build-create-products',
+        difficulty: 'Intermediate',
+        estimatedTime: '70 min',
+      },
+      {
+        id: 'TECH11',
+        title: 'GitHub Essentials for Vibe Coders: Saving & Syncing Prototypes',
+        departmentId: 'build-create-products',
+        difficulty: 'Beginner',
+        estimatedTime: '45 min',
+        isPriorityLaunch: true,
+        priorityRank: 7,
+        whyFirst: 'Protects working prototypes from accidental breaks',
+      },
+      {
+        id: 'TECH12',
+        title: 'Debugging & Fixing AI-Generated App Errors Confidently',
+        departmentId: 'build-create-products',
+        difficulty: 'Intermediate',
+        estimatedTime: '60 min',
+        isPriorityLaunch: true,
+        priorityRank: 8,
+        whyFirst: 'Essential skill for shipping real working apps',
+      },
+      {
+        id: 'TECH13',
+        title: 'Mobile Responsiveness, UI Polish & Real-User Prototype Testing',
+        departmentId: 'build-create-products',
+        difficulty: 'Intermediate',
+        estimatedTime: '60 min',
+      },
+      {
+        id: 'TECH14',
+        title: 'Deploying Startup Prototypes Live on Vercel, Netlify & Firebase',
+        departmentId: 'build-create-products',
+        difficulty: 'Beginner',
+        estimatedTime: '45 min',
+        isPriorityLaunch: true,
+        priorityRank: 9,
+        whyFirst: 'Turns local builds into shareable live startup links',
+      },
+      {
+        id: 'TECH15',
+        title: 'From Prototype to Tech Career: Packaging Product Demos & Portfolios',
+        departmentId: 'build-create-products',
+        difficulty: 'Intermediate',
+        estimatedTime: '60 min',
+        isPriorityLaunch: true,
+        priorityRank: 10,
+        whyFirst: 'Turns shipped prototypes into career & founder proof',
+      },
+      { id: 'PROD01', title: 'Product Creation Roadmap: Digital Products vs. Physical Goods', departmentId: 'build-create-products', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'PROD02', title: 'Rapid Sketching: Mapping Screens & Product Experiences on Paper', departmentId: 'build-create-products', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'PROD03', title: 'Figma Prototyping Basics: Wireframes, Flows & Clickable Demos', departmentId: 'build-create-products', difficulty: 'Beginner', estimatedTime: '60 min' },
+      { id: 'PROD04', title: 'Creating Sellable Digital Products: Notion Templates, Kits & Guides', departmentId: 'build-create-products', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'PROD05', title: 'Building Directory & Marketplace Apps Without Code (Glide & Softr)', departmentId: 'build-create-products', difficulty: 'Intermediate', estimatedTime: '65 min' },
+      { id: 'PROD06', title: 'Connecting Forms, Databases & Automations Into Working Web Tools', departmentId: 'build-create-products', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'PROD07', title: 'Using AI App Builders to Prototype Interactive Utilities Fast', departmentId: 'build-create-products', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'PROD08', title: 'Physical Product Development: Materials, Suppliers & MOQ Basics', departmentId: 'build-create-products', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'PROD09', title: 'Real Brand Lab: Fragrance Concepting & Burn Testing (CARMEN Model)', departmentId: 'build-create-products', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'PROD10', title: 'Real Brand Lab: Skincare Formulation, INCI Labels & Safety (ESSÉNORA)', departmentId: 'build-create-products', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'PROD11', title: 'Sustainable Packaging, Dielines & Landed Product Unit Costing', departmentId: 'build-create-products', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'PROD12', title: 'Quality Assurance, Batch Logging & Product Safety Compliance', departmentId: 'build-create-products', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'PROD13', title: 'Running Small-Batch Customer Beta Tests & Usability Sessions', departmentId: 'build-create-products', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'PROD14', title: 'Turning Early Customer Feedback Into Product Version 2.0', departmentId: 'build-create-products', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'PROD15', title: 'Digital + Physical Hybrids: QR Onboarding & Companion Web Guides', departmentId: 'build-create-products', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'PROD16', title: 'Writing Clear Product Briefs & Vendor Specifications', departmentId: 'build-create-products', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'PROD17', title: 'Launch Readiness Checklist: Support Docs, Demos & Order Flow', departmentId: 'build-create-products', difficulty: 'Beginner', estimatedTime: '50 min' },
+      { id: 'PROD18', title: 'Capstone: Build & Showcase Your Working Digital or Physical Prototype', departmentId: 'build-create-products', difficulty: 'Advanced', estimatedTime: '80 min' },
+      { id: 'CRE05', title: 'Digital Product Publishing: E-Books, Planners & Zines on Gumroad & KDP', departmentId: 'build-create-products', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'CRE06', title: 'Launching a Clean WordPress or No-Code Portfolio & Product Site', departmentId: 'build-create-products', difficulty: 'Beginner', estimatedTime: '60 min' },
     ],
   },
   {
     number: '09',
-    id: 'freelancing',
-    title: 'Freelancing & Independent Work',
-    shortName: 'Freelancing',
-    purpose: 'Help women earn independently through skills and services.',
-    phase: 'Phase 2 – Practical Skills',
+    id: 'financial-literacy-business-finance',
+    title: 'Financial Literacy & Business Finance',
+    shortName: 'Financial Literacy & Finance',
+    purpose: 'Personal finance, budgeting, business pricing, bookkeeping and cash flow.',
+    phase: 'Phase 3 – Entrepreneurship & Business Building',
     practicalLabel: 'Practical projects',
     practicalSummary:
-      'Build a freelance portfolio, craft 3 service packages, write a client proposal and prepare a sample invoice.',
-    journeyIds: ['independent'],
+      'Personal budget & emergency-fund tracker, separate business bookkeeping spreadsheet, product COGS & margin calculator, freelance tax buffer plan, and 12-month startup cash-flow model.',
+    learningOutcomes: [
+      'Take control of personal savings, safety nets, banking, and long-term compounding.',
+      'Calculate COGS, gross margin, break-even targets, and profitable pricing.',
+      'Maintain clean bookkeeping, tax buffers, invoicing, and 12-month cash flow forecasts.',
+    ],
+    journeyIds: ['career', 'business', 'independent'],
     tutorials: [
-      { id: 'FREE01', title: 'Introduction to Freelancing', departmentId: 'freelancing', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'FREE02', title: 'Identifying Your Freelance Skills', departmentId: 'freelancing', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'FREE03', title: 'Choosing a Freelance Niche', departmentId: 'freelancing', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'FREE04', title: 'Creating a Freelance Portfolio', departmentId: 'freelancing', difficulty: 'Beginner', estimatedTime: '70 min' },
-      { id: 'FREE05', title: 'Creating Service Packages', departmentId: 'freelancing', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'FREE06', title: 'Setting Freelance Rates', departmentId: 'freelancing', difficulty: 'Intermediate', estimatedTime: '50 min' },
-      { id: 'FREE07', title: 'Finding Your First Client', departmentId: 'freelancing', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'FREE08', title: 'Writing Winning Proposals', departmentId: 'freelancing', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'FREE09', title: 'Client Communication', departmentId: 'freelancing', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'FREE10', title: 'Managing Freelance Projects', departmentId: 'freelancing', difficulty: 'Intermediate', estimatedTime: '55 min' },
-      { id: 'FREE11', title: 'Invoicing and Payments', departmentId: 'freelancing', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'FREE12', title: 'Building a Personal Brand', departmentId: 'freelancing', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'FREE13', title: 'Selling Digital Products', departmentId: 'freelancing', difficulty: 'Intermediate', estimatedTime: '70 min' },
-      { id: 'FREE14', title: 'Starting an Online Consultancy', departmentId: 'freelancing', difficulty: 'Intermediate', estimatedTime: '75 min' },
+      { id: 'FIN01', title: 'Money Confidence for Women: Overcoming Financial Taboos', departmentId: 'financial-literacy-business-finance', difficulty: 'Beginner', estimatedTime: '40 min' },
+      { id: 'FIN02', title: 'Personal Budgeting, Expense Clarity & Building a 6-Month Safety Net', departmentId: 'financial-literacy-business-finance', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'FIN03', title: 'Smart Banking, Credit Scores, EMI Risks & Digital Payment Safety', departmentId: 'financial-literacy-business-finance', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'FIN04', title: 'Wealth-Building Basics: SIPs, Index Funds & Long-Term Compounding', departmentId: 'financial-literacy-business-finance', difficulty: 'Beginner', estimatedTime: '55 min' },
+      { id: 'FIN05', title: 'Separating Personal Money From Freelance & Business Accounts', departmentId: 'financial-literacy-business-finance', difficulty: 'Beginner', estimatedTime: '40 min' },
+      { id: 'FIN06', title: 'Unit Economics 101: COGS, Gross Margin & Break-Even Calculations', departmentId: 'financial-literacy-business-finance', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'FIN07', title: 'Simple Bookkeeping & Profit-and-Loss Statements in Spreadsheets', departmentId: 'financial-literacy-business-finance', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'FIN08', title: 'Cash-Flow Management: Staying Liquid While Growing Sales', departmentId: 'financial-literacy-business-finance', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'FIN09', title: 'Professional Invoicing, Payment Milestones & Freelance Buffers', departmentId: 'financial-literacy-business-finance', difficulty: 'Beginner', estimatedTime: '45 min' },
+      { id: 'FIN10', title: 'Income Tax, GST & Deductible Business Expenses Explained Simply', departmentId: 'financial-literacy-business-finance', difficulty: 'Intermediate', estimatedTime: '60 min' },
+      { id: 'FIN11', title: 'Building a 12-Month Startup Financial Forecast & Runway Sheet', departmentId: 'financial-literacy-business-finance', difficulty: 'Intermediate', estimatedTime: '65 min' },
+      { id: 'FIN12', title: 'Financing Growth Wisely: Bootstrapping, Grants, Debt vs. Equity', departmentId: 'financial-literacy-business-finance', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'FIN13', title: 'Capstone: Build Your Personal Wealth & Business Finance Dashboard', departmentId: 'financial-literacy-business-finance', difficulty: 'Advanced', estimatedTime: '70 min' },
     ],
   },
   {
     number: '10',
-    id: 'financial-literacy',
-    title: 'Financial Literacy & Business Finance',
-    shortName: 'Financial Literacy',
-    purpose: 'Build financial awareness for personal independence and entrepreneurship.',
-    phase: 'Phase 2 – Practical Skills',
-    practicalLabel: 'Practical activities',
-    practicalSummary:
-      'Create a monthly personal budget, calculate product unit cost and build a simple business cash-flow sheet.',
-    journeyIds: ['independent', 'business', 'career'],
-    tutorials: [
-      { id: 'FIN01', title: 'Personal Finance Fundamentals', departmentId: 'financial-literacy', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'FIN02', title: 'Creating a Monthly Budget', departmentId: 'financial-literacy', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'FIN03', title: 'Saving and Emergency Funds', departmentId: 'financial-literacy', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'FIN04', title: 'Understanding Banking', departmentId: 'financial-literacy', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'FIN05', title: 'Understanding Credit and Loans', departmentId: 'financial-literacy', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'FIN06', title: 'Introduction to Investing', departmentId: 'financial-literacy', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'FIN07', title: 'Financial Goal Planning', departmentId: 'financial-literacy', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'FIN08', title: 'Business Budgeting', departmentId: 'financial-literacy', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'FIN09', title: 'Understanding Revenue and Expenses', departmentId: 'financial-literacy', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'FIN10', title: 'Cash Flow Management', departmentId: 'financial-literacy', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'FIN11', title: 'Product Costing', departmentId: 'financial-literacy', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'FIN12', title: 'Profit and Loss Fundamentals', departmentId: 'financial-literacy', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'FIN13', title: 'Financial Planning for Startups', departmentId: 'financial-literacy', difficulty: 'Advanced', estimatedTime: '75 min' },
-    ],
-  },
-  {
-    number: '11',
-    id: 'creative-skills',
-    title: 'Creative Skills & Digital Content Creation',
-    shortName: 'Creative Skills',
-    purpose: 'Help women develop creative skills and explore creative careers.',
-    phase: 'Phase 2 – Practical Skills',
+    id: 'advanced-scaling-leadership',
+    title: 'Leadership, Scaling, Venture Readiness & Global Impact',
+    shortName: 'Scaling & Global Impact',
+    purpose: 'Team building, business scaling, funding, partnerships and global opportunities.',
+    phase: 'Phase 4 – Advanced Growth',
     practicalLabel: 'Practical projects',
     practicalSummary:
-      'Design a brand poster in Canva, edit a short-form reel, write an editorial blog post and storyboard a creative workflow.',
-    journeyIds: ['independent', 'business'],
-    tutorials: [
-      { id: 'CREATIVE01', title: 'Graphic Design Fundamentals', departmentId: 'creative-skills', difficulty: 'Beginner', estimatedTime: '60 min' },
-      { id: 'CREATIVE02', title: 'Canva Design Masterclass', departmentId: 'creative-skills', difficulty: 'Beginner', estimatedTime: '60–75 min', isPriorityLaunch: true, priorityRank: 6, whyFirst: 'Practical creative skill' },
-      { id: 'CREATIVE03', title: 'Adobe Photoshop Basics', departmentId: 'creative-skills', difficulty: 'Beginner', estimatedTime: '75 min' },
-      { id: 'CREATIVE04', title: 'Adobe Illustrator Basics', departmentId: 'creative-skills', difficulty: 'Intermediate', estimatedTime: '75 min' },
-      { id: 'CREATIVE05', title: 'Digital Illustration', departmentId: 'creative-skills', difficulty: 'Intermediate', estimatedTime: '80 min' },
-      { id: 'CREATIVE06', title: 'Photography Fundamentals', departmentId: 'creative-skills', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'CREATIVE07', title: 'Video Editing', departmentId: 'creative-skills', difficulty: 'Beginner', estimatedTime: '70 min' },
-      { id: 'CREATIVE08', title: 'Reels and Short Video Creation', departmentId: 'creative-skills', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'CREATIVE09', title: 'Content Writing', departmentId: 'creative-skills', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'CREATIVE10', title: 'Storytelling Fundamentals', departmentId: 'creative-skills', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'CREATIVE11', title: 'Blogging for Beginners', departmentId: 'creative-skills', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'CREATIVE12', title: 'Podcast Creation', departmentId: 'creative-skills', difficulty: 'Intermediate', estimatedTime: '70 min' },
-      { id: 'CREATIVE13', title: 'YouTube Channel Development', departmentId: 'creative-skills', difficulty: 'Intermediate', estimatedTime: '70 min' },
-      { id: 'CREATIVE14', title: 'AI-Assisted Creative Workflows', departmentId: 'creative-skills', difficulty: 'Beginner', estimatedTime: '60 min' },
+      '90-day scaling roadmap, team delegation & SOP playbook, grant/accelerator pitch package, global consulting positioning brief, and final 12-month career or venture launch showcase.',
+    learningOutcomes: [
+      'Transition from solo contributor to an effective leader of projects and cross-functional teams.',
+      'Build repeatable SOPs, B2B partnerships, and high-trust organizational systems.',
+      'Prepare for fellowships, startup grants, venture funding, and global consulting.',
     ],
-  },
-  {
-    number: '12',
-    id: 'women-leadership',
-    title: 'Women, Leadership & Personal Empowerment',
-    shortName: 'Women & Leadership',
-    purpose: 'Support personal growth, leadership and independence.',
-    phase: 'Phase 3 – Advanced Learning',
-    practicalLabel: 'Practical activities',
-    practicalSummary:
-      'Complete a personal strengths audit, build a 90-day independence plan and practice structured negotiation scenarios.',
     journeyIds: ['career', 'business', 'independent'],
     tutorials: [
-      { id: 'EMPOWER01', title: 'Understanding Your Personal Strengths', departmentId: 'women-leadership', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'EMPOWER02', title: 'Setting Personal and Professional Goals', departmentId: 'women-leadership', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'EMPOWER03', title: 'Building Financial Independence', departmentId: 'women-leadership', difficulty: 'Beginner', estimatedTime: '55 min' },
-      { id: 'EMPOWER04', title: 'Leadership for Women', departmentId: 'women-leadership', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'EMPOWER05', title: 'Women in Technology', departmentId: 'women-leadership', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'EMPOWER06', title: 'Women in Entrepreneurship', departmentId: 'women-leadership', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'EMPOWER07', title: 'Negotiation Skills', departmentId: 'women-leadership', difficulty: 'Intermediate', estimatedTime: '60 min' },
-      { id: 'EMPOWER08', title: 'Building Professional Networks', departmentId: 'women-leadership', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'EMPOWER09', title: 'Work-Life Integration', departmentId: 'women-leadership', difficulty: 'Beginner', estimatedTime: '45 min' },
-      { id: 'EMPOWER10', title: 'Managing Career and Family Responsibilities', departmentId: 'women-leadership', difficulty: 'Beginner', estimatedTime: '50 min' },
-      { id: 'EMPOWER11', title: 'Mentoring and Supporting Other Women', departmentId: 'women-leadership', difficulty: 'Intermediate', estimatedTime: '50 min' },
-      { id: 'EMPOWER12', title: 'Becoming a Confident Decision-Maker', departmentId: 'women-leadership', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'ADV01', title: 'From Individual Builder to Confident Team & Project Leader', departmentId: 'advanced-scaling-leadership', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'ADV02', title: 'Product Strategy & Roadmapping: Prioritizing High-Impact Features', departmentId: 'advanced-scaling-leadership', difficulty: 'Advanced', estimatedTime: '60 min' },
+      { id: 'ADV03', title: 'Hiring, Onboarding & Leading Cross-Functional Tech & Creative Teams', departmentId: 'advanced-scaling-leadership', difficulty: 'Advanced', estimatedTime: '60 min' },
+      { id: 'ADV04', title: 'Systems & SOPs: Automating Operations So Growth Doesn’t Burn You Out', departmentId: 'advanced-scaling-leadership', difficulty: 'Intermediate', estimatedTime: '55 min' },
+      { id: 'ADV05', title: 'Strategic B2B Partnerships, Distribution Loops & Ecosystem Growth', departmentId: 'advanced-scaling-leadership', difficulty: 'Advanced', estimatedTime: '60 min' },
+      { id: 'ADV06', title: 'Winning Global Grants, Women-Tech Fellowships & Startup Accelerators', departmentId: 'advanced-scaling-leadership', difficulty: 'Advanced', estimatedTime: '65 min' },
+      { id: 'ADV07', title: 'Venture Capital, Cap Tables & Term Sheets Demystified', departmentId: 'advanced-scaling-leadership', difficulty: 'Advanced', estimatedTime: '65 min' },
+      { id: 'ADV08', title: 'Designing Ethical, Inclusive & Trust-Centered Organizations', departmentId: 'advanced-scaling-leadership', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'ADV09', title: 'Positioning for Global Remote Leadership & High-Value Consulting', departmentId: 'advanced-scaling-leadership', difficulty: 'Advanced', estimatedTime: '60 min' },
+      { id: 'ADV10', title: 'Thought Leadership: Keynote Talks, Panels & Media Interviews', departmentId: 'advanced-scaling-leadership', difficulty: 'Intermediate', estimatedTime: '50 min' },
+      { id: 'ADV11', title: 'Tracking Social Impact, Career Outcomes & Sustainable Growth KPIs', departmentId: 'advanced-scaling-leadership', difficulty: 'Advanced', estimatedTime: '55 min' },
+      { id: 'ADV12', title: 'Final Academy Capstone: Live Launch Demo & 12-Month Impact Roadmap', departmentId: 'advanced-scaling-leadership', difficulty: 'Advanced', estimatedTime: '90 min' },
     ],
   },
 ];
@@ -693,163 +935,128 @@ export const REAL_BRANDS: RealBrandItem[] = [
 ];
 
 export const TUTORIAL_STANDARD_SECTIONS = [
-  { num: 1, title: 'Introduction', content: 'What will the learner learn?' },
-  { num: 2, title: 'Learning objectives', content: 'What will she be able to do?' },
-  { num: 3, title: 'Prerequisites', content: 'What should she know first?' },
-  { num: 4, title: 'Concepts', content: 'Explain the topic in simple language' },
-  { num: 5, title: 'Step-by-step lessons', content: 'Detailed practical instructions' },
-  { num: 6, title: 'Examples', content: 'Real-world examples' },
-  { num: 7, title: 'Practical exercise', content: 'Activity to complete' },
-  { num: 8, title: 'Mini project', content: 'Apply the knowledge' },
-  { num: 9, title: 'Knowledge check', content: 'Quiz with answers and explanations' },
-  { num: 10, title: 'Resources', content: 'PDFs, templates and useful links' },
-  { num: 11, title: 'Further learning', content: 'Recommended next tutorials' },
-  { num: 12, title: 'Completion', content: 'Summary and completion criteria' },
+  { num: 1, title: 'Introduction', content: 'Why this practical skill matters right now' },
+  { num: 2, title: 'Learning objectives', content: 'Exact outcome or project you will finish' },
+  { num: 3, title: 'Prerequisites', content: 'Simple free tools & accounts needed first' },
+  { num: 4, title: 'Concepts', content: 'Core ideas in plain, jargon-free language' },
+  { num: 5, title: 'Step-by-step lessons', content: 'Actionable guided walkthrough modules' },
+  { num: 6, title: 'Examples', content: 'Real startup, design, or career examples' },
+  { num: 7, title: 'Practical exercise', content: 'Hands-on skill-building activity' },
+  { num: 8, title: 'Mini project', content: 'Tangible portfolio or business deliverable' },
+  { num: 9, title: 'Knowledge check', content: 'Practical quiz with clear explanations' },
+  { num: 10, title: 'Resources', content: 'Templates, prompt specs & checklists' },
+  { num: 11, title: 'Further learning', content: 'Recommended next department tutorials' },
+  { num: 12, title: 'Completion', content: 'Readiness checklist & progress tracking' },
 ];
 
 export const PRODUCTION_PIPELINE = [
-  { step: 1, title: 'Select the topic', desc: 'Choose one tutorial from the 12-department catalogue.' },
-  { step: 2, title: 'Generate the content', desc: 'Use the Master Prompt to draft the complete lesson modules.' },
-  { step: 3, title: 'Verify the content', desc: 'Check technical accuracy, examples, ethics, and references.' },
-  { step: 4, title: 'Create learning materials', desc: 'Prepare PDF guides, editable worksheets, slides, and quizzes.' },
-  { step: 5, title: 'Create demonstrations', desc: 'Record walkthrough videos or step-by-step practical demos.' },
-  { step: 6, title: 'Publish', desc: 'Add the verified tutorial to the corresponding department.' },
-  { step: 7, title: 'Review and improve', desc: 'Update content, collect learner feedback, and add advanced follow-ups.' },
+  { step: 1, title: 'Select the topic', desc: 'Pick a practical career, design, startup, or tech skill with real-world impact.' },
+  { step: 2, title: 'Generate the content', desc: 'Use the Master Prompt to draft clear modules, workflows, and examples.' },
+  { step: 3, title: 'Verify with real tools', desc: 'Test every workflow in Canva, Adobe, AI Studio, Shopify, Figma, or Spreadsheets.' },
+  { step: 4, title: 'Create learning materials', desc: 'Prepare prompt packs, templates, worksheets, checklists, and quizzes.' },
+  { step: 5, title: 'Create demonstrations', desc: 'Walk through live step-by-step builds from blank page to finished artifact.' },
+  { step: 6, title: 'Publish', desc: 'Release the verified tutorial inside its Learning Academy department.' },
+  { step: 7, title: 'Review and improve', desc: 'Keep workflows updated as AI, design, and startup platforms evolve.' },
 ];
 
-export const ACADEMY_PHASES: { phase: AcademyPhase; focus: string; departments: string[] }[] = [
+export const ACADEMY_PHASES: { phase: AcademyPhase; subtitle: string; focus: string; departments: string[] }[] = [
   {
     phase: 'Phase 1 – Foundation',
-    focus: 'Digital literacy, career development, personality development, AI fundamentals and entrepreneurship.',
+    subtitle: 'Build confidence and discover opportunities',
+    focus:
+      'Communication confidence, practical AI literacy, prompt engineering, and visual design & creative tools.',
     departments: [
-      'Digital Literacy & Computer Fundamentals',
-      'Career Development & Job Readiness',
-      'Personality Development & Communication',
-      'Artificial Intelligence & Emerging Technologies',
-      'Entrepreneurship & Startup Fundamentals',
+      '01. Personality Development & Communication (18)',
+      '02. Artificial Intelligence & Emerging Technologies (16)',
+      '03. Design, Digital Skills & Creative Tools (12)',
     ],
   },
   {
-    phase: 'Phase 2 – Practical Skills',
-    focus: 'Programming, marketing, design, freelancing, finance and prototype building.',
+    phase: 'Phase 2 – Career & Independent Work',
+    subtitle: 'Prepare for employment and independent income',
+    focus:
+      'Job search readiness, resumes, interviews, workplace skills, freelancing, remote work, and client digital services.',
     departments: [
-      'Programming, Technology & Software Development',
-      'Branding, Marketing & E-commerce',
-      'Build & Create – Prototypes, Apps and Products',
-      'Freelancing & Independent Work',
-      'Financial Literacy & Business Finance',
-      'Creative Skills & Digital Content Creation',
+      '04. Career Development & Job Readiness (15)',
+      '05. Freelancing, Remote Work & Digital Services (14)',
     ],
   },
   {
-    phase: 'Phase 3 – Advanced Learning',
-    focus: 'AI engineering, advanced startup development, leadership, business scaling and real-brand case studies.',
+    phase: 'Phase 3 – Entrepreneurship & Business Building',
+    subtitle: 'Turn ideas into real businesses',
+    focus:
+      'Venture validation, brand identity, content & e-commerce growth, AI prototypes & products, and business finance.',
     departments: [
-      'Women, Leadership & Personal Empowerment',
-      'Learn Through Real Brands (Bella Cult, Carmen, Essénora)',
+      '06. Entrepreneurship & Startup Development (20)',
+      '07. Branding, Marketing & E-commerce (27)',
+      '08. Build & Create – AI Prototypes, Apps & Products (35)',
+      '09. Financial Literacy & Business Finance (13)',
+    ],
+  },
+  {
+    phase: 'Phase 4 – Advanced Growth',
+    subtitle: 'Lead, scale and create impact',
+    focus:
+      'Team leadership, systems scaling, partnerships, grants, venture readiness, and global remote positioning.',
+    departments: [
+      '10. Leadership, Scaling, Venture Readiness & Global Impact (12)',
     ],
   },
 ];
 
 export const MASTER_PROMPT_TEMPLATE = `# MASTER PROMPT — SheCodesHerWay Learning Academy
 
-Act as the Senior Instructional Designer, Educational Content Developer, Technical Educator and Curriculum Architect for SheCodesHerWay.
+Act as a Senior Practitioner, Startup Mentor, and Practical Educator for SheCodesHerWay.
 
 ## About SheCodesHerWay
 SheCodesHerWay is a women-led learning, career development and entrepreneurship ecosystem founded by Prerana Kailash Pattnaik.
-Our mission is to empower women with accessible knowledge, practical skills, career resources, entrepreneurship guidance, mentorship and opportunities.
+Our mission is to empower women to become skilled professionals, independent earners, entrepreneurs, and capable leaders.
 Our tagline: Learn. Grow. Build. Lead.
 
-We support women who want to:
-- Learn new skills.
-- Enter the technology industry.
-- Prepare for employment.
-- Restart their careers after a break.
-- Improve their personality and communication.
-- Become freelancers.
-- Start their own businesses.
-- Develop products and prototypes.
-- Build digital applications.
-- Become independent entrepreneurs and leaders.
-
-## Your Task
-Create a complete, high-quality educational tutorial for the SheCodesHerWay Learning Academy.
-
-Tutorial topic: [INSERT TOPIC]
+## Focus: Actionable Skills, Real Outputs & Career/Founder Readiness
 Department: [INSERT DEPARTMENT]
+Tutorial topic: [INSERT TOPIC]
 Target audience: [BEGINNER / INTERMEDIATE / ADVANCED]
 Difficulty level: [LEVEL]
 
 ## Required Tutorial Structure
 
 ### 1. Tutorial Overview
-- Tutorial title.
-- Short description.
-- Target audience.
-- Difficulty level.
-- Estimated learning time.
-- Prerequisites.
-- Learning outcomes.
+- Tutorial title & practical goal.
+- Who it is for (students, job seekers, career returners, freelancers, aspiring founders).
+- Difficulty level & estimated time.
+- Prerequisites (accessible tools & accounts, zero prior jargon required).
+- Concrete outcomes & deliverables.
 
 ### 2. Introduction
-Explain the topic in simple, beginner-friendly language.
-Describe why this skill is important and how women can use it in real life, careers or businesses.
+Explain why this skill matters in plain, encouraging language. Focus on tangible confidence, employability, earning power, or building real products.
 
 ### 3. Learning Modules
-Divide the tutorial into logical modules.
-For each module:
-- Explain the concept.
-- Define important terminology.
-- Provide step-by-step instructions.
-- Include practical examples.
-- Explain common mistakes.
-- Provide useful tips.
-- Include visual or diagram suggestions where appropriate.
+Divide the lesson into practical workflow modules:
+- Core concept in clear, everyday words.
+- Exact step-by-step tool workflow or framework.
+- Real career, freelance, or startup example.
+- Common beginner pitfalls to avoid.
+- Practical builder/practitioner tips.
 
 ### 4. Practical Demonstration
-Provide a complete hands-on demonstration.
-Include: Required tools, Setup instructions, Detailed steps, Expected output, Troubleshooting guidance.
-For coding tutorials, provide working code, explain each important section and include expected results.
+Provide a complete start-to-finish walkthrough using real tools relevant to the department (e.g., Google AI Studio, Canva, Adobe, Figma, Notion, Google Sheets, Shopify, or live interview drills).
 
 ### 5. Real-World Application
-Explain how the learner can use this skill: in a job, in a professional project, in freelancing, in a startup, and in everyday life.
+Explain how learners apply this work right away: landing organisational or remote roles, pitching freelance clients, validating a startup, or launching a brand.
 
-### 6. Practical Assignment
-Create an exercise that learners can complete independently. Provide instructions, expected deliverables and evaluation criteria.
+### 6. Practical Assignment & Mini Project
+Include an independent hands-on exercise and a portfolio-ready mini project with clear deliverables.
 
-### 7. Mini Project
-Create one realistic project based on the tutorial. Include project objective, requirements, tools, implementation steps, final deliverables, and evaluation rubric.
-
-### 8. Knowledge Assessment
-Create: 5 multiple-choice questions, 3 short-answer questions, 2 practical questions. Provide correct answers and explanations.
-
-### 9. Downloadable Resources
-Suggest relevant PDF guides, checklists, worksheets, templates, reference sheets, calculators, and project files. Do not claim a downloadable file exists unless it has actually been created.
-
-### 10. Further Learning
-Recommend five related tutorials from the SheCodesHerWay Learning Academy. Explain what the learner should study next.
-
-### 11. Completion Summary
-Summarise the important concepts and skills gained. Provide a clear checklist of what the learner should now be able to accomplish.
+### 7. Knowledge Assessment & Completion Checklist
+Create practical multiple-choice and reflection questions plus a clear completion checklist.
 
 ## Educational Standards
-1. Use simple, professional and encouraging language.
-2. Make lessons beginner-friendly without sacrificing accuracy.
-3. Explain every important technical concept.
-4. Never invent tools, features, facts or references.
-5. Use current documentation for technology tutorials when needed.
-6. Provide practical and realistic examples.
-7. Avoid unnecessary motivational filler.
-8. Include safety, privacy, legal and ethical considerations where relevant.
-9. Use original explanations and examples.
-10. Make the tutorial useful for independent self-learning.
+1. Prioritize real-world application over dry textbook theory.
+2. Explain any essential industry term using simple, relatable examples.
+3. Never invent tools, fake metrics, or non-existent features.
+4. Keep every step actionable, beginner-safe, and portfolio-focused.
 
-## Brand Voice
-Professional, welcoming, empowering, practical, inclusive and encouraging.
-Do not make women feel that they need prior technical knowledge to begin.
-Every tutorial should help learners move from understanding to practical application.
-
-Final objective: Help every woman learn something useful, practise it independently and apply it to her career, business or personal development.
 SheCodesHerWay — Learn. Grow. Build. Lead.`;
 
 export function getAllTutorials(): TutorialItem[] {
