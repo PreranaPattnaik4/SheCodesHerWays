@@ -166,12 +166,12 @@ export default function MemberHero({ onJoinClick, onLearnMoreClick }: MemberHero
             </div>
 
             {/* Main Description */}
-            <p className="text-xl sm:text-2xl font-semibold text-[#1F1F1F] leading-relaxed mb-4">
+            <p className="text-xl sm:text-[26px] font-semibold text-[#1F1F1F] leading-relaxed mb-4">
               Empowering women to learn, build, lead, and thrive through technology, AI, innovation, leadership, and entrepreneurship.
             </p>
 
             {/* Second Paragraph with Sage Green Highlighted Words */}
-            <p className="text-base sm:text-lg text-[#1F1F1F]/85 leading-relaxed mb-8 max-w-2xl">
+            <p className="text-lg sm:text-xl text-[#1F1F1F]/85 leading-relaxed mb-8 max-w-2xl">
               Become part of a growing global community where women{" "}
               <span className="text-[#5C9E7E] font-bold">Connect</span>,{" "}
               <span className="text-[#5C9E7E] font-bold">Learn</span> new skills,{" "}
@@ -228,7 +228,7 @@ export default function MemberHero({ onJoinClick, onLearnMoreClick }: MemberHero
             <h2 className="font-serif text-3xl sm:text-4xl font-extrabold text-[#1F1F1F] tracking-tight">
               Why Join SheCodesHerWays?
             </h2>
-            <p className="text-base sm:text-lg text-[#1F1F1F]/80 mt-3">
+            <p className="text-lg sm:text-xl text-[#1F1F1F]/80 mt-3 leading-relaxed">
               Unlock exclusive opportunities, guidance, and community tracks tailored to support women in technology.
             </p>
           </div>
@@ -258,12 +258,12 @@ export default function MemberHero({ onJoinClick, onLearnMoreClick }: MemberHero
                       {card.title}
                     </h3>
                     
-                    <span className="text-xs font-semibold text-[#5C9E7E] block mb-3">
+                    <span className="text-sm font-semibold text-[#5C9E7E] block mb-3">
                       {card.highlightText}
                     </span>
 
                     {/* Short Description */}
-                    <p className="text-sm text-[#1F1F1F]/80 leading-relaxed">
+                    <p className="text-base text-[#1F1F1F]/85 leading-relaxed">
                       {card.description}
                     </p>
                   </div>

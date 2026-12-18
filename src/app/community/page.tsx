@@ -46,7 +46,7 @@ export default function CommunityPage() {
             <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-8">
                 <div>
                     <h1 className="font-headline text-4xl font-bold md:text-5xl">Community Forum</h1>
-                    <p className="mt-2 text-lg text-foreground/80">
+                    <p className="mt-2 text-xl text-foreground/80 leading-relaxed">
                         Connect, share, and grow with peers and mentors.
                     </p>
                 </div>

@@ -40,7 +40,7 @@ export default function AiPoweredSupport() {
     <section>
       <div className="text-center mb-12">
         <h2 className="font-headline text-3xl font-bold md:text-4xl">AI-Powered Support for Your Growth</h2>
-        <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+        <p className="mt-4 max-w-3xl mx-auto text-xl leading-relaxed text-foreground/80">
             Alongside mentorship and community, our suite of AI-powered tools is here to help you learn, create, and build with confidence at every step of your journey.
         </p>
       </div>

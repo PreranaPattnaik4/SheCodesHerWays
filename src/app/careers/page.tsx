@@ -91,7 +91,7 @@ export default function CareersPage() {
         <section className="bg-secondary py-16 md:py-24">
             <div className="container mx-auto px-4 text-center">
                 <h1 className="font-headline text-4xl font-bold md:text-6xl">Grow With SheCodesHerWay</h1>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                     Join our mission to build a world where every woman has the opportunity to soar. Explore how you can contribute. Where Passion Meets Purpose to Build Something Meaningful Together
                 </p>
             </div>
@@ -104,7 +104,7 @@ export default function CareersPage() {
                         <CardTitle className="font-headline text-3xl md:text-4xl">
                           Early Core Contributor Application | SheCodesHerWay
                         </CardTitle>
-                        <CardDescription className="text-lg pt-4 text-foreground/80">
+                        <CardDescription className="text-lg md:text-xl pt-4 text-foreground/80 leading-relaxed">
                            Join the founding circle of SheCodesHerWay. We are looking for passionate individuals—including students, freshers, and working professionals—to join us as Early Core Contributors on a part-time basis.
                         </CardDescription>
                     </CardHeader>
@@ -170,7 +170,7 @@ export default function CareersPage() {
             <div className="container mx-auto px-4 sm:px-6 lg:px-8">
                  <div className="text-center mb-12">
                     <h2 className="font-headline text-3xl font-bold">Roles &amp; Responsibilities</h2>
-                    <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                    <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                         Understand the key responsibilities for each role and how you can make an impact.
                     </p>
                 </div>
@@ -193,7 +193,7 @@ export default function CareersPage() {
                                  {role.points.map((point, index) => (
                                     <li key={index} className="flex items-start gap-3">
                                         <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                                        <span className="text-sm text-foreground/80">{point}</span>
+                                        <span className="text-base text-foreground/80 leading-relaxed">{point}</span>
                                     </li>
                                  ))}
                                </ul>
@@ -206,7 +206,7 @@ export default function CareersPage() {
 
         <section className="container mx-auto px-4 pb-20 sm:px-6 lg:px-8 text-center">
             <h2 className="font-headline text-3xl font-bold">Don't see a fit?</h2>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
+            <p className="mt-4 max-w-2xl mx-auto text-xl text-foreground/80 leading-relaxed">
                 We're always open to new ideas and collaborations. If you have a different way you'd like to contribute, we'd love to hear from you.
             </p>
             <Button asChild className="mt-8">

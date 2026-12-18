@@ -17,7 +17,7 @@ export default function ApplyPage() {
             <h1 className="font-headline text-4xl font-bold md:text-5xl">Women Empowerment Program</h1>
             <h2 className="mt-2 font-headline text-3xl font-bold text-primary">{brand.programName}</h2>
             <Badge className="mt-4">Sangini Udaan : EmpowerFly — Cohort 1— Launching Soon</Badge>
-            <p className="mt-6 max-w-2xl mx-auto text-lg text-foreground/80">
+            <p className="mt-6 max-w-2xl mx-auto text-xl text-foreground/80 leading-relaxed">
               Choose your path and begin your journey to learn, lead, and rise with SheCodesHerWay.
             </p>
           </div>

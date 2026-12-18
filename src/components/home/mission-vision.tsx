@@ -14,7 +14,7 @@ export default function MissionVision() {
                     <CardTitle className="font-headline text-3xl">Our Mission</CardTitle>
                 </CardHeader>
                 <CardContent>
-                    <p className="text-lg text-foreground/80">"{brand.mission}"</p>
+                    <p className="text-lg md:text-[19px] leading-relaxed text-foreground/80">"{brand.mission}"</p>
                 </CardContent>
             </Card>
             <Card className="shadow-lg transform transition-transform hover:scale-105 duration-300 bg-white dark:bg-card">
@@ -25,7 +25,7 @@ export default function MissionVision() {
                     <CardTitle className="font-headline text-3xl">Our Vision</CardTitle>
                 </CardHeader>
                 <CardContent>
-                    <p className="text-lg text-foreground/80">{brand.vision}</p>
+                    <p className="text-lg md:text-[19px] leading-relaxed text-foreground/80">{brand.vision}</p>
                 </CardContent>
             </Card>
             <Card className="shadow-lg transform transition-transform hover:scale-105 duration-300 md:col-span-2 lg:col-span-1 bg-white dark:bg-card">
@@ -36,7 +36,7 @@ export default function MissionVision() {
                     <CardTitle className="font-headline text-3xl">Our Goal</CardTitle>
                 </CardHeader>
                 <CardContent>
-                    <p className="text-lg text-foreground/80">To support women who have skills, experience, and potential but were left behind due to life responsibilities—by helping them rediscover their strengths, rebuild confidence, and create meaningful careers on their own terms.</p>
+                    <p className="text-lg md:text-[19px] leading-relaxed text-foreground/80">To support women who have skills, experience, and potential but were left behind due to life responsibilities—by helping them rediscover their strengths, rebuild confidence, and create meaningful careers on their own terms.</p>
                 </CardContent>
             </Card>
         </div>

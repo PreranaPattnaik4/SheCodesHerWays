@@ -83,7 +83,7 @@ export default function BlogPage() {
         <section className="bg-white py-16">
             <div className="container mx-auto px-4 text-center">
                 <h1 className="font-headline text-4xl font-bold md:text-5xl">Our Blogs</h1>
-                <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-2xl mx-auto text-xl leading-relaxed text-foreground/80">
                     Insights, stories, and advice from the SheCodesHerWay community.
                 </p>
             </div>
@@ -110,7 +110,7 @@ export default function BlogPage() {
                            </CardDescription>
                        </CardHeader>
                        <CardContent className="flex-grow">
-                           <p className="text-foreground/80 line-clamp-3">{post.excerpt}</p>
+                           <p className="text-base md:text-[17px] leading-relaxed text-foreground/80 line-clamp-3">{post.excerpt}</p>
                        </CardContent>
                        <CardFooter>
                            <Button asChild variant="link" className="p-0">

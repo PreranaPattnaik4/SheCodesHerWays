@@ -18,7 +18,7 @@ const SectionCard = ({ icon, title, children }: { icon: React.ElementType, title
             </div>
             <CardTitle className="text-2xl font-bold">{title}</CardTitle>
         </CardHeader>
-        <CardContent className="prose prose-stone dark:prose-invert max-w-none text-foreground/80">
+        <CardContent className="prose prose-stone dark:prose-invert max-w-none text-foreground/80 text-base md:text-[17px] leading-relaxed">
             {children}
         </CardContent>
     </Card>
@@ -33,7 +33,7 @@ export default function ProgramPolicyPage() {
                     <div className="container mx-auto px-4 text-center">
                         <Scale className="mx-auto h-12 w-12 text-primary" />
                         <h1 className="mt-4 font-headline text-4xl font-bold md:text-6xl">Program Policies</h1>
-                        <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                        <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                             Duration, Flexibility, Evaluation & Assessment Policies for Sangini Udaan : EmpowerFly.
                         </p>
                         <Button asChild className="mt-8">
@@ -101,8 +101,8 @@ export default function ProgramPolicyPage() {
                             <p>Certificates (Participation, Diamond, Platinum) are awarded based on completion, contribution quality, and evaluation outcomes. Decisions are made by the SheCodesHerWay evaluation team.</p>
 
                             <div className="mt-8 p-4 bg-red-50 border-l-4 border-red-400 text-red-800 rounded-r-lg">
-                                <h5 className="font-semibold">Important Evaluation Clarifications</h5>
-                                <ul className="list-disc list-inside text-sm">
+                                <h5 className="font-semibold text-base">Important Evaluation Clarifications</h5>
+                                <ul className="list-disc list-inside text-base leading-relaxed mt-1">
                                     <li>All participants are evaluated fairly and transparently.</li>
                                     <li>Criteria apply equally to Tech and Non-Tech learners.</li>
                                     <li>All-in-One Track participants are evaluated based on their chosen foundation.</li>

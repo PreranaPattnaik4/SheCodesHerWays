@@ -27,7 +27,7 @@ export default function AboutFounder() {
           <div className="flex flex-col justify-center p-8 md:p-12">
             <h2 className="font-headline text-3xl font-bold">About the Founder</h2>
             <p className="mt-2 text-lg font-semibold text-primary">{brand.founder.name}</p>
-            <p className="mt-4 text-foreground/80">{brand.founder.bio}</p>
+            <p className="mt-4 text-base md:text-lg leading-relaxed text-foreground/80">{brand.founder.bio}</p>
             <Button asChild className="mt-6 w-fit" variant="outline">
               <Link href="#" target="_blank" rel="noopener noreferrer">
                 <Linkedin className="mr-2 h-4 w-4" />

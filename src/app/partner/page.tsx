@@ -16,7 +16,7 @@ export default function PartnerPage() {
         <section className="bg-secondary py-16">
           <div className="container mx-auto px-4 text-center">
             <h1 className="font-headline text-4xl font-bold md:text-5xl">Join Us</h1>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
+            <p className="mt-4 max-w-2xl mx-auto text-xl text-foreground/80 leading-relaxed">
               Join our core team or collaborate with us to help shape the future of women in tech and creative fields.
             </p>
           </div>
@@ -28,7 +28,7 @@ export default function PartnerPage() {
                     <CardTitle className="font-headline text-3xl md:text-4xl">
                       Early Core Contributor Application | SheCodesHerWay
                     </CardTitle>
-                    <CardDescription className="text-lg pt-4 text-foreground/80">
+                    <CardDescription className="text-lg md:text-xl pt-4 text-foreground/80 leading-relaxed">
                        Join the founding circle of SheCodesHerWay. We are looking for passionate individuals—including students, freshers, and working professionals—to join us as Early Core Contributors on a part-time basis.
                     </CardDescription>
                 </CardHeader>

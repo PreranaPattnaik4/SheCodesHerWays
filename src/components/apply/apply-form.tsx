@@ -159,8 +159,8 @@ export default function ApplyForm() {
                                     <RadioGroupItem value={path.id} />
                                 </FormControl>
                                 <div className="space-y-1 leading-none">
-                                    <FormLabel className="font-semibold">{path.label}</FormLabel>
-                                    <p className="text-sm text-muted-foreground">{path.description}</p>
+                                    <FormLabel className="font-semibold text-base">{path.label}</FormLabel>
+                                    <p className="text-base text-muted-foreground leading-relaxed">{path.description}</p>
                                 </div>
                                 </FormItem>
                             ))}

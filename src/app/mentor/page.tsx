@@ -40,7 +40,7 @@ export default function MentorPage() {
         <section className="bg-white py-16">
           <div className="container mx-auto px-4 text-center">
             <h1 className="font-headline text-4xl font-bold md:text-5xl">Become a Mentor</h1>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
+            <p className="mt-4 max-w-2xl mx-auto text-xl text-foreground/80 leading-relaxed">
               Share your expertise and passion to guide and inspire the next generation of women leaders and creators.
             </p>
           </div>
@@ -74,7 +74,7 @@ export default function MentorPage() {
                                         As a mentor, you'll play a crucial role in shaping the future of aspiring women in tech and creative fields.
                                     </DialogDescription>
                                 </DialogHeader>
-                                <div className="space-y-4 py-4 text-sm">
+                                <div className="space-y-4 py-4 text-base leading-relaxed">
                                     <div className="flex items-start gap-3">
                                         <Goal className="h-5 w-5 text-primary mt-0.5 flex-shrink-0"/>
                                         <p><span className="font-semibold">Make a Real Impact:</span> Help learners navigate their career paths, build confidence, and achieve their goals.</p>

@@ -58,7 +58,7 @@ export default function KnowledgeHubPage() {
           <div className="container relative mx-auto px-4 text-center">
             <Library className="mx-auto h-16 w-16 text-primary mb-6" />
             <h1 className="font-headline text-5xl font-bold md:text-7xl">Knowledge Hub</h1>
-            <p className="mt-6 max-w-3xl mx-auto text-xl text-foreground/80">
+            <p className="mt-6 max-w-3xl mx-auto text-xl md:text-2xl leading-relaxed text-foreground/80">
               Your central library for tutorials, guides, career resources, and AI learning tools. Designed to help women build their path and leave their mark.
             </p>
             
@@ -72,6 +72,35 @@ export default function KnowledgeHubPage() {
                   onChange={(e) => setSearchQuery(e.target.value)}
                 />
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Learning Academy Banner */}
+        <section className="container mx-auto px-4 pt-10">
+          <div className="rounded-2xl border border-primary/25 bg-white p-6 sm:p-8 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div className="max-w-2xl space-y-1.5">
+              <p className="text-xs font-semibold uppercase tracking-widest text-primary">
+                Structured Curriculum · 12 Departments · 192 Tutorials
+              </p>
+              <h2 className="font-headline text-2xl sm:text-3xl font-bold text-foreground">
+                SheCodesHerWay Learning Academy
+              </h2>
+              <p className="text-base sm:text-lg leading-relaxed text-muted-foreground">
+                Explore step-by-step courses across digital literacy, AI, coding, career readiness,
+                entrepreneurship, and real-brand case studies (Bella Cult, Carmen & Essénora).
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
+              <Button asChild className="rounded-full px-6">
+                <Link href="/learning-academy">
+                  Open Learning Academy
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Link>
+              </Button>
+              <Button asChild variant="outline" className="rounded-full">
+                <Link href="/learning-academy#real-brands">Real-Brand Case Studies</Link>
+              </Button>
             </div>
           </div>
         </section>

@@ -32,7 +32,7 @@ export default function AllInOneTrackPage() {
                     <div className="container mx-auto px-4 text-center">
                         <GitBranch className="mx-auto h-12 w-12 text-primary" />
                         <h1 className="mt-4 font-headline text-4xl font-bold md:text-6xl">How the All-in-One Track Works</h1>
-                        <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                        <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                             A clear explanation for learners on our guided rotation model.
                         </p>
                         <Button asChild className="mt-8">
@@ -71,7 +71,7 @@ export default function AllInOneTrackPage() {
                             <h4 className="flex items-center gap-2 mt-6"><GraduationCap size={20} />Month 3 — Live Project + Personal Vision Project</h4>
                             <p>Participants collaborate on ONE live project with SheCodesHerWay and build ONE independent final project. This final project can combine skills from different domains and is based on a single problem statement.</p>
 
-                            <p className="mt-6 text-sm text-muted-foreground p-4 bg-muted/50 rounded-lg"><strong>Evaluation Note:</strong> All-in-One learners are evaluated on growth consistency, project clarity, and cross-skill integration—not on becoming an expert in every single track.</p>
+                            <p className="mt-6 text-base text-muted-foreground p-4 bg-muted/50 rounded-lg leading-relaxed"><strong>Evaluation Note:</strong> All-in-One learners are evaluated on growth consistency, project clarity, and cross-skill integration—not on becoming an expert in every single track.</p>
                         </SectionCard>
 
                         <Separator />
@@ -80,12 +80,12 @@ export default function AllInOneTrackPage() {
                              <p>For learners in the All-in-One Track, the primary focus area is selected <strong>after</strong> final admission via a dedicated form. This ensures you can make an informed decision with clarity. You will choose one primary foundation:</p>
                              <div className="grid md:grid-cols-2 gap-6 mt-4">
                                 <Card className="p-4">
-                                    <h5 className="font-semibold">Tech Foundation</h5>
-                                    <p className="text-sm">Learners receive the complete Tech and Non-Tech syllabi for broad exposure and adaptability.</p>
+                                    <h5 className="font-semibold text-base">Tech Foundation</h5>
+                                    <p className="text-base leading-relaxed">Learners receive the complete Tech and Non-Tech syllabi for broad exposure and adaptability.</p>
                                 </Card>
                                  <Card className="p-4">
-                                    <h5 className="font-semibold">Non-Tech Digital Confidence Foundation</h5>
-                                    <p className="text-sm">Learners receive the Non-Tech syllabus only. No coding or technical learning is required, ensuring a confidence-first experience.</p>
+                                    <h5 className="font-semibold text-base">Non-Tech Digital Confidence Foundation</h5>
+                                    <p className="text-base leading-relaxed">Learners receive the Non-Tech syllabus only. No coding or technical learning is required, ensuring a confidence-first experience.</p>
                                 </Card>
                              </div>
                              <p className="mt-6 font-semibold text-primary">This structure respects diverse backgrounds, prevents pressure, and aligns with inclusive, human-centered learning standards.</p>

@@ -63,4 +63,16 @@
   body {
     @apply bg-background text-foreground;
   }
+  main p:not([class*="text-"]),
+  main li:not([class*="text-"]) {
+    font-size: 1.0625rem;
+    line-height: 1.7;
+  }
+  @media (min-width: 768px) {
+    main p:not([class*="text-"]),
+    main li:not([class*="text-"]) {
+      font-size: 1.125rem;
+      line-height: 1.75;
+    }
+  }
 }

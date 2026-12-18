@@ -49,7 +49,7 @@ export default function CommunityVision() {
         <div className="container mx-auto px-4">
             <div className="text-center mb-12">
                 <h2 className="font-headline text-3xl font-bold md:text-4xl">Voices, Vision & the Journey We’re Building</h2>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl leading-relaxed text-foreground/80">
                     A look into our purpose, progress, and the path we're paving together.
                 </p>
             </div>
@@ -75,13 +75,13 @@ export default function CommunityVision() {
                                 </div>
                                 <div className="space-y-4 mt-4">
                                     {testimonials.map(testimonial => (
-                                        <blockquote key={testimonial.author} className="border-l-4 border-primary pl-4 italic text-sm">
+                                        <blockquote key={testimonial.author} className="border-l-4 border-primary pl-4 italic text-base leading-relaxed">
                                             <p>"{testimonial.quote}"</p>
-                                            <footer className="mt-1 text-xs text-foreground/80 not-italic">— {testimonial.author}</footer>
+                                            <footer className="mt-1 text-sm text-foreground/80 not-italic">— {testimonial.author}</footer>
                                         </blockquote>
                                     ))}
                                 </div>
-                                <p className="text-xs text-muted-foreground mt-6">These are not results — they are intent, trust, and belief, and they matter deeply at the beginning.</p>
+                                <p className="text-sm text-muted-foreground mt-6 leading-relaxed">These are not results — they are intent, trust, and belief, and they matter deeply at the beginning.</p>
                             </CardContent>
                         </Card>
                     </CarouselItem>
@@ -116,8 +116,8 @@ export default function CommunityVision() {
                                 <div className="flex-grow flex items-center justify-center text-primary/30">
                                     <Milestone className="h-24 w-24" />
                                 </div>
-                                <p>We are currently preparing our first {brand.programName} cohort. Our focus right now is not rapid scale, but strong foundations:</p>
-                                <ul className="list-disc list-inside space-y-2 text-sm text-foreground/80">
+                                <p className="text-base leading-relaxed">We are currently preparing our first {brand.programName} cohort. Our focus right now is not rapid scale, but strong foundations:</p>
+                                <ul className="list-disc list-inside space-y-2 text-base leading-relaxed text-foreground/80">
                                     <li>Listening deeply to our community</li>
                                     <li>Building thoughtfully designed journeys</li>
                                     <li>Creating meaningful early outcomes</li>
@@ -139,14 +139,14 @@ export default function CommunityVision() {
                                 <div className="flex-grow flex items-center justify-center text-primary/30">
                                     <TrendingUp className="h-24 w-24" />
                                 </div>
-                                <p className="my-4 text-sm text-muted-foreground">While outcomes are still ahead, these early signals guide our direction:</p>
-                                <ul className="space-y-2 list-disc list-inside text-sm">
+                                <p className="my-4 text-base text-muted-foreground leading-relaxed">While outcomes are still ahead, these early signals guide our direction:</p>
+                                <ul className="space-y-2 list-disc list-inside text-base leading-relaxed">
                                     <li>Growing number of women signing up</li>
                                     <li>Active blog contributors sharing their voices</li>
                                     <li>Mentors expressing interest in guiding cohorts</li>
                                     <li>Community engagement through ideas &amp; goals</li>
                                 </ul>
-                                <p className="text-xs text-muted-foreground mt-6">These are not final results — they are proof of belief and participation.</p>
+                                <p className="text-sm text-muted-foreground mt-6 leading-relaxed">These are not final results — they are proof of belief and participation.</p>
                             </CardContent>
                         </Card>
                     </CarouselItem>
@@ -165,8 +165,8 @@ export default function CommunityVision() {
                                 </div>
                                 {journeySteps.map(step => (
                                     <div key={step.stage}>
-                                        <h4 className="font-semibold">{step.stage}</h4>
-                                        <p className="text-sm text-foreground/80">{step.description}</p>
+                                        <h4 className="font-semibold text-base">{step.stage}</h4>
+                                        <p className="text-base leading-relaxed text-foreground/80">{step.description}</p>
                                     </div>
                                 ))}
                                 <p className="font-semibold text-primary pt-4">This is the transformation we are building towards — together.</p>

@@ -35,7 +35,7 @@ export default function ContactPage() {
         <section className="bg-white py-16">
           <div className="container mx-auto px-4 text-center">
             <h1 className="font-headline text-4xl font-bold md:text-5xl">Contact Us</h1>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
+            <p className="mt-4 max-w-2xl mx-auto text-xl text-foreground/80 leading-relaxed">
               Have a question or want to collaborate? We'd love to hear from you.
             </p>
           </div>

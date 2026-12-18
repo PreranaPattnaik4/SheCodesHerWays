@@ -85,7 +85,7 @@ export default function ProgramStructurePage() {
                     <div className="container mx-auto px-4 text-center">
                         <GitBranch className="mx-auto h-12 w-12 text-primary" />
                         <h1 className="mt-4 font-headline text-4xl font-bold md:text-6xl">Program Structure &amp; Timeline</h1>
-                        <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                        <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                             A detailed look at the 3-month journey of Sangini Udaan : EmpowerFly.
                         </p>
                         <div className="mt-8 flex justify-center gap-4">
@@ -175,7 +175,7 @@ export default function ProgramStructurePage() {
                                                         <CardHeader>
                                                             <CardTitle className="text-lg">{month.projectStructure.project1.title}</CardTitle>
                                                         </CardHeader>
-                                                        <CardContent className="text-sm space-y-2">
+                                                        <CardContent className="text-base space-y-2 leading-relaxed">
                                                             <p><strong>Duration:</strong> {month.projectStructure.project1.duration}</p>
                                                             <p><strong>Nature:</strong> {month.projectStructure.project1.nature}</p>
                                                             <p><strong>Scope:</strong> {month.projectStructure.project1.scope}</p>
@@ -186,13 +186,13 @@ export default function ProgramStructurePage() {
                                                         <CardHeader>
                                                             <CardTitle className="text-lg">{month.projectStructure.project2.title}</CardTitle>
                                                         </CardHeader>
-                                                        <CardContent className="text-sm space-y-2">
+                                                        <CardContent className="text-base space-y-2 leading-relaxed">
                                                             <p>{month.projectStructure.project2.description}</p>
                                                         </CardContent>
                                                     </Card>
                                                     <div className="p-4 bg-blue-50 border-l-4 border-blue-400 text-blue-800 rounded-r-lg">
-                                                        <h5 className="font-semibold">Important Clarification</h5>
-                                                        <p className="text-sm">{month.projectStructure.clarification}</p>
+                                                        <h5 className="font-semibold text-base">Important Clarification</h5>
+                                                        <p className="text-base leading-relaxed mt-1">{month.projectStructure.clarification}</p>
                                                     </div>
                                                 </div>
                                             </div>
@@ -206,7 +206,7 @@ export default function ProgramStructurePage() {
                                         )}
 
                                         {month.extensionNote && (
-                                            <div className="p-4 bg-amber-50 border-l-4 border-amber-400 text-amber-800 rounded-r-lg text-sm">
+                                            <div className="p-4 bg-amber-50 border-l-4 border-amber-400 text-amber-800 rounded-r-lg text-base leading-relaxed">
                                                 <p>{month.extensionNote}</p>
                                             </div>
                                         )}

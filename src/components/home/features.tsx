@@ -172,7 +172,7 @@ export default function Features() {
     <section>
       <div className="text-center mb-12">
         <h2 className="font-headline text-3xl font-bold md:text-4xl">The Features You Need, The Community You Want</h2>
-        <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
+        <p className="mt-4 max-w-2xl mx-auto text-xl leading-relaxed text-foreground/80">
           All the tools and resources to help you learn, lead, and grow.
         </p>
       </div>

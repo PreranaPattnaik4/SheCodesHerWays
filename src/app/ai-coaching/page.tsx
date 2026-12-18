@@ -95,7 +95,7 @@ export default function AiCoachingPage() {
             <div className="container relative mx-auto px-4 text-center">
                 <LogoIcon className="mx-auto h-12 w-12 text-primary" />
                 <h1 className="mt-4 font-headline text-4xl font-bold md:text-6xl">EmpowerFly AI Coach &amp; Tools</h1>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                     Explore our suite of AI-powered tools designed to help you learn, create, and grow with confidence.
                 </p>
             </div>
@@ -112,7 +112,7 @@ export default function AiCoachingPage() {
                              <h2 className="font-headline text-3xl font-bold">EmpowerFly Assistant</h2>
                         </div>
                        <Badge variant="secondary">Powered by Google Gemini</Badge>
-                        <p className="text-foreground/80 my-6 text-lg">
+                        <p className="text-foreground/80 my-6 text-lg md:text-xl leading-relaxed">
                             Your personal AI guide is here to help you navigate your journey. Ask questions about our programs, get advice on your career path, or brainstorm ideas for your next project. The EmpowerFly Assistant is available 24/7 to provide support and guidance whenever you need it.
                         </p>
                         <Button asChild className="w-fit" size="lg">
@@ -148,7 +148,7 @@ export default function AiCoachingPage() {
                                     {aiCoachTool.features.map((feature, index) => (
                                         <li key={index} className="flex items-start gap-2">
                                             <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                                            <span className="text-sm text-foreground/80">{feature}</span>
+                                            <span className="text-base text-foreground/80">{feature}</span>
                                         </li>
                                     ))}
                                 </ul>
@@ -186,7 +186,7 @@ export default function AiCoachingPage() {
                                         {tool.features.map((feature, index) => (
                                             <li key={index} className="flex items-start gap-2">
                                                 <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                                                <span className="text-sm text-foreground/80">{feature}</span>
+                                                <span className="text-base text-foreground/80">{feature}</span>
                                             </li>
                                         ))}
                                     </ul>
@@ -247,7 +247,7 @@ export default function AiCoachingPage() {
             <div className="container mx-auto px-4 max-w-3xl text-center">
                  <ShieldCheck className="mx-auto h-12 w-12 text-primary" />
                  <h2 className="mt-4 font-headline text-3xl font-bold">Built with Care &amp; Responsibility</h2>
-                 <p className="mt-4 text-lg text-foreground/80">
+                 <p className="mt-4 text-lg md:text-xl text-foreground/80 leading-relaxed">
                     At SheCodesHerWay, we are committed to developing AI tools that are not only powerful but also ethical and responsible. Our goal is to empower you while ensuring fairness, transparency, and respect for privacy. We design our AI to assist, not replace, human creativity and potential.
                  </p>
             </div>
@@ -299,12 +299,12 @@ export default function AiCoachingPage() {
                                 <h4 className="font-semibold text-lg flex items-center gap-2"><Info className="text-accent-foreground"/> Important Note: Prototype Phase</h4>
                                 <div className="mt-2 space-y-4 text-accent-foreground/90">
                                     <p>This platform is currently in its <strong>prototype stage</strong>.</p>
-                                    <ul className="space-y-2 list-disc list-inside text-sm">
+                                    <ul className="space-y-2 list-disc list-inside text-base">
                                         <li>All AI features, tools and coaching modules displayed on this website are under active development and testing.</li>
                                         <li>Some functionalities may be limited, partially available or marked as coming soon.</li>
                                     </ul>
                                     <h5 className="font-semibold pt-2">What This Means for Users</h5>
-                                    <ul className="space-y-2 list-disc list-inside text-sm">
+                                    <ul className="space-y-2 list-disc list-inside text-base">
                                         <li>The platform is currently available for demonstration and early access purposes</li>
                                         <li>AI Coaching and advanced AI tools will be fully enabled soon</li>
                                         <li>Features will be rolled out gradually for all users</li>
@@ -315,7 +315,7 @@ export default function AiCoachingPage() {
                         </div>
                         <div className="bg-muted/80 p-4 rounded-lg text-center mt-8">
                              <h4 className="font-semibold text-lg">Technology Transparency</h4>
-                             <p className="text-sm text-muted-foreground mt-2 max-w-3xl mx-auto">This prototype is built using Firebase AI Studio and Google’s AI focused technology stack, ensuring a secure, scalable and future ready foundation. We are actively working to make all AI powered features fully available very soon for our community. Thank you for being part of the early journey with EmpowerFly by SheCodesHerWay, a platform built to help women grow, learn and lead with confidence.</p>
+                             <p className="text-base text-muted-foreground mt-2 max-w-3xl mx-auto leading-relaxed">This prototype is built using Firebase AI Studio and Google’s AI focused technology stack, ensuring a secure, scalable and future ready foundation. We are actively working to make all AI powered features fully available very soon for our community. Thank you for being part of the early journey with EmpowerFly by SheCodesHerWay, a platform built to help women grow, learn and lead with confidence.</p>
                         </div>
                     </CardContent>
                 </Card>

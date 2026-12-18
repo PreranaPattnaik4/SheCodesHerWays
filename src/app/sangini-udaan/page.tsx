@@ -76,7 +76,7 @@ export default function SanginiUdaanPage() {
                                 Sangini Udaan : EmpowerFly
                             </h1>
                             <p className="mt-2 text-2xl font-medium drop-shadow-sm md:text-3xl">The Pathway From Learning to Leadership</p>
-                            <p className="mt-6 max-w-3xl mx-auto text-lg font-medium drop-shadow-sm md:text-xl">
+                            <p className="mt-6 max-w-3xl mx-auto text-xl font-medium leading-relaxed drop-shadow-sm md:text-2xl">
                                 Welcome, Sangini! Every woman’s journey is unique — choose how you want to grow, learn, and lead with SheCodesHerWay.
                             </p>
                         </div>
@@ -89,10 +89,10 @@ export default function SanginiUdaanPage() {
                         <section className="text-center bg-accent/30 py-12 rounded-lg">
                             <Badge variant="secondary" className="mb-4">Starting Soon</Badge>
                             <h2 className="font-headline text-3xl font-bold">Sangini Udaan : EmpowerFly — Cohort 1</h2>
-                            <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                            <p className="mt-4 max-w-3xl mx-auto text-xl leading-relaxed text-foreground/80">
                                 A very warm welcome to all the participants and mentors joining our founding cohort! We are thrilled to have you on this journey of growth, learning, and empowerment. Together, we will build something truly special.
                             </p>
-                             <p className="mt-6 text-foreground/80">
+                             <p className="mt-6 text-lg text-foreground/80">
                                 Stay updated with our latest announcements and follow our journey on social media!
                             </p>
                             <Button asChild>
@@ -187,7 +187,7 @@ export default function SanginiUdaanPage() {
                                                 <CardTitle className="text-2xl">{path.title}</CardTitle>
                                             </CardHeader>
                                             <CardContent className="flex-grow">
-                                                <p className="text-foreground/80">{path.description}</p>
+                                                <p className="text-base md:text-[17px] leading-relaxed text-foreground/80">{path.description}</p>
                                             </CardContent>
                                             <CardFooter>
                                                 <Button asChild>
@@ -202,7 +202,7 @@ export default function SanginiUdaanPage() {
                             <div className="mt-16">
                                 <div className="text-center mb-12">
                                     <h2 className="font-headline text-3xl font-bold md:text-4xl">Core Program Foundations</h2>
-                                    <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
+                                    <p className="mt-4 max-w-2xl mx-auto text-xl leading-relaxed text-foreground/80">
                                         These principles are integrated into every learning path to ensure a holistic, modern, and ethical growth experience.
                                     </p>
                                 </div>
@@ -214,21 +214,21 @@ export default function SanginiUdaanPage() {
                                     <CardContent className="space-y-8">
                                         <div>
                                             <h3 className="font-bold text-lg mb-2 flex items-center gap-2"><Lightbulb className="h-5 w-5 text-primary"/>What This Means</h3>
-                                            <p>Vibe Coding, Prompt Writing & Responsible AI are not separate tracks. They are core foundations integrated across all Sangini Udaan : EmpowerFly programs, adapted to each learner’s journey and background.</p>
+                                            <p className="text-base md:text-[17px] leading-relaxed">Vibe Coding, Prompt Writing & Responsible AI are not separate tracks. They are core foundations integrated across all Sangini Udaan : EmpowerFly programs, adapted to each learner’s journey and background.</p>
                                         </div>
                                         <div className="grid md:grid-cols-2 gap-8">
                                             <div>
                                                 <h4 className="font-semibold mb-2 flex items-center gap-2"><Code className="h-5 w-5 text-primary"/>Vibe Coding Explained</h4>
-                                                <p className="text-sm text-foreground/80">An inclusive, human-centered approach to building with technology using AI-assisted creation, natural language, and intuition-driven problem-solving. It enables beginners and non-tech users to build and experiment without fear of complex code.</p>
+                                                <p className="text-base leading-relaxed text-foreground/80">An inclusive, human-centered approach to building with technology using AI-assisted creation, natural language, and intuition-driven problem-solving. It enables beginners and non-tech users to build and experiment without fear of complex code.</p>
                                             </div>
                                             <div>
                                                 <h4 className="font-semibold mb-2 flex items-center gap-2"><Pilcrow className="h-5 w-5 text-primary"/>Prompt Writing as a Core Life Skill</h4>
-                                                <p className="text-sm text-foreground/80">Taught as a communication and problem-solving skill, not just a technical concept. Participants learn to write clear, goal-oriented prompts for content, creativity, learning, and planning, while keeping human originality central.</p>
+                                                <p className="text-base leading-relaxed text-foreground/80">Taught as a communication and problem-solving skill, not just a technical concept. Participants learn to write clear, goal-oriented prompts for content, creativity, learning, and planning, while keeping human originality central.</p>
                                             </div>
                                         </div>
                                         <div>
                                             <h4 className="font-semibold mb-2 flex items-center gap-2"><BrainCircuit className="h-5 w-5 text-primary"/>Responsible AI Foundation</h4>
-                                            <p className="text-sm text-foreground/80">A mandatory foundation covering human-centered AI usage, transparency, bias awareness, data privacy, and accountability. Ethical AI practices are applied through real projects and scenarios.</p>
+                                            <p className="text-base leading-relaxed text-foreground/80">A mandatory foundation covering human-centered AI usage, transparency, bias awareness, data privacy, and accountability. Ethical AI practices are applied through real projects and scenarios.</p>
                                         </div>
                                     </CardContent>
                                 </Card>

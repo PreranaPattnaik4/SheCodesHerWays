@@ -21,7 +21,7 @@ const SectionCard = ({ icon: Icon, title, badgeText, children }: { icon: React.E
             </div>
             {badgeText && <Badge variant="secondary">{badgeText}</Badge>}
         </CardHeader>
-        <CardContent className="prose prose-stone dark:prose-invert max-w-none text-foreground/80">
+        <CardContent className="prose prose-stone dark:prose-invert max-w-none text-foreground/80 text-base md:text-[17px] leading-relaxed">
             {children}
         </CardContent>
     </Card>
@@ -36,7 +36,7 @@ export default function TeamCulturePage() {
             <div className="container mx-auto px-4 text-center">
                 <Handshake className="mx-auto h-12 w-12 text-primary" />
                 <h1 className="mt-4 font-headline text-4xl font-bold md:text-6xl">Team Culture, Ownership & Professional Workflow</h1>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                     We work as a real team, with trust, responsibility, and professionalism at the core.
                 </p>
             </div>

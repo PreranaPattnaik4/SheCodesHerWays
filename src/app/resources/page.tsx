@@ -165,7 +165,7 @@ export default function ResourcesPage() {
             />
             <div className="container relative mx-auto px-4 text-center">
                 <h1 className="font-headline text-4xl font-bold md:text-6xl">Resources</h1>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                     Explore curated resources, guides, and references to support your learning and project work. Access downloadable content and important materials from trusted sources—all in one place.
                 </p>
             </div>
@@ -182,7 +182,7 @@ export default function ResourcesPage() {
             
             <div className="text-center mb-12">
                 <h2 className="font-headline text-3xl font-bold md:text-4xl">Project Samples</h2>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                     Get inspired with these beginner-friendly sample projects from our learning tracks.
                 </p>
             </div>
@@ -209,7 +209,7 @@ export default function ResourcesPage() {
                                 {project.tasks.map((task, i) => (
                                     <li key={i} className="flex items-start gap-2">
                                         <CheckCircle2 className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
-                                        <span className="text-sm text-foreground/80">{task}</span>
+                                        <span className="text-base text-foreground/80">{task}</span>
                                     </li>
                                 ))}
                             </ul>

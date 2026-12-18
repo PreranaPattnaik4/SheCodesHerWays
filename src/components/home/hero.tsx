@@ -31,7 +31,7 @@ export default function Hero() {
           <h1 className="font-headline text-5xl font-extrabold tracking-tight drop-shadow-md sm:text-6xl md:text-7xl lg:text-8xl">
             {brand.name}
           </h1>
-          <p className="mt-6 max-w-2xl mx-auto text-lg font-medium drop-shadow-sm md:text-xl">
+          <p className="mt-6 max-w-2xl mx-auto text-xl font-medium leading-relaxed drop-shadow-sm md:text-2xl">
             {brand.mission}
           </p>
           

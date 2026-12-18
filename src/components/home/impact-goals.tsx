@@ -38,7 +38,7 @@ export default function ImpactGoals() {
     <section>
         <div className="text-center mb-16">
             <h2 className="font-headline text-3xl font-bold md:text-4xl">Our Impact Goals (2026-2027)</h2>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
+            <p className="mt-4 max-w-2xl mx-auto text-xl leading-relaxed text-foreground/80">
                 We are committed to making a tangible difference in the lives of women across India.
             </p>
         </div>
@@ -52,7 +52,7 @@ export default function ImpactGoals() {
                         <CardTitle className="pt-4">{goal.title}</CardTitle>
                     </CardHeader>
                     <CardContent>
-                        <p className="text-foreground/80">{goal.description}</p>
+                        <p className="text-base md:text-[17px] leading-relaxed text-foreground/80">{goal.description}</p>
                     </CardContent>
                 </Card>
             ))}

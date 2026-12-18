@@ -47,7 +47,7 @@ export default function ImpactEcosystemPage() {
                     <div className="container relative mx-auto px-4 text-center">
                         <Rocket className="mx-auto h-12 w-12 text-primary" />
                         <h1 className="mt-4 font-headline text-4xl font-bold md:text-6xl">Impact & Ecosystem</h1>
-                        <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                        <p className="mt-4 max-w-3xl mx-auto text-xl leading-relaxed text-foreground/80">
                             SheCodesHerWay: Team Structure, Program Capacity & Annual Impact Framework (Pre-Seed Stage | Final Version)
                         </p>
                     </div>
@@ -149,7 +149,7 @@ export default function ImpactEcosystemPage() {
                             </Table>
                             <div className="mt-4 p-4 bg-blue-50 border-l-4 border-blue-400 text-blue-800 rounded-r-lg">
                                 <h5 className="font-semibold">Public Communication:</h5>
-                                <p className="text-sm">“Nearly 1,000 women empowered annually through SheCodesHerWay programs.” This framing is honest, credible, and mission-aligned.</p>
+                                <p className="text-base leading-relaxed">“Nearly 1,000 women empowered annually through SheCodesHerWay programs.” This framing is honest, credible, and mission-aligned.</p>
                             </div>
                         </SectionCard>
 
@@ -216,7 +216,7 @@ export default function ImpactEcosystemPage() {
                              <div className="mt-6 p-4 bg-blue-50 border-l-4 border-blue-400 text-blue-800 rounded-r-lg">
                                 <h5 className="font-semibold flex items-center gap-2"><BrainCircuit size={20}/> Founder-Ready Explanation (Use Anywhere)</h5>
                                 <blockquote className="border-l-0 pl-0 italic mt-2">“Our programs are supported by a hybrid ecosystem—human mentors, contributors, and our AI-powered EmpowerFly Assistant—ensuring learners receive guidance not just during sessions, but 24/7.”</blockquote>
-                                <p className="mt-2 text-sm">This sounds: ✔ Thoughtful ✔ Scalable ✔ AI-responsible ✔ Future-ready</p>
+                                <p className="mt-2 text-base">This sounds: ✔ Thoughtful ✔ Scalable ✔ AI-responsible ✔ Future-ready</p>
                             </div>
                         </SectionCard>
                         

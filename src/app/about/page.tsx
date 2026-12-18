@@ -159,8 +159,8 @@ export default function AboutPage() {
                                 </div>
                                  <div className="mt-8">
                                     <div className="text-2xl sm:text-4xl font-bold text-foreground/80 break-words">{brand.name}</div>
-                                    <p className="font-headline text-lg text-foreground/80 mt-2">{brand.mission}</p>
-                                    <p className="text-lg text-foreground mt-4">
+                                    <p className="font-headline text-xl text-foreground/80 mt-2">{brand.mission}</p>
+                                    <p className="text-lg md:text-xl leading-relaxed text-foreground mt-4">
                                         {brand.name} is officially stepping into a new chapter as a purpose-driven, women-led empowerment platform. Built to inspire, uplift, and guide women, the platform supports them in learning, leading, and rising—together.
                                     </p>
                                      <div className="mt-6 flex items-center gap-4">
@@ -201,7 +201,7 @@ export default function AboutPage() {
                                         <CardTitle className="font-headline text-3xl">Mission</CardTitle>
                                     </CardHeader>
                                     <CardContent>
-                                        <p className="text-lg text-foreground/80">To empower women with digital learning, mentorship, leadership development, and emotional strength, while building a global community that celebrates creativity, collaboration, and courage.</p>
+                                        <p className="text-lg md:text-[19px] leading-relaxed text-foreground/80">To empower women with digital learning, mentorship, leadership development, and emotional strength, while building a global community that celebrates creativity, collaboration, and courage.</p>
                                     </CardContent>
                                 </Card>
                                 <Card className="shadow-lg bg-white">
@@ -209,7 +209,7 @@ export default function AboutPage() {
                                         <CardTitle className="font-headline text-3xl">Vision</CardTitle>
                                     </CardHeader>
                                     <CardContent>
-                                        <p className="text-lg text-foreground/80">To create a world where every woman has the resources, the opportunities, and the confidence to step into her fullest potential.</p>
+                                        <p className="text-lg md:text-[19px] leading-relaxed text-foreground/80">To create a world where every woman has the resources, the opportunities, and the confidence to step into her fullest potential.</p>
                                     </CardContent>
                                 </Card>
                             </div>
@@ -222,7 +222,7 @@ export default function AboutPage() {
                             <div className="text-center">
                                 <h2 className="font-headline text-3xl font-bold md:text-4xl">Our Flagship Program: {brand.programName}</h2>
                                 <p className="mt-4 text-2xl text-primary italic">“Empower Her to Fly Beyond Limits.”</p>
-                                <p className="mt-6 text-lg text-foreground/80">
+                                <p className="mt-6 text-lg md:text-xl leading-relaxed text-foreground/80">
                                     Sangini Udaan : EmpowerFly is the heart of {brand.name}—a guided mentorship and growth journey created to help women build skills, confidence, and clarity across technology, creativity, business, and leadership. This is more than a learning experience; it is a women-led, supportive journey where growth is intentional, guidance is genuine, and every woman is encouraged to move forward at her own pace.
                                 </p>
                                 <Button asChild size="lg" className="mt-8">
@@ -329,7 +329,7 @@ export default function AboutPage() {
                                         {member.hiringSoon ? (
                                             <Badge variant="secondary" className="mt-2">Hiring Soon</Badge>
                                         ) : (
-                                            <p className="mt-2 text-foreground/80 text-sm flex-grow">{member.description}</p>
+                                            <p className="mt-2 text-foreground/80 text-base leading-relaxed flex-grow">{member.description}</p>
                                         )}
                                         {member.socials && (
                                             <div className="mt-4 flex items-center gap-4">
@@ -386,7 +386,7 @@ export default function AboutPage() {
                                     </ul>
                                     <div className="mt-8 text-center bg-background/50 p-4 rounded-lg">
                                         <p className="font-semibold text-lg">📝 Flexible, experience-driven collaboration – learn, contribute, and grow in a real startup environment.</p>
-                                        <p className="text-sm mt-2"><span className="font-bold">⚖️ Important:</span> This is voluntary, unpaid, and non-employment collaboration, designed for impact, learning, and skill-building.</p>
+                                        <p className="text-base mt-2 leading-relaxed"><span className="font-bold">⚖️ Important:</span> This is voluntary, unpaid, and non-employment collaboration, designed for impact, learning, and skill-building.</p>
                                         <Button asChild variant="link" className="mt-2">
                                             <Link href="/collaboration-policy">
                                                 <FileText className="mr-2"/> Read the full Collaboration Guidelines here
@@ -404,7 +404,7 @@ export default function AboutPage() {
 
                         <section className="max-w-4xl mx-auto text-center">
                             <h2 className="font-headline text-3xl font-bold md:text-4xl">Join the Movement</h2>
-                            <p className="mt-4 text-lg text-foreground/80">
+                            <p className="mt-4 text-lg md:text-xl leading-relaxed text-foreground/80">
                                 {brand.name} isn’t just a startup — it’s a movement of women who dare to dream, build, and rise together. Whether you want to learn a new skill, start your career, or launch your own venture, we’re here to guide, mentor, and celebrate your journey.
                             </p>
                              <Button asChild size="lg" className="mt-8">

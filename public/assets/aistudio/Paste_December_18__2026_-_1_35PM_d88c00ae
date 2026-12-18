@@ -1,0 +1,811 @@
+Let's build this as a proper educational knowledge hub for **SheCodesHerWay**, not just a list of random tutorials.
+
+My recommendation is to create a structured **SheCodesHerWay Learning Academy** where women can find tutorials from beginner to advanced level, follow learning paths, complete practical projects and download useful resources.
+
+The platform should support three major journeys:
+
+1. **Get Ready for a Career** – Learn skills, prepare for interviews and become workplace-ready.
+2. **Build Your Own Business** – Learn entrepreneurship, create products and launch startups.
+3. **Become Independent** – Develop digital skills, freelance, create services and earn independently.
+
+Below is the proposed tutorial catalogue, followed by a master AI prompt you can use to generate the actual lessons.
+
+# **SheCodesHerWay – Learning Academy Master Plan**
+
+# **SheCodesHerWay**
+
+## **Learn. Grow. Build. Lead.**
+
+A practical learning ecosystem designed to help women develop skills, pursue careers, build businesses and become independent.
+
+**Learn**
+
+Knowledge
+
+**Grow**
+
+Careers
+
+**Build**
+
+Businesses
+
+# **Part 1. Complete tutorial catalogue**
+
+I recommend starting with these 12 learning departments.
+
+## **01. Digital Literacy & Computer Fundamentals**
+
+[Madagascar Tefl Tesol Courses Platform](https://images.openai.com/static-rsc-4/A4b0YHZmDOob6RKcTec6y4YH4ze55A7sH-grtfHEYGD8_iBS1cHf1Yb0qsIW4cKb6KTrh8M0_CL9xFcN5AuIxcVDnaqJ5P0X94kdU3IHKRtuuf4oQw4d4VqeZ2ql66e-RAR3fWbwOfNghS-cYt2dW6pCcs5s3u_Tq8-nIlSIrVo?purpose=inline)
+
+**Purpose:** Help beginners become confident using computers and digital tools.
+
+Beginner friendly
+
+| Tutorial ID | Tutorial title                             |
+| ----------- | ------------------------------------------ |
+| DL01        | Computer Fundamentals for Beginners        |
+| DL02        | Understanding Hardware and Software        |
+| DL03        | Windows Operating System Basics            |
+| DL04        | Managing Files and Folders                 |
+| DL05        | Internet and Web Browsing                  |
+| DL06        | Email Writing and Management               |
+| DL07        | Google Workspace Essentials                |
+| DL08        | Microsoft Word, Excel and PowerPoint       |
+| DL09        | Online Safety and Cybersecurity            |
+| DL10        | Digital Productivity Tools                 |
+| DL11        | Cloud Storage and File Sharing             |
+| DL12        | Essential Digital Skills for the Workplace |
+
+**Practical activities:** Create a professional document, prepare a spreadsheet, organise digital files and send a professional email.
+
+## **02. Programming, Technology & Software Development**
+
+[Senior Female Software Developer Coding in Modern Tech Office with Multiple Monitors. Software developer, artificial intelligence and programming.](https://images.openai.com/static-rsc-4/gVyv_sEVa-Lk4Xs7NeKnRSC_DueNoqLPgyWNiptd6PVR0OmJ3HMbNLgXmpcLSS8DVQfK0qWWibMYP1xr9cscbgJ-EpTg-_PJ83im6Ph7YDdn2TwbyZLyxBJTUB6ZK9nGx66ZIRXuKsFSvPSVVBYS2T9t4ZM3evlh45vjI2bEzaxca6JXBiuaKRQU6U4fBDS_?purpose=inline)
+
+**Purpose:** Help women enter technology careers and develop software.
+
+| Tutorial ID | Tutorial title                  |
+| ----------- | ------------------------------- |
+| TECH01      | Introduction to Programming     |
+| TECH02      | HTML for Beginners              |
+| TECH03      | CSS and Website Styling         |
+| TECH04      | JavaScript Fundamentals         |
+| TECH05      | Python Programming              |
+| TECH06      | Python Projects for Beginners   |
+| TECH07      | SQL and Database Fundamentals   |
+| TECH08      | Git and GitHub                  |
+| TECH09      | Data Structures and Algorithms  |
+| TECH10      | React.js Fundamentals           |
+| TECH11      | API Development and Integration |
+| TECH12      | Backend Development with Python |
+| TECH13      | Web Application Development     |
+| TECH14      | Software Testing Fundamentals   |
+| TECH15      | Deploying Your First Website    |
+
+**Practical projects:** Personal portfolio website, calculator, task manager, database application and a simple full-stack application.
+
+## **03. Artificial Intelligence & Emerging Technologies**
+
+[How Unlimited Access To AI Tools Shapes User Creativity?](https://images.openai.com/static-rsc-4/Zytegy9vVVw0rSQk7ZkrN-1ADQICyTHboHFYMm6_chPRqNN1_DLkYCE41TT1G0OKVSE4jr4VnuSnJlDNKp873KExXATL_S-RPOBpA6bZhSBWLx_Uw02Bw7gLev_u4NHL0FkEeMDPtP3yK5AsGG3erioqvwx9s3a3ChTLt-36rYM?purpose=inline)
+
+**Purpose:** Make AI accessible to beginners, professionals and aspiring AI entrepreneurs.
+
+| Tutorial ID | Tutorial title                          |
+| ----------- | --------------------------------------- |
+| AI01        | Introduction to Artificial Intelligence |
+| AI02        | Understanding Machine Learning          |
+| AI03        | Introduction to Generative AI           |
+| AI04        | Prompt Engineering Fundamentals         |
+| AI05        | ChatGPT for Everyday Productivity       |
+| AI06        | Gemini and Google AI Tools              |
+| AI07        | AI for Content Creation                 |
+| AI08        | AI Image Generation                     |
+| AI09        | AI for Presentations and Documents      |
+| AI10        | Python for Machine Learning             |
+| AI11        | Introduction to NLP                     |
+| AI12        | Building AI Applications                |
+| AI13        | Introduction to AI Agents               |
+| AI14        | No-Code AI Automation                   |
+| AI15        | AI for Small Business                   |
+| AI16        | Responsible AI and AI Ethics            |
+
+**Practical projects:** AI content assistant, AI chatbot, image-generation project, business automation and an AI-powered prototype.
+
+## **04. Career Development & Job Readiness**
+
+[Ready for her interview](https://images.openai.com/static-rsc-4/gWYq0aJ-sXJOLRj_StZRn8Vv7IzaV8tO3RKwTFd1F3-gXbLzJ-sIOTT4fUr7UKCuGgcZ15eEcgPCvGbPQqPwavSH3jjCKSsrKpy7oyT0ZjL9Z-Jf_i8B4h99txhdDznbrFlW4J76Snp-TjpKhCKvSsXzUWxZI8c10-BDxwLePHJsfnDHLau5UHr1SjzH6UNb?purpose=inline)
+
+**Purpose:** Prepare women to apply for jobs, join organisations and grow professionally.
+
+Core department
+
+| Tutorial ID | Tutorial title                                   |
+| ----------- | ------------------------------------------------ |
+| CAREER01    | Discover Your Strengths and Career Interests     |
+| CAREER02    | How to Choose the Right Career                   |
+| CAREER03    | Creating a Professional Resume                   |
+| CAREER04    | Writing an Effective Cover Letter                |
+| CAREER05    | Building a LinkedIn Profile                      |
+| CAREER06    | Creating a Professional Portfolio                |
+| CAREER07    | Understanding Job Descriptions                   |
+| CAREER08    | How to Apply for Jobs                            |
+| CAREER09    | Interview Preparation Fundamentals               |
+| CAREER10    | Common HR Interview Questions                    |
+| CAREER11    | Technical Interview Preparation                  |
+| CAREER12    | Aptitude and Logical Reasoning                   |
+| CAREER13    | Group Discussion Preparation                     |
+| CAREER14    | Mock Interview Practice                          |
+| CAREER15    | Salary Negotiation Fundamentals                  |
+| CAREER16    | Understanding Corporate Culture                  |
+| CAREER17    | Workplace Communication                          |
+| CAREER18    | Remote Work Readiness                            |
+| CAREER19    | Career Restart After a Break                     |
+| CAREER20    | Returning to Work After Motherhood or Caregiving |
+
+**Practical projects:** Create a resume, complete a mock interview, build a LinkedIn profile and prepare a professional portfolio.
+
+## **05. Personality Development & Communication**
+
+[Stacked credentials – Flexible and structured executive education | Oxford Saïd](https://images.openai.com/static-rsc-4/Gy4JCwoCcvmPAkWaHaoZ1fKsosLtnIELHVBnaizvn4aEtorGvysHQ4_OYbteRah2flZHKaWzyv5mwuVqOgMMYE0LYTvRw5a0hgKVoqN3qmfP29NDWVm7wvNUageBSbfUeAPYTGgAcp-dJRqThi2JY6DaCQmtTSusWTZaNJAK3XE?purpose=inline)
+
+**Purpose:** Develop confidence, communication, professional presence and leadership.
+
+| Tutorial ID | Tutorial title                          |
+| ----------- | --------------------------------------- |
+| PD01        | From Self-Doubt to Self-Belief          |
+| PD02        | Building Self-Confidence                |
+| PD03        | Developing a Positive Mindset           |
+| PD04        | Effective Communication Skills          |
+| PD05        | Professional English for the Workplace  |
+| PD06        | Public Speaking for Beginners           |
+| PD07        | Presentation Skills                     |
+| PD08        | Body Language and Professional Presence |
+| PD09        | Active Listening                        |
+| PD10        | Emotional Intelligence                  |
+| PD11        | Time Management                         |
+| PD12        | Decision-Making Skills                  |
+| PD13        | Problem-Solving Skills                  |
+| PD14        | Conflict Resolution                     |
+| PD15        | Leadership Fundamentals                 |
+| PD16        | Personal Branding                       |
+| PD17        | Networking and Relationship Building    |
+| PD18        | Handling Workplace Challenges           |
+
+**Practical activities:** Daily speaking exercises, self-introduction practice, presentation recording and confidence-building challenges.
+
+## **06. Entrepreneurship & Startup Fundamentals**
+
+[Happy fashion designer writing ideas for her small business in a note book](https://images.openai.com/static-rsc-4/w599UmbcTEsGt_gE_t2cjjio9saskYCAsVdgOEQ6ri5eC_DYg_fOOI8CHpe0PN2d9NPiZgbA5_U_UQc7kO-Fi3TOvOcMk9TLqpBmyViqUhAJq0IrKCXmWlbbBKKqEugurvfw3kn-QbjHN0AbqNzf689zJgztXmrm3164nHPEc0w6GQAe3qtt4zUqF_wK8zSf?purpose=inline)
+
+**Purpose:** Help women turn ideas into businesses.
+
+Core department
+
+| Tutorial ID | Tutorial title                          |
+| ----------- | --------------------------------------- |
+| START01     | Introduction to Entrepreneurship        |
+| START02     | Finding Your First Business Idea        |
+| START03     | Identifying Business Opportunities      |
+| START04     | Market Research for Beginners           |
+| START05     | Competitor Analysis                     |
+| START06     | Identifying Your Target Audience        |
+| START07     | Understanding Business Models           |
+| START08     | Creating a Business Plan                |
+| START09     | Validating Your Business Idea           |
+| START10     | Starting a Business With a Small Budget |
+| START11     | Building a Minimum Viable Product (MVP) |
+| START12     | Understanding Startup Costs             |
+| START13     | Business Registration Fundamentals      |
+| START14     | Finding Suppliers and Vendors           |
+| START15     | Pricing Your Products and Services      |
+| START16     | Customer Acquisition                    |
+| START17     | Building Customer Relationships         |
+| START18     | Startup Funding Fundamentals            |
+| START19     | Pitch Deck Creation                     |
+| START20     | Scaling Your Business                   |
+
+**Practical projects:** Create a business concept, competitor research report, business model canvas, business plan and pitch deck.
+
+## **07. Branding, Marketing & E-commerce**
+
+[Branding con ChatGPT: crea tu marca, logo y brandbook profesional | Belen Rodriguez | Skillshare](https://images.openai.com/static-rsc-4/lhtzaxUBbud462MFIfPTBDo57YkDXjERw3ZvmyRgz4HpvvsUWpTRJKZVlFkQ1r0S2jW4Ec5ECaJY7wpowIO17-nKHNm_XxZlY1FlM_zdiFz5c4MV30asXz-7lZKCsxcK-oBUE6xNXBWz6GleVvXJV6JgiK1Q84FJKvm9bO2PWE0?purpose=inline)
+
+**Purpose:** Teach women to create, position and promote their own brands.
+
+| Tutorial ID | Tutorial title                  |
+| ----------- | ------------------------------- |
+| BRAND01     | How to Name Your Brand          |
+| BRAND02     | Creating Brand Identity         |
+| BRAND03     | Logo Design Fundamentals        |
+| BRAND04     | Understanding Brand Positioning |
+| BRAND05     | Creating a Brand Story          |
+| BRAND06     | Colour Psychology in Branding   |
+| BRAND07     | Packaging and Label Design      |
+| BRAND08     | Product Photography             |
+| BRAND09     | Canva for Business              |
+| BRAND10     | Social Media Marketing          |
+| BRAND11     | Instagram Marketing             |
+| BRAND12     | LinkedIn Marketing              |
+| BRAND13     | Content Marketing               |
+| BRAND14     | SEO Fundamentals                |
+| BRAND15     | Email Marketing                 |
+| BRAND16     | Building a Business Website     |
+| BRAND17     | E-commerce Fundamentals         |
+| BRAND18     | Online Store Setup              |
+| BRAND19     | Influencer Marketing            |
+| BRAND20     | Marketing Campaign Planning     |
+
+**Practical projects:** Create a brand identity, design product packaging, plan a social media calendar and build a basic online store.
+
+## **08. Build & Create – Prototypes, Apps and Products**
+
+[Creative UX design process | Free Photo  - rawpixel](https://images.openai.com/static-rsc-4/Hz3MScBQGDikRkVqHW6skzyks5LnKY35TV-DESWILldPR4XuIWUU8oqgEVEEcb_hA5K05uEDfckVrO2dtgolkGTBlW3BNienvAP3Dj3y__EBumZ1xA6UmJgMNxZ_8VCxLoEtjHf-RxxowiHk9WvTFcPaIzt2QueRc-kaVExos78?purpose=inline)
+
+**Purpose:** Help women turn ideas into tangible digital and physical products.
+
+| Tutorial ID | Tutorial title                       |
+| ----------- | ------------------------------------ |
+| BUILD01     | From Idea to Prototype               |
+| BUILD02     | Introduction to Design Thinking      |
+| BUILD03     | Understanding UI and UX              |
+| BUILD04     | Creating Wireframes                  |
+| BUILD05     | Designing App Interfaces             |
+| BUILD06     | Figma for Beginners                  |
+| BUILD07     | Building No-Code Websites            |
+| BUILD08     | Creating No-Code Applications        |
+| BUILD09     | Building AI-Powered Prototypes       |
+| BUILD10     | Introduction to Firebase             |
+| BUILD11     | Creating a Website With AI           |
+| BUILD12     | Developing an MVP                    |
+| BUILD13     | Product Testing                      |
+| BUILD14     | User Feedback and Iteration          |
+| BUILD15     | Deploying Your First Application     |
+| BUILD16     | Creating Digital Products            |
+| BUILD17     | Developing Physical Product Concepts |
+| BUILD18     | Product Photography and Presentation |
+
+**Practical projects:** Website prototype, mobile application prototype, AI chatbot, digital product and business MVP.
+
+## **09. Freelancing & Independent Work**
+
+[Follow-Up Email 2 Weeks After An Interview: How to Write It (+Template)](https://images.openai.com/static-rsc-4/GzlYr3T6cd_9cwzBNCID6xO-iGO2Ehf96sz46vOUDIrfKJ7juC0MiCwZsDqHqxY-hFqfMJMNoc1HerPkoQqgCCwrknCd13sLAsZsCtQLVUskHvgDP530qNSQ5jw8jnl54qcnPz7fj7NRKkZRz1vwf8mj0IFPXZPlnqHnE7T-V4w?purpose=inline)
+
+**Purpose:** Help women earn independently through skills and services.
+
+| Tutorial ID | Tutorial title                    |
+| ----------- | --------------------------------- |
+| FREE01      | Introduction to Freelancing       |
+| FREE02      | Identifying Your Freelance Skills |
+| FREE03      | Choosing a Freelance Niche        |
+| FREE04      | Creating a Freelance Portfolio    |
+| FREE05      | Creating Service Packages         |
+| FREE06      | Setting Freelance Rates           |
+| FREE07      | Finding Your First Client         |
+| FREE08      | Writing Winning Proposals         |
+| FREE09      | Client Communication              |
+| FREE10      | Managing Freelance Projects       |
+| FREE11      | Invoicing and Payments            |
+| FREE12      | Building a Personal Brand         |
+| FREE13      | Selling Digital Products          |
+| FREE14      | Starting an Online Consultancy    |
+
+## **10. Financial Literacy & Business Finance**
+
+[Why Your Health Savings Account Could Be Your Best Retirement Investment | Monefy](https://images.openai.com/static-rsc-4/oiLfjaJlTi5-L_yB1R5u8-0W9n29iwzAdcNGzYSRllr2xgC1hQ7BC2quL5Ok5Y6TbKmg6e3-uJuwY81f5V0LK_OLxhZcX7OkEf6RzuUCHiaOJ0xD1R4hKyEqLrn7Oml0x0iM64Iejt0id_NNCr1c3Y2TN-T8aoJqdAlNtPTfZ-Q?purpose=inline)
+
+**Purpose:** Build financial awareness for personal independence and entrepreneurship.
+
+| Tutorial ID | Tutorial title                     |
+| ----------- | ---------------------------------- |
+| FIN01       | Personal Finance Fundamentals      |
+| FIN02       | Creating a Monthly Budget          |
+| FIN03       | Saving and Emergency Funds         |
+| FIN04       | Understanding Banking              |
+| FIN05       | Understanding Credit and Loans     |
+| FIN06       | Introduction to Investing          |
+| FIN07       | Financial Goal Planning            |
+| FIN08       | Business Budgeting                 |
+| FIN09       | Understanding Revenue and Expenses |
+| FIN10       | Cash Flow Management               |
+| FIN11       | Product Costing                    |
+| FIN12       | Profit and Loss Fundamentals       |
+| FIN13       | Financial Planning for Startups    |
+
+## **11. Creative Skills & Digital Content Creation**
+
+[Understanding Art Licensing: How to Monetize Your Work – KhayosArt](https://images.openai.com/static-rsc-4/2byNd_k9HaWnyfFwqVTXzGFCiyX4-cClYMVG1QU8OKLo0deQYeh7e8wZSWHYpg75y-GKIkXe9bmutTs-pMBC9QSFlpMIE1PkY2KVFU5wXqPQ2tWf1TsKLN2uRknFuktMUYPyExHbqj_Vceqt8pPAFRvMl1I75MAKftbbVrhn8Q0?purpose=inline)
+
+**Purpose:** Help women develop creative skills and explore creative careers.
+
+| Tutorial ID | Tutorial title                 |
+| ----------- | ------------------------------ |
+| CREATIVE01  | Graphic Design Fundamentals    |
+| CREATIVE02  | Canva Design Masterclass       |
+| CREATIVE03  | Adobe Photoshop Basics         |
+| CREATIVE04  | Adobe Illustrator Basics       |
+| CREATIVE05  | Digital Illustration           |
+| CREATIVE06  | Photography Fundamentals       |
+| CREATIVE07  | Video Editing                  |
+| CREATIVE08  | Reels and Short Video Creation |
+| CREATIVE09  | Content Writing                |
+| CREATIVE10  | Storytelling Fundamentals      |
+| CREATIVE11  | Blogging for Beginners         |
+| CREATIVE12  | Podcast Creation               |
+| CREATIVE13  | YouTube Channel Development    |
+| CREATIVE14  | AI-Assisted Creative Workflows |
+
+## **12. Women, Leadership & Personal Empowerment**
+
+[Entrepreneurial Winning Women North America | EY - US](https://images.openai.com/static-rsc-4/6781W6wURxzpkj65jtIK2lE0IFdPOQfQBbd2ZVyUY0Ff3h7otDMTp9-FeJzrM0REGIyEhSacZFfzmdehZAtlc0mKjqsKgo0GiF68v62MlCtAcXP2mQFki5s3Z6V1mS1RRH02p13o4DkGodsBVHOY5Ph5Kz0zodWIHikkScyIuI8?purpose=inline)
+
+**Purpose:** Support personal growth, leadership and independence.
+
+| Tutorial ID | Tutorial title                              |
+| ----------- | ------------------------------------------- |
+| EMPOWER01   | Understanding Your Personal Strengths       |
+| EMPOWER02   | Setting Personal and Professional Goals     |
+| EMPOWER03   | Building Financial Independence             |
+| EMPOWER04   | Leadership for Women                        |
+| EMPOWER05   | Women in Technology                         |
+| EMPOWER06   | Women in Entrepreneurship                   |
+| EMPOWER07   | Negotiation Skills                          |
+| EMPOWER08   | Building Professional Networks              |
+| EMPOWER09   | Work-Life Integration                       |
+| EMPOWER10   | Managing Career and Family Responsibilities |
+| EMPOWER11   | Mentoring and Supporting Other Women        |
+| EMPOWER12   | Becoming a Confident Decision-Maker         |
+
+# **Part 2. Real-brand learning tutorials**
+
+This is an important differentiator for SheCodesHerWay.
+
+We will not only teach business concepts. We will show women how actual brands are developed.
+
+Create a separate learning department called **Learn Through Real Brands**.
+
+# **Learn Through Real Brands**
+
+Real business journeys. Practical lessons. Downloadable resources.
+
+[In The Fold (British Vogue)](https://images.openai.com/static-rsc-4/AWABM8PlbkjlulTQ0Jy9K4mLkv8Q-911CikuttvA3m_z0TLe2hQZ8kI_7UsTZBcZWEUyeVjUbrwpYsORCQkDRK1EcMX10XwTuVncKwj8xzbvw92LWRfoTW2oFdo8fnJrX-Fnk2Cgs93m79B05YJKuQxjGp4a7CR6iJbvazLBYaA?purpose=inline)
+
+**BELLA CULT**
+
+How to build a fashion, beauty and lifestyle magazine.
+
+- Magazine planning
+- Editorial research
+- Canva page design
+- Publishing and marketing
+
+[Scented Soy Candle Bundles | P.F. Candle Co.          – P. F. Candle Co.](https://images.openai.com/static-rsc-4/h8DohovY4txDXejDzdeASImmbDVIKCe5uLK5lGC-l2NaVOS07DpcKyii5Zb0tMj4cGLjs_bkEv2zuKt_nEIz6ewTeFn12oCEgR61EDKJk8MmlHwWKKBIoMxz4_Mamq18a5YMZlfVm3Je777Gj-t6xWM-DtGOiFt8x5urvNBdBLo?purpose=inline)
+
+**CARMEN**
+
+How to develop a premium candle and home fragrance brand.
+
+- Product concept
+- Candle materials and testing
+- Packaging
+- Pricing and marketing
+
+[Aman Essentials - Luxury Skincare, Fragrances & Accessories](https://images.openai.com/static-rsc-4/6iYOdjWMwANgab897u26pZLgaD6f5i7bs4sKqpkvyzAl4Q_HXgXZVPjBZHJrLNlsS_GW9F_zcr5QY7AmErPiMTAcqNTKpJCv1sPnxbyu3WV2VtHD8pp3qsROuOytOZVAqAYdVT6yqYTD8RFeAcr6QS0ycgs0ZHDUM5ua9UpsoPw?purpose=inline)
+
+**ESSÉNORA**
+
+How to develop a skincare and fragrance brand.
+
+- Beauty market research
+- Product positioning
+- Packaging and labelling
+- Product safety and compliance
+
+For each brand, document its real development stage and publish:
+
+1. Blog articles explaining the process.
+2. Step-by-step tutorials.
+3. Downloadable PDF guides.
+4. Editable worksheets.
+5. Business templates.
+6. Practical assignments.
+7. Lessons learned and case studies.
+
+This way, women can study real examples instead of learning only from theory.
+
+# **Part 3. What should every tutorial contain?**
+
+This is very important. We need a consistent educational standard across the entire platform.
+
+Every tutorial should follow this structure.
+
+| Section                 | Content                              |
+| ----------------------- | ------------------------------------ |
+| 1. Introduction         | What will the learner learn?         |
+| 2. Learning objectives  | What will she be able to do?         |
+| 3. Prerequisites        | What should she know first?          |
+| 4. Concepts             | Explain the topic in simple language |
+| 5. Step-by-step lessons | Detailed practical instructions      |
+| 6. Examples             | Real-world examples                  |
+| 7. Practical exercise   | Activity to complete                 |
+| 8. Mini project         | Apply the knowledge                  |
+| 9. Knowledge check      | Quiz with answers and explanations   |
+| 10. Resources           | PDFs, templates and useful links     |
+| 11. Further learning    | Recommended next tutorials           |
+| 12. Completion          | Summary and completion criteria      |
+
+**Our educational rule:** Never assume a learner already knows something. Explain technical terms, provide examples and make lessons accessible to beginners.
+
+# **Part 4. Master prompt for generating tutorials**
+
+Use this prompt whenever you want ChatGPT to create a complete course, tutorial, practical guide or learning module.
+
+# MASTER PROMPT — SheCodesHerWay Learning Academy
+
+Act as the Senior Instructional Designer, Educational Content Developer, Technical Educator and Curriculum Architect for SheCodesHerWay.
+
+## About SheCodesHerWay
+
+SheCodesHerWay is a women-led learning, career development and entrepreneurship ecosystem founded by Prerana Kailash Pattnaik.
+
+Our mission is to empower women with accessible knowledge, practical skills, career resources, entrepreneurship guidance, mentorship and opportunities.
+
+Our tagline:
+
+**Learn. Grow. Build. Lead.**
+
+We support women who want to:
+
+- Learn new skills.
+- Enter the technology industry.
+- Prepare for employment.
+- Restart their careers after a break.
+- Improve their personality and communication.
+- Become freelancers.
+- Start their own businesses.
+- Develop products and prototypes.
+- Build digital applications.
+- Become independent entrepreneurs and leaders.
+
+## Your Task
+
+Create a complete, high-quality educational tutorial for the SheCodesHerWay Learning Academy.
+
+Tutorial topic: [INSERT TOPIC]
+
+Department: [INSERT DEPARTMENT]
+
+Target audience: [BEGINNER / INTERMEDIATE / ADVANCED]
+
+Difficulty level: [LEVEL]
+
+## Required Tutorial Structure
+
+### 1. Tutorial Overview
+
+- Tutorial title.
+- Short description.
+- Target audience.
+- Difficulty level.
+- Estimated learning time.
+- Prerequisites.
+- Learning outcomes.
+
+### 2. Introduction
+
+Explain the topic in simple, beginner-friendly language.
+
+Describe why this skill is important and how women can use it in real life, careers or businesses.
+
+### 3. Learning Modules
+
+Divide the tutorial into logical modules.
+
+For each module:
+
+- Explain the concept.
+- Define important terminology.
+- Provide step-by-step instructions.
+- Include practical examples.
+- Explain common mistakes.
+- Provide useful tips.
+- Include visual or diagram suggestions where appropriate.
+
+### 4. Practical Demonstration
+
+Provide a complete hands-on demonstration.
+
+Include:
+
+- Required tools.
+- Setup instructions.
+- Detailed steps.
+- Expected output.
+- Troubleshooting guidance.
+
+For coding tutorials, provide working code, explain each important section and include expected results.
+
+### 5. Real-World Application
+
+Explain how the learner can use this skill:
+
+- In a job.
+- In a professional project.
+- In freelancing.
+- In a startup.
+- In everyday life.
+
+### 6. Practical Assignment
+
+Create an exercise that learners can complete independently.
+
+Provide instructions, expected deliverables and evaluation criteria.
+
+### 7. Mini Project
+
+Create one realistic project based on the tutorial.
+
+Include:
+
+- Project objective.
+- Requirements.
+- Tools.
+- Implementation steps.
+- Final deliverables.
+- Evaluation rubric.
+
+### 8. Knowledge Assessment
+
+Create:
+
+- 5 multiple-choice questions.
+- 3 short-answer questions.
+- 2 practical questions.
+
+Provide correct answers and explanations.
+
+### 9. Downloadable Resources
+
+Suggest relevant:
+
+- PDF guides.
+- Checklists.
+- Worksheets.
+- Templates.
+- Reference sheets.
+- Calculators.
+- Project files.
+
+Do not claim a downloadable file exists unless it has actually been created.
+
+### 10. Further Learning
+
+Recommend five related tutorials from the SheCodesHerWay Learning Academy.
+
+Explain what the learner should study next.
+
+### 11. Completion Summary
+
+Summarise the important concepts and skills gained.
+
+Provide a clear checklist of what the learner should now be able to accomplish.
+
+## Educational Standards
+
+1. Use simple, professional and encouraging language.
+2. Make lessons beginner-friendly without sacrificing accuracy.
+3. Explain every important technical concept.
+4. Never invent tools, features, facts or references.
+5. Use current documentation for technology tutorials when needed.
+6. Provide practical and realistic examples.
+7. Avoid unnecessary motivational filler.
+8. Include safety, privacy, legal and ethical considerations where relevant.
+9. Use original explanations and examples.
+10. Make the tutorial useful for independent self-learning.
+
+## Brand Voice
+
+Professional, welcoming, empowering, practical, inclusive and encouraging.
+
+Do not make women feel that they need prior technical knowledge to begin.
+
+Every tutorial should help learners move from understanding to practical application.
+
+**Final objective: Help every woman learn something useful, practise it independently and apply it to her career, business or personal development.**
+
+SheCodesHerWay — Learn. Grow. Build. Lead.
+
+# **Part 5. Example of the actual tutorial content**
+
+Let's take one tutorial and show how the content should look on the platform.
+
+Sample lesson · CAREER03
+
+# **Creating a Professional Resume**
+
+Department: Career Development & Job Readiness
+
+Beginner
+
+60–90 minutes
+
+Practical tutorial
+
+[Proper CV Guide: Crafting The Perfect Resume For 2026 | John Logan Business Mentoring Consultancy](https://images.openai.com/static-rsc-4/VCZdc9t826NW4gvsjAviUQws-VNdhN5OAoWRUvoN32UhnYMumPyljJY-8o12gVn20Mpz_xbAbhdkCQiwK5nwhyh0J5CzYRjCG2x3S-ZbXrcNFjZekF1fEf63g05JjsOQq1rfEJuLPV7LRIXTXQxmM1o9cnpwPqcG6LUcm5ZXzL8?purpose=inline)
+
+[johnloganbmc.co.uk](https://johnloganbmc.co.uk/proper-cv/?utm_source=chatgpt.com)
+
+**What you will learn**
+
+- Understand the purpose of a resume.
+- Identify the essential resume sections.
+- Write a professional summary.
+- Present education and work experience.
+- Showcase skills and projects.
+- Tailor your resume to job descriptions.
+
+### **Module 1 — Understanding a Resume**
+
+A resume is a professional document that summarises your education, skills, experience, achievements and relevant projects.
+
+It helps employers understand whether your background matches a particular role.
+
+A good resume should be:
+
+- Clear and easy to read.
+- Relevant to the job.
+- Accurate and honest.
+- Professionally structured.
+- Easy for applicant tracking systems (ATS) to parse.
+
+### **Module 2 — Essential resume sections**
+
+| Section              | What to include                            |
+| -------------------- | ------------------------------------------ |
+| Contact details      | Name, email, phone, LinkedIn               |
+| Professional summary | Your profile and career direction          |
+| Skills               | Relevant technical and professional skills |
+| Experience           | Employment and responsibilities            |
+| Education            | Qualifications and institutions            |
+| Projects             | Practical work and achievements            |
+| Certifications       | Relevant courses and credentials           |
+
+### **Module 3 — Writing a professional summary**
+
+A professional summary should briefly explain your background, strengths and career objective.
+
+Example:
+
+"Motivated aspiring data analyst with foundational knowledge of Python, SQL and data visualisation. Interested in using analytical skills to solve business problems and develop data-driven insights."
+
+### **Module 4 — Practical assignment**
+
+Create your own one- or two-page resume.
+
+**Deliverables:**
+
+- Editable resume document.
+- PDF version.
+- LinkedIn profile URL.
+- One target job description.
+
+### **Module 5 — Knowledge check**
+
+1. What is the main purpose of a resume?
+2. Why should a resume be tailored to a job?
+3. What information belongs in the professional summary?
+4. Why should achievements be specific?
+5. What does ATS mean?
+
+**Mini project:** Create a job-specific resume and review it against the requirements of a real job description.
+
+# **Part 6. How to organize tutorials on the website**
+
+I recommend this navigation:
+
+# **Learning Academy**
+
+Explore. Learn. Practise. Grow.
+
+**Search tutorials and courses**
+
+Search by skill, topic, tool or career goal.
+
+**Browse by department**
+
+**Digital Literacy**
+
+**Programming**
+
+**AI & Technology**
+
+**Career Development**
+
+**Personality Development**
+
+**Entrepreneurship**
+
+**Branding & Marketing**
+
+**Build & Create**
+
+**Freelancing**
+
+**Financial Literacy**
+
+**Creative Skills**
+
+**Women & Leadership**
+
+**Each tutorial page should offer**
+
+- Overview and learning objectives
+- Video or written lesson
+- Step-by-step content
+- Practical exercise
+- Quiz and assessment
+- Downloadable resources
+- Related tutorials
+
+# **Part 7. Our first 10 tutorials to publish**
+
+We should not attempt to publish all 200+ topics at once. Start with a balanced launch collection.
+
+| Priority | Tutorial                       | Why first?                           |
+| -------- | ------------------------------ | ------------------------------------ |
+| 1        | Computer Fundamentals          | Supports absolute beginners          |
+| 2        | Prompt Engineering             | Useful across careers and businesses |
+| 3        | Creating a Professional Resume | Immediate career value               |
+| 4        | Personality Development        | Builds confidence                    |
+| 5        | Interview Preparation          | Helps job seekers                    |
+| 6        | Canva for Beginners            | Practical creative skill             |
+| 7        | How to Start a Business        | Introduces entrepreneurship          |
+| 8        | Market Research                | Helps validate ideas                 |
+| 9        | Building a Website             | Helps careers and startups           |
+| 10       | From Idea to Prototype         | Demonstrates practical building      |
+
+## **Part 8. Your tutorial production workflow**
+
+This is the process I recommend for every lesson.
+
+## **Tutorial Creation Pipeline**
+
+1. **Select the topic**
+
+   Choose one tutorial from the catalogue.
+2. **Generate the content**
+
+   Use the master prompt to create the lesson.
+3. **Verify the content**
+
+   Check technical accuracy, examples and references.
+4. **Create learning materials**
+
+   Prepare PDFs, worksheets, slides and quizzes.
+5. **Create demonstrations**
+
+   Record videos or show practical examples.
+6. **Publish**
+
+   Add the tutorial to the correct department.
+7. **Review and improve**
+
+   Update content, collect feedback and add advanced lessons.
+
+## **My recommendation: build in three phases**
+
+- **Phase 1 – Foundation:** Digital literacy, career development, personality development, AI fundamentals and entrepreneurship.
+- **Phase 2 – Practical Skills:** Programming, marketing, design, freelancing, finance and prototype building.
+- **Phase 3 – Advanced Learning:** AI engineering, advanced startup development, leadership, business scaling and real-brand case studies.
+
+**One important business decision:** Keep the core educational tutorials free wherever possible, and introduce optional paid workshops, mentorship, specialised programmes and hands-on prototype development services as the ecosystem grows.
+
+This will make SheCodesHerWay a useful destination for women who are learning, seeking jobs, returning to work, freelancing or building their own companies.
+
+## **What I recommend we do next**
+
+Let's start producing the actual learning content, not just planning it.
+
+My suggested first course is **Computer Fundamentals for Beginners**, because it creates a foundation for women who may have little or no technical experience.
+
+I can build it module by module, including the full lesson text, practical exercises, quizzes, worksheets and downloadable PDF content.

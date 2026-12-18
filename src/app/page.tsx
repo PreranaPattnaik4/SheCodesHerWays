@@ -79,10 +79,10 @@ export default function Home() {
                         <CardContent className="space-y-4 flex-grow flex flex-col p-6 py-4">
                             <div>
                                 <p className="font-semibold text-lg flex items-center gap-2"><LogoIcon className="h-6 w-6 text-primary"/> Chat with {brand.appName}</p>
-                                <p className="text-foreground/80 mt-2">
+                                <p className="text-base md:text-lg leading-relaxed text-foreground/80 mt-2">
                                     Starting something new can feel overwhelming — and that’s okay. You don’t need to have everything figured out before you begin. {brand.appName} is here to help you take your first step.
                                 </p>
-                                <p className="text-foreground/80 mt-2">
+                                <p className="text-base md:text-lg leading-relaxed text-foreground/80 mt-2">
                                     Start by simply interacting with our AI guide. You can ask anything related to this platform, programs, learning paths, or next steps — and she will gently guide you forward.
                                 </p>
                                 <p className="font-semibold text-primary italic mt-4">
@@ -168,7 +168,7 @@ export default function Home() {
             <section className="rounded-xl py-12 relative overflow-hidden scroll-mt-24">
               <div className="text-center mb-12">
                 <h2 className="font-headline text-3xl font-bold md:text-4xl">Our Inclusive Approach</h2>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl leading-relaxed text-foreground/80">
                   Building an ecosystem where everyone has a place to grow and contribute.
                 </p>
               </div>
@@ -183,7 +183,7 @@ export default function Home() {
                     <CardTitle className="flex items-center gap-2"><Users className="text-primary"/>For Our Core Team</CardTitle>
                   </CardHeader>
                   <CardContent className="flex-grow">
-                    <p className="text-foreground/80">We welcome both women and men to join as Core Team Members and Mentors, contributing their skills to grow the platform.</p>
+                    <p className="text-base md:text-[17px] leading-relaxed text-foreground/80">We welcome both women and men to join as Core Team Members and Mentors, contributing their skills to grow the platform.</p>
                   </CardContent>
                 </Card>
                  <Card className="flex flex-col shadow-lg">
@@ -196,7 +196,7 @@ export default function Home() {
                     <CardTitle className="flex items-center gap-2"><User className="text-primary"/>For Program Participants</CardTitle>
                   </CardHeader>
                   <CardContent className="flex-grow">
-                    <p className="text-foreground/80">Our Women Empowerment Program — {brand.programName} — is exclusively designed for women participants.</p>
+                    <p className="text-base md:text-[17px] leading-relaxed text-foreground/80">Our Women Empowerment Program — {brand.programName} — is exclusively designed for women participants.</p>
                   </CardContent>
                 </Card>
                 <Card className="flex flex-col shadow-lg">
@@ -209,7 +209,7 @@ export default function Home() {
                     <CardTitle className="flex items-center gap-2"><UserCheck className="text-primary"/>For Early Core Contributors</CardTitle>
                   </CardHeader>
                   <CardContent className="flex-grow">
-                    <p className="text-foreground/80">Passionate individuals of all genders can join as Early Core Contributors to help build and shape our platform.</p>
+                    <p className="text-base md:text-[17px] leading-relaxed text-foreground/80">Passionate individuals of all genders can join as Early Core Contributors to help build and shape our platform.</p>
                   </CardContent>
                 </Card>
                  <Card className="flex flex-col shadow-lg">
@@ -222,7 +222,7 @@ export default function Home() {
                     <CardTitle className="flex items-center gap-2"><Rocket className="text-primary"/>For Future Activities</CardTitle>
                   </CardHeader>
                   <CardContent className="flex-grow">
-                    <p className="text-foreground/80">Future Hackathons, Collaborative Projects, and Community Events will be open to all genders, fostering a diverse ecosystem.</p>
+                    <p className="text-base md:text-[17px] leading-relaxed text-foreground/80">Future Hackathons, Collaborative Projects, and Community Events will be open to all genders, fostering a diverse ecosystem.</p>
                   </CardContent>
                 </Card>
               </div>
@@ -251,7 +251,7 @@ export default function Home() {
             <div id="impact-ecosystem" className="rounded-xl py-12 relative overflow-hidden">
               <div className="text-center mb-12">
                 <h2 className="font-headline text-3xl font-bold md:text-4xl">Our Impact &amp; Ecosystem</h2>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl leading-relaxed text-foreground/80">
                   Our model is designed for sustainable impact, balancing quality learning with long-term ecosystem growth.
                 </p>
               </div>
@@ -302,7 +302,7 @@ export default function Home() {
             <h2 className="font-headline text-3xl font-bold md:text-4xl">Ready to Make an Impact?</h2>
             <div className="mt-8 grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                 <div className="space-y-4">
-                    <p className="text-lg text-primary-foreground/80">
+                    <p className="text-lg md:text-xl leading-relaxed text-primary-foreground/85">
                         Your experience and passion can inspire the next generation of women leaders. Join us as a mentor and help shape the future.
                     </p>
                     <Button asChild size="lg" variant="secondary">
@@ -312,7 +312,7 @@ export default function Home() {
                     </Button>
                 </div>
                 <div className="space-y-4">
-                    <p className="text-lg text-primary-foreground/80">
+                    <p className="text-lg md:text-xl leading-relaxed text-primary-foreground/85">
                         Passionate about our mission? Join the founding circle as an Early Core Contributor and help build our platform from the ground up.
                     </p>
                      <Button asChild size="lg" variant="outline" className="border-primary-foreground/50 text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground">

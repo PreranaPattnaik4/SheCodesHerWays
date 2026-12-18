@@ -13,14 +13,14 @@ export default function PrivacyPage() {
         <section className="bg-secondary py-16 md:py-24">
             <div className="container mx-auto px-4 text-center">
                 <h1 className="font-headline text-4xl font-bold md:text-6xl">Privacy Policy</h1>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                     Last updated: November 2025
                 </p>
             </div>
         </section>
 
         <section className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
-            <div className="prose prose-stone dark:prose-invert max-w-4xl mx-auto">
+            <div className="prose prose-stone dark:prose-invert max-w-4xl mx-auto text-base md:text-[17px] leading-relaxed">
                 <h2>1. Introduction</h2>
                 <p>
                     Welcome to {brand.name}. We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about our policy, or our practices with regards to your personal information, please contact us.

@@ -20,7 +20,7 @@ export default function ImageGeneratorPage() {
             <div className="container mx-auto px-4 text-center">
                 <ImageIcon className="mx-auto h-12 w-12 text-primary" />
                 <h1 className="mt-4 font-headline text-4xl font-bold md:text-6xl">AI Image Generator</h1>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                     This feature is currently under development.
                 </p>
             </div>

@@ -66,10 +66,10 @@ export default function InternshipPage() {
                             <h1 className="font-headline text-4xl font-extrabold tracking-tight drop-shadow-md sm:text-5xl md:text-6xl">
                                 Learn. Grow. Contribute. Shine.
                             </h1>
-                            <p className="mt-6 max-w-3xl mx-auto text-lg font-medium drop-shadow-sm md:text-xl">
+                            <p className="mt-6 max-w-3xl mx-auto text-xl font-medium drop-shadow-sm md:text-2xl leading-relaxed">
                                 Empowering Women Through Learning & Experience.
                             </p>
-                             <p className="mt-2 max-w-2xl mx-auto text-base text-foreground/80 drop-shadow-sm">
+                             <p className="mt-3 max-w-2xl mx-auto text-lg text-foreground/85 drop-shadow-sm leading-relaxed">
                                 Gain real-world skills, mentorship, and certification — no stipend, just growth and guidance.
                             </p>
                             <Button asChild size="lg" className="mt-8">
@@ -84,7 +84,7 @@ export default function InternshipPage() {
                         <section className="bg-secondary rounded-lg p-12">
                             <div className="max-w-4xl mx-auto text-center">
                                 <h2 className="font-headline text-3xl font-bold">About the Internship</h2>
-                                <p className="mt-4 text-lg text-foreground/80">
+                                <p className="mt-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
                                     Our training-based internship is designed to give you hands-on experience by working on real projects. You’ll receive dedicated mentorship, a certificate of completion, and become a lifetime member of the SheCodesHerWay community.
                                 </p>
                                 <div className="mt-8 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 text-center">
@@ -94,7 +94,7 @@ export default function InternshipPage() {
                                                 <item.icon className="h-8 w-8" />
                                             </div>
                                             <p className="font-semibold text-foreground/90">{item.text}</p>
-                                            {item.description && <p className="text-xs text-muted-foreground">{item.description}</p>}
+                                            {item.description && <p className="text-sm text-muted-foreground leading-relaxed">{item.description}</p>}
                                         </div>
                                     ))}
                                 </div>
@@ -108,7 +108,7 @@ export default function InternshipPage() {
                         <section>
                             <div className="text-center mb-12">
                                 <h2 className="font-headline text-3xl font-bold">Internship Domains</h2>
-                                <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">Choose a path that aligns with your passion and career goals.</p>
+                                <p className="mt-4 max-w-2xl mx-auto text-xl text-foreground/80 leading-relaxed">Choose a path that aligns with your passion and career goals.</p>
                             </div>
                             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
                                 {domains.map((domain) => (
@@ -118,7 +118,7 @@ export default function InternshipPage() {
                                                 <domain.icon className="h-8 w-8" />
                                             </div>
                                             <h3 className="text-xl font-bold font-headline">{domain.title}</h3>
-                                            <p className="mt-2 text-foreground/80 text-sm">{domain.description}</p>
+                                            <p className="mt-2 text-foreground/80 text-base leading-relaxed">{domain.description}</p>
                                         </CardContent>
                                     </Card>
                                 ))}
@@ -131,7 +131,7 @@ export default function InternshipPage() {
                         <section>
                             <div className="text-center mb-12">
                                 <h2 className="font-headline text-3xl font-bold">What You’ll Gain</h2>
-                                 <p className="mt-4 font-body text-lg italic text-primary">“We don’t pay in stipends — we invest in growth, skills, and opportunities.”</p>
+                                 <p className="mt-4 font-body text-xl italic text-primary">“We don’t pay in stipends — we invest in growth, skills, and opportunities.”</p>
                             </div>
                             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
                                 {gains.map((gain) => (
@@ -141,7 +141,7 @@ export default function InternshipPage() {
                                         </div>
                                         <div>
                                             <h3 className="font-semibold text-lg">{gain.title}</h3>
-                                            <p className="text-foreground/80 text-sm">{gain.description}</p>
+                                            <p className="text-foreground/80 text-base leading-relaxed">{gain.description}</p>
                                         </div>
                                     </Card>
                                 ))}
@@ -182,7 +182,7 @@ export default function InternshipPage() {
                         <section className="grid md:grid-cols-2 gap-12 items-center">
                             <div className="text-center md:text-left">
                                 <h2 className="font-headline text-3xl font-bold">Join our Sangini Circle</h2>
-                                <p className="mt-4 text-lg text-foreground/80">Become part of a digital sisterhood of learners and leaders, where you can connect, collaborate, and grow. Participate in exclusive events like the annual Udaan Summit.</p>
+                                <p className="mt-4 text-lg md:text-xl text-foreground/80 leading-relaxed">Become part of a digital sisterhood of learners and leaders, where you can connect, collaborate, and grow. Participate in exclusive events like the annual Udaan Summit.</p>
                                 <div className="flex justify-center md:justify-start gap-4 mt-6">
                                     <span className="font-semibold font-headline text-lg text-primary">Udaan Summit</span>
                                     <span className="font-semibold font-headline text-lg text-primary">{brand.programName}</span>
@@ -206,7 +206,7 @@ export default function InternshipPage() {
                         <section className="grid md:grid-cols-2 gap-12 items-center">
                             <div className="text-center md:text-left order-last md:order-first">
                                 <h2 className="font-headline text-3xl font-bold">Get Certified</h2>
-                                <p className="mt-4 text-lg text-foreground/80">Receive an official SheCodesHerWay Internship Certificate recognizing your valuable learning and contributions to our mission.</p>
+                                <p className="mt-4 text-lg md:text-xl text-foreground/80 leading-relaxed">Receive an official SheCodesHerWay Internship Certificate recognizing your valuable learning and contributions to our mission.</p>
                             </div>
                             {certificateImage && (
                                 <div className="relative h-80 w-full rounded-lg overflow-hidden shadow-lg">

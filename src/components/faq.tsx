@@ -27,7 +27,7 @@ export default function Faq({ showAll = false }: FaqProps) {
     <section>
       <div className="text-center mb-10">
         <h2 className="font-headline text-3xl font-bold md:text-4xl">Frequently Asked Questions</h2>
-        <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
+        <p className="mt-4 max-w-2xl mx-auto text-xl leading-relaxed text-foreground/80">
           Find answers to common questions about our programs, mentorship, and how to get involved.
         </p>
       </div>
@@ -42,7 +42,7 @@ export default function Faq({ showAll = false }: FaqProps) {
                         {category.questions.map((faq, index) => (
                             <AccordionItem value={`item-${catIndex}-${index}`} key={index}>
                             <AccordionTrigger className="text-left text-lg font-semibold">{faq.question}</AccordionTrigger>
-                            <AccordionContent className="text-base text-foreground/80">
+                            <AccordionContent className="text-base md:text-[17px] leading-relaxed text-foreground/80">
                                 {faq.answer}
                             </AccordionContent>
                             </AccordionItem>
@@ -60,7 +60,7 @@ export default function Faq({ showAll = false }: FaqProps) {
                             {firstHalf.map((faq, index) => (
                                 <AccordionItem value={`item-a-${index}`} key={index}>
                                 <AccordionTrigger className="text-left text-base font-semibold">{faq.question}</AccordionTrigger>
-                                <AccordionContent className="text-sm text-foreground/80">
+                                <AccordionContent className="text-base leading-relaxed text-foreground/80">
                                     {faq.answer}
                                 </AccordionContent>
                                 </AccordionItem>
@@ -74,7 +74,7 @@ export default function Faq({ showAll = false }: FaqProps) {
                             {secondHalf.map((faq, index) => (
                                 <AccordionItem value={`item-b-${index}`} key={index}>
                                 <AccordionTrigger className="text-left text-base font-semibold">{faq.question}</AccordionTrigger>
-                                <AccordionContent className="text-sm text-foreground/80">
+                                <AccordionContent className="text-base leading-relaxed text-foreground/80">
                                     {faq.answer}
                                 </AccordionContent>
                                 </AccordionItem>

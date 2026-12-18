@@ -12,7 +12,7 @@ export default function Footer() {
           {/* About Section */}
           <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
             <Logo />
-            <p className="mt-4 max-w-md text-sm text-secondary-foreground/80">
+            <p className="mt-4 max-w-md text-base leading-relaxed text-secondary-foreground/80">
               {brand.mission}
             </p>
              <p className="mt-4 text-xs text-secondary-foreground/60">
@@ -24,6 +24,7 @@ export default function Footer() {
           <div className="text-center lg:text-left">
             <p className="font-semibold">Quick Links</p>
             <nav className="mt-4 grid grid-cols-2 gap-2 text-sm text-secondary-foreground/80">
+              <Link href="/learning-academy" className="transition-colors hover:text-primary">Learning Academy</Link>
               <Link href="/about" className="transition-colors hover:text-primary">About Us</Link>
               <Link href="/sangini-udaan" className="transition-colors hover:text-primary">Our Program</Link>
               <Link href="/impact-ecosystem" className="transition-colors hover:text-primary">Impact & Ecosystem</Link>

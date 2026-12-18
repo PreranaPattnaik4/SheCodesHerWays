@@ -19,7 +19,7 @@ const SectionCard = ({ icon, title, badgeText, children }: { icon: React.Element
             <CardTitle className="text-2xl font-bold">{title}</CardTitle>
             {badgeText && <Badge variant="secondary" className="ml-auto">{badgeText}</Badge>}
         </CardHeader>
-        <CardContent className="prose prose-stone dark:prose-invert max-w-none text-foreground/80">
+        <CardContent className="prose prose-stone dark:prose-invert max-w-none text-foreground/80 text-base md:text-[17px] leading-relaxed">
             {children}
         </CardContent>
     </Card>
@@ -34,7 +34,7 @@ export default function CollaborationPolicyPage() {
         <section className="bg-secondary py-16 md:py-24">
             <div className="container mx-auto px-4 text-center">
                 <h1 className="font-headline text-4xl font-bold md:text-6xl">Collaboration Policy & Guidelines</h1>
-                <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl text-foreground/80 leading-relaxed">
                     Pre-Seed Startup Stage
                 </p>
             </div>

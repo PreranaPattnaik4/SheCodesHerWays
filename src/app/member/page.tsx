@@ -185,7 +185,7 @@ Join the community and grow with us!
               <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground mb-4">
                 Full Member Track & Perks
               </h2>
-              <p className="text-lg text-muted-foreground">
+              <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed">
                 In addition to core community benefits, explore all the exclusive perks included with your membership.
               </p>
             </div>
@@ -204,7 +204,7 @@ Join the community and grow with us!
                             {benefit.title}
                           </CardTitle>
                           {benefit.desc && (
-                            <p className="text-xs text-muted-foreground leading-relaxed pt-1">
+                            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed pt-1">
                               {benefit.desc}
                             </p>
                           )}
@@ -532,7 +532,7 @@ Join the community and grow with us!
                   At <strong className="text-primary font-bold">SheCodesHerWays</strong>, we believe every woman deserves the opportunity to learn, innovate, lead, and succeed in technology.
                 </p>
 
-                <p className="text-base sm:text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto mb-8">
+                <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed max-w-3xl mx-auto mb-8">
                   Together, we&apos;re building a supportive ecosystem where women can confidently shape the future of AI, technology, and entrepreneurship.
                 </p>
 
