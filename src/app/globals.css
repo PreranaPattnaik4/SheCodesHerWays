@@ -65,13 +65,13 @@
   }
   main p:not([class*="text-"]),
   main li:not([class*="text-"]) {
-    font-size: 1.0625rem;
-    line-height: 1.7;
+    font-size: 1.125rem;
+    line-height: 1.75;
   }
   @media (min-width: 768px) {
     main p:not([class*="text-"]),
     main li:not([class*="text-"]) {
-      font-size: 1.125rem;
+      font-size: 1.25rem;
       line-height: 1.75;
     }
   }

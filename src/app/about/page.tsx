@@ -329,7 +329,7 @@ export default function AboutPage() {
                                         {member.hiringSoon ? (
                                             <Badge variant="secondary" className="mt-2">Hiring Soon</Badge>
                                         ) : (
-                                            <p className="mt-2 text-foreground/80 text-base leading-relaxed flex-grow">{member.description}</p>
+                                            <p className="mt-2 text-foreground/80 text-[17px] leading-relaxed flex-grow">{member.description}</p>
                                         )}
                                         {member.socials && (
                                             <div className="mt-4 flex items-center gap-4">
@@ -386,7 +386,7 @@ export default function AboutPage() {
                                     </ul>
                                     <div className="mt-8 text-center bg-background/50 p-4 rounded-lg">
                                         <p className="font-semibold text-lg">📝 Flexible, experience-driven collaboration – learn, contribute, and grow in a real startup environment.</p>
-                                        <p className="text-base mt-2 leading-relaxed"><span className="font-bold">⚖️ Important:</span> This is voluntary, unpaid, and non-employment collaboration, designed for impact, learning, and skill-building.</p>
+                                        <p className="text-[17px] mt-2 leading-relaxed"><span className="font-bold">⚖️ Important:</span> This is voluntary, unpaid, and non-employment collaboration, designed for impact, learning, and skill-building.</p>
                                         <Button asChild variant="link" className="mt-2">
                                             <Link href="/collaboration-policy">
                                                 <FileText className="mr-2"/> Read the full Collaboration Guidelines here

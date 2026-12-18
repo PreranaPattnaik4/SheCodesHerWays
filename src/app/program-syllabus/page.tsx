@@ -197,7 +197,7 @@ export default function ProgramSyllabusPage() {
                                                     <h4 className="font-bold text-lg mb-4 flex items-center gap-2"><FileText className="h-5 w-5 text-primary" />Syllabus Overview</h4>
                                                     <ul className="space-y-2">
                                                         {track.syllabus.map(item => (
-                                                            <li key={item} className="flex items-start gap-2 text-foreground/80 text-base leading-relaxed">
+                                                            <li key={item} className="flex items-start gap-2 text-foreground/80 text-[17px] leading-relaxed">
                                                                 <CheckCircle2 className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
                                                                 {item}
                                                             </li>
@@ -207,13 +207,13 @@ export default function ProgramSyllabusPage() {
                                                 <div className="space-y-6">
                                                      <div>
                                                         <h4 className="font-bold text-lg mb-2 flex items-center gap-2"><Cpu className="h-5 w-5 text-primary" />Industry Tools</h4>
-                                                        <p className="text-base text-foreground/75 leading-relaxed bg-secondary/20 p-3 rounded-lg border">{track.tools}</p>
+                                                        <p className="text-[17px] text-foreground/75 leading-relaxed bg-secondary/20 p-3 rounded-lg border">{track.tools}</p>
                                                     </div>
                                                     <div>
                                                         <h4 className="font-bold text-lg mb-4 flex items-center gap-2"><Sparkles className="h-5 w-5 text-primary" />Key Outcomes</h4>
                                                         <ul className="space-y-2">
                                                             {track.outcomes.map(item => (
-                                                                <li key={item} className="flex items-start gap-2 text-foreground/80 text-base italic">
+                                                                <li key={item} className="flex items-start gap-2 text-foreground/80 text-[17px] italic">
                                                                     <span className="text-primary font-bold">•</span> {item}
                                                                 </li>
                                                             ))}
@@ -227,11 +227,11 @@ export default function ProgramSyllabusPage() {
                                             <div className="grid md:grid-cols-2 gap-8 pt-4">
                                                 <div className="space-y-3">
                                                     <h4 className="font-bold text-lg flex items-center gap-2"><Projector className="h-5 w-5 text-primary" />Build Projects</h4>
-                                                    <p className="text-base leading-relaxed text-foreground/75">Participants work on practical, impact-driven projects that address real-world challenges. This hands-on approach strengthens problem-solving skills, teamwork, innovation, and confidence while building a strong project portfolio.</p>
+                                                    <p className="text-[17px] leading-relaxed text-foreground/75">Participants work on practical, impact-driven projects that address real-world challenges. This hands-on approach strengthens problem-solving skills, teamwork, innovation, and confidence while building a strong project portfolio.</p>
                                                 </div>
                                                 <div className="space-y-3">
                                                     <h4 className="font-bold text-lg flex items-center gap-2"><UserCheck className="h-5 w-5 text-primary" />Expert Guidance</h4>
-                                                    <p className="text-base leading-relaxed text-foreground/75">Direct guidance from industry professionals to help participants identify career paths, set goals, receive feedback, and make informed decisions aligned with their aspirations and strengths.</p>
+                                                    <p className="text-[17px] leading-relaxed text-foreground/75">Direct guidance from industry professionals to help participants identify career paths, set goals, receive feedback, and make informed decisions aligned with their aspirations and strengths.</p>
                                                 </div>
                                             </div>
                                         </AccordionContent>
@@ -255,11 +255,11 @@ export default function ProgramSyllabusPage() {
                                 <div className="grid md:grid-cols-2 gap-10">
                                     <div className="bg-muted/20 p-6 rounded-2xl border">
                                         <h4 className="font-bold text-lg mb-3 flex items-center gap-2"><Code className="h-5 w-5 text-primary"/>Vibe Coding Explained</h4>
-                                        <p className="text-base text-foreground/75 leading-relaxed">Vibe Coding is an inclusive, human-centered approach to building with technology using AI-assisted creation, natural language and intuition-driven problem solving, and clear human intent. This approach enables beginners and non-tech users to build and experiment without fear of complex coding.</p>
+                                        <p className="text-[17px] text-foreground/75 leading-relaxed">Vibe Coding is an inclusive, human-centered approach to building with technology using AI-assisted creation, natural language and intuition-driven problem solving, and clear human intent. This approach enables beginners and non-tech users to build and experiment without fear of complex coding.</p>
                                     </div>
                                     <div className="bg-muted/20 p-6 rounded-2xl border">
                                         <h4 className="font-bold text-lg mb-3 flex items-center gap-2"><Pilcrow className="h-5 w-5 text-primary"/>Prompt Writing as a Skill</h4>
-                                        <p className="text-base text-foreground/75 leading-relaxed">Prompt writing is taught as a communication and problem-solving skill. Participants learn: writing clear, structured, goal-oriented prompts for content, creativity, learning, and building. Human originality and review remain central throughout.</p>
+                                        <p className="text-[17px] text-foreground/75 leading-relaxed">Prompt writing is taught as a communication and problem-solving skill. Participants learn: writing clear, structured, goal-oriented prompts for content, creativity, learning, and building. Human originality and review remain central throughout.</p>
                                     </div>
                                 </div>
                                 <div className="bg-primary/5 p-6 rounded-2xl border border-primary/20">
@@ -280,11 +280,11 @@ export default function ProgramSyllabusPage() {
                                 <AccordionContent className="pt-6 space-y-4 border-x border-b border-destructive/20 px-6 pb-6 rounded-b-xl">
                                     <h4 className="font-bold text-foreground">Important Notice for All Participants</h4>
                                     <p className="text-foreground/80">The Core Curriculum with a primary focus on <strong>Prompt Writing & Responsible AI is mandatory</strong> for all participants, irrespective of the selected track.</p>
-                                    <ul className="list-disc list-inside space-y-2 text-foreground/75 text-base leading-relaxed">
+                                    <ul className="list-disc list-inside space-y-2 text-foreground/75 text-[17px] leading-relaxed">
                                         <li><strong>Technical participants</strong> will complete the full curriculum, including Vibe Coding.</li>
                                         <li><strong>Non-technical participants</strong> will focus on Prompt Writing for content creation, research support, and documentation, along with Responsible AI practices.</li>
                                     </ul>
-                                     <p className="text-foreground/80 text-base leading-relaxed"><strong>Vibe Coding is optional for non-technical participants</strong> and may be skipped upon prior written intimation to the program team.</p>
+                                     <p className="text-foreground/80 text-[17px] leading-relaxed"><strong>Vibe Coding is optional for non-technical participants</strong> and may be skipped upon prior written intimation to the program team.</p>
                                     <p className="font-bold text-primary pt-2">Completion of the applicable mandatory core curriculum is required to continue and progress within the Sangini Udaan : EmpowerFly program.</p>
                                 </AccordionContent>
                             </AccordionItem>
@@ -294,7 +294,7 @@ export default function ProgramSyllabusPage() {
 
                         <div className="text-center space-y-8 py-10">
                              <p className="text-2xl font-bold font-headline text-primary italic">"Choose your path. Build with confidence. Lead with purpose. Grow responsibly."</p>
-                            <Card className="text-sm sm:text-base text-muted-foreground p-6 bg-muted/30 text-left border-dashed border-2 leading-relaxed">
+                            <Card className="text-base sm:text-[17px] text-muted-foreground p-6 bg-muted/30 text-left border-dashed border-2 leading-relaxed">
                                 <p><strong className="text-foreground font-bold">Program Assurance & Evolution:</strong> All AI tools and methodologies used align with current industry standards and responsible AI principles. The program emphasizes ethical, inclusive, and future-ready use of technology. Tools may be updated periodically to stay aligned with evolving industry needs, ensuring minimal disruption to learning outcomes and participant experience.</p>
                             </Card>
                         </div>

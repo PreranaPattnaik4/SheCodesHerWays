@@ -187,7 +187,7 @@ export default function SanginiUdaanPage() {
                                                 <CardTitle className="text-2xl">{path.title}</CardTitle>
                                             </CardHeader>
                                             <CardContent className="flex-grow">
-                                                <p className="text-base md:text-[17px] leading-relaxed text-foreground/80">{path.description}</p>
+                                                <p className="text-[17px] md:text-lg leading-relaxed text-foreground/80">{path.description}</p>
                                             </CardContent>
                                             <CardFooter>
                                                 <Button asChild>
@@ -214,21 +214,21 @@ export default function SanginiUdaanPage() {
                                     <CardContent className="space-y-8">
                                         <div>
                                             <h3 className="font-bold text-lg mb-2 flex items-center gap-2"><Lightbulb className="h-5 w-5 text-primary"/>What This Means</h3>
-                                            <p className="text-base md:text-[17px] leading-relaxed">Vibe Coding, Prompt Writing & Responsible AI are not separate tracks. They are core foundations integrated across all Sangini Udaan : EmpowerFly programs, adapted to each learner’s journey and background.</p>
+                                            <p className="text-[17px] md:text-lg leading-relaxed">Vibe Coding, Prompt Writing & Responsible AI are not separate tracks. They are core foundations integrated across all Sangini Udaan : EmpowerFly programs, adapted to each learner’s journey and background.</p>
                                         </div>
                                         <div className="grid md:grid-cols-2 gap-8">
                                             <div>
                                                 <h4 className="font-semibold mb-2 flex items-center gap-2"><Code className="h-5 w-5 text-primary"/>Vibe Coding Explained</h4>
-                                                <p className="text-base leading-relaxed text-foreground/80">An inclusive, human-centered approach to building with technology using AI-assisted creation, natural language, and intuition-driven problem-solving. It enables beginners and non-tech users to build and experiment without fear of complex code.</p>
+                                                <p className="text-[17px] leading-relaxed text-foreground/80">An inclusive, human-centered approach to building with technology using AI-assisted creation, natural language, and intuition-driven problem-solving. It enables beginners and non-tech users to build and experiment without fear of complex code.</p>
                                             </div>
                                             <div>
                                                 <h4 className="font-semibold mb-2 flex items-center gap-2"><Pilcrow className="h-5 w-5 text-primary"/>Prompt Writing as a Core Life Skill</h4>
-                                                <p className="text-base leading-relaxed text-foreground/80">Taught as a communication and problem-solving skill, not just a technical concept. Participants learn to write clear, goal-oriented prompts for content, creativity, learning, and planning, while keeping human originality central.</p>
+                                                <p className="text-[17px] leading-relaxed text-foreground/80">Taught as a communication and problem-solving skill, not just a technical concept. Participants learn to write clear, goal-oriented prompts for content, creativity, learning, and planning, while keeping human originality central.</p>
                                             </div>
                                         </div>
                                         <div>
                                             <h4 className="font-semibold mb-2 flex items-center gap-2"><BrainCircuit className="h-5 w-5 text-primary"/>Responsible AI Foundation</h4>
-                                            <p className="text-base leading-relaxed text-foreground/80">A mandatory foundation covering human-centered AI usage, transparency, bias awareness, data privacy, and accountability. Ethical AI practices are applied through real projects and scenarios.</p>
+                                            <p className="text-[17px] leading-relaxed text-foreground/80">A mandatory foundation covering human-centered AI usage, transparency, bias awareness, data privacy, and accountability. Ethical AI practices are applied through real projects and scenarios.</p>
                                         </div>
                                     </CardContent>
                                 </Card>
@@ -328,7 +328,7 @@ export default function SanginiUdaanPage() {
                                 {programFaqData.map((faq, index) => (
                                   <AccordionItem value={`item-${index}`} key={index}>
                                     <AccordionTrigger className="text-left text-lg font-semibold">{faq.question}</AccordionTrigger>
-                                    <AccordionContent className="text-base text-foreground/80">
+                                    <AccordionContent className="text-[17px] text-foreground/80 leading-relaxed">
                                       {faq.answer}
                                     </AccordionContent>
                                   </AccordionItem>

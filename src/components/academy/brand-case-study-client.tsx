@@ -63,8 +63,8 @@ export default function BrandCaseStudyClient({ brandItem }: { brandItem: RealBra
                 {brandItem.name}
               </h1>
               <p className="text-lg font-semibold text-primary">{brandItem.tagline}</p>
-              <p className="text-lg text-foreground/80 leading-relaxed">{brandItem.summary}</p>
-              <p className="text-sm sm:text-base text-muted-foreground pt-2">
+              <p className="text-lg sm:text-xl text-foreground/80 leading-relaxed">{brandItem.summary}</p>
+              <p className="text-base sm:text-[17px] text-muted-foreground pt-2">
                 <span className="font-semibold text-foreground">Current study focus:</span>{' '}
                 {brandItem.developmentStage}
               </p>
@@ -107,11 +107,11 @@ export default function BrandCaseStudyClient({ brandItem }: { brandItem: RealBra
               >
                 <div className="space-y-2.5">
                   <h3 className="font-headline text-xl font-bold text-foreground">{stage.stage}</h3>
-                  <p className="text-base sm:text-[17px] text-foreground/85 leading-relaxed">
+                  <p className="text-[17px] sm:text-lg text-foreground/85 leading-relaxed">
                     {stage.lesson}
                   </p>
                 </div>
-                <div className="pt-4 border-t border-border/70 text-base">
+                <div className="pt-4 border-t border-border/70 text-[17px]">
                   <span className="font-semibold text-primary">Key Takeaway: </span>
                   <span className="text-muted-foreground">{stage.takeaway}</span>
                 </div>
@@ -129,7 +129,7 @@ export default function BrandCaseStudyClient({ brandItem }: { brandItem: RealBra
                 Practical Assignment: {brandItem.practicalAssignment.title}
               </h2>
             </div>
-            <p className="text-base text-muted-foreground leading-relaxed">
+            <p className="text-[17px] text-muted-foreground leading-relaxed">
               Check off each step below as you build your own real-world brand draft.
             </p>
 
@@ -183,10 +183,10 @@ export default function BrandCaseStudyClient({ brandItem }: { brandItem: RealBra
                   Brand Module Deliverables
                 </h2>
               </div>
-              <p className="text-base text-muted-foreground leading-relaxed">
+              <p className="text-[17px] text-muted-foreground leading-relaxed">
                 Every real-brand track documents seven structured resources for aspiring founders:
               </p>
-              <ul className="space-y-2.5 text-base text-foreground/85">
+              <ul className="space-y-2.5 text-[17px] text-foreground/85">
                 {brandItem.deliverables.map((item, idx) => (
                   <li key={item} className="flex items-start gap-2.5">
                     <span className="font-mono text-xs font-bold text-primary mt-0.5">
@@ -238,7 +238,7 @@ export default function BrandCaseStudyClient({ brandItem }: { brandItem: RealBra
                   <p className="font-headline text-xl font-bold text-foreground group-hover:text-primary transition-colors">
                     {b.name}
                   </p>
-                  <p className="text-sm text-primary font-medium">{b.tagline}</p>
+                  <p className="text-base text-primary font-medium">{b.tagline}</p>
                 </div>
                 <ArrowRight className="h-5 w-5 text-muted-foreground group-hover:text-primary shrink-0" />
               </Link>

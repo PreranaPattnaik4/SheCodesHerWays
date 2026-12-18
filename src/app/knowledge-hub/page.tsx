@@ -86,7 +86,7 @@ export default function KnowledgeHubPage() {
               <h2 className="font-headline text-2xl sm:text-3xl font-bold text-foreground">
                 SheCodesHerWay Learning Academy
               </h2>
-              <p className="text-base sm:text-lg leading-relaxed text-muted-foreground">
+              <p className="text-lg sm:text-xl leading-relaxed text-muted-foreground">
                 A structured journey from learning to employment, entrepreneurship and leadership—spanning
                 Communication, AI, Design, Career Readiness, Freelancing, Startups, Branding,
                 App &amp; Product Building, Finance, and Global Scaling.
@@ -246,7 +246,7 @@ function ResourceCard({ item, featured = false }: { item: ResourceItem, featured
       </div>
       <CardHeader className="p-6">
         <CardTitle className="text-2xl font-bold leading-tight group-hover:text-primary transition-colors">{item.title}</CardTitle>
-        <CardDescription className="line-clamp-3 mt-4 text-base leading-relaxed">{item.description}</CardDescription>
+        <CardDescription className="line-clamp-3 mt-4 text-[17px] leading-relaxed">{item.description}</CardDescription>
       </CardHeader>
       <CardContent className="px-6 pb-6 flex-grow text-xs text-muted-foreground flex items-center gap-4">
         {item.readTime && <span className="flex items-center gap-1 font-medium"><Clock className="h-3 w-3" /> {item.readTime}</span>}

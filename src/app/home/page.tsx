@@ -81,10 +81,10 @@ export default function Home() {
                         <CardContent className="space-y-4 flex-grow flex flex-col p-6 py-4">
                             <div>
                                 <p className="font-semibold text-lg flex items-center gap-2"><LogoIcon className="h-6 w-6 text-primary"/> Chat with {brand.appName}</p>
-                                <p className="text-base md:text-lg leading-relaxed text-foreground/80 mt-2">
+                                <p className="text-[17px] md:text-lg leading-relaxed text-foreground/80 mt-2">
                                     Starting something new can feel overwhelming — and that’s okay. You don’t need to have everything figured out before you begin. {brand.appName} is here to help you take your first step.
                                 </p>
-                                <p className="text-base md:text-lg leading-relaxed text-foreground/80 mt-2">
+                                <p className="text-[17px] md:text-lg leading-relaxed text-foreground/80 mt-2">
                                     Start by simply interacting with our AI guide. You can ask anything related to this platform, programs, learning paths, or next steps — and she will gently guide you forward.
                                 </p>
                                 <p className="font-semibold text-primary italic mt-4">

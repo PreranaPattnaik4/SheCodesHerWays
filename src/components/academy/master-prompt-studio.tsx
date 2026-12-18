@@ -73,7 +73,7 @@ export default function MasterPromptStudio() {
         <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground mb-3">
           Consistent Standards, Three Phases & Master Prompt
         </h2>
-        <p className="text-lg text-muted-foreground leading-relaxed">
+        <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed">
           Every module prioritizes practical execution and real deliverables—moving learners cleanly
           across tech, AI, design, freelancing, communication, startups, finance, and leadership.
         </p>
@@ -94,8 +94,8 @@ export default function MasterPromptStudio() {
                 {String(sec.num).padStart(2, '0')}
               </span>
               <div>
-                <h4 className="font-bold text-base text-foreground">{sec.title}</h4>
-                <p className="text-sm text-muted-foreground mt-1 leading-relaxed">{sec.content}</p>
+                <h4 className="font-bold text-[17px] text-foreground">{sec.title}</h4>
+                <p className="text-base text-muted-foreground mt-1 leading-relaxed">{sec.content}</p>
               </div>
             </div>
           ))}
@@ -114,11 +114,11 @@ export default function MasterPromptStudio() {
           <div className="divide-y divide-border">
             {ACADEMY_PHASES.map((p) => (
               <div key={p.phase} className="py-4 first:pt-0 last:pb-0">
-                <h4 className="font-bold text-base text-foreground">
+                <h4 className="font-bold text-[17px] text-foreground">
                   {p.phase} · <span className="font-medium text-primary">{p.subtitle}</span>
                 </h4>
-                <p className="text-base text-muted-foreground mt-1 leading-relaxed">{p.focus}</p>
-                <p className="text-sm text-primary/90 mt-2 font-medium">
+                <p className="text-[17px] text-muted-foreground mt-1 leading-relaxed">{p.focus}</p>
+                <p className="text-base text-primary/90 mt-2 font-medium">
                   {p.departments.join(' · ')}
                 </p>
               </div>
@@ -140,8 +140,8 @@ export default function MasterPromptStudio() {
                   {item.step}
                 </span>
                 <div>
-                  <span className="font-semibold text-base text-foreground">{item.title}</span>
-                  <span className="text-base text-muted-foreground"> — {item.desc}</span>
+                  <span className="font-semibold text-[17px] text-foreground">{item.title}</span>
+                  <span className="text-[17px] text-muted-foreground leading-relaxed"> — {item.desc}</span>
                 </div>
               </li>
             ))}
@@ -159,7 +159,7 @@ export default function MasterPromptStudio() {
             <h3 className="font-headline text-2xl font-bold text-foreground">
               Master Prompt Generator
             </h3>
-            <p className="text-base text-muted-foreground mt-1 leading-relaxed">
+            <p className="text-[17px] text-muted-foreground mt-1 leading-relaxed">
               Select any department and tutorial topic to configure and copy the official
               SheCodesHerWay Master Prompt.
             </p>

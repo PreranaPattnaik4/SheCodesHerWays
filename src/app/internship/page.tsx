@@ -94,7 +94,7 @@ export default function InternshipPage() {
                                                 <item.icon className="h-8 w-8" />
                                             </div>
                                             <p className="font-semibold text-foreground/90">{item.text}</p>
-                                            {item.description && <p className="text-sm text-muted-foreground leading-relaxed">{item.description}</p>}
+                                            {item.description && <p className="text-base text-muted-foreground leading-relaxed">{item.description}</p>}
                                         </div>
                                     ))}
                                 </div>
@@ -118,7 +118,7 @@ export default function InternshipPage() {
                                                 <domain.icon className="h-8 w-8" />
                                             </div>
                                             <h3 className="text-xl font-bold font-headline">{domain.title}</h3>
-                                            <p className="mt-2 text-foreground/80 text-base leading-relaxed">{domain.description}</p>
+                                            <p className="mt-2 text-foreground/80 text-[17px] leading-relaxed">{domain.description}</p>
                                         </CardContent>
                                     </Card>
                                 ))}
@@ -141,7 +141,7 @@ export default function InternshipPage() {
                                         </div>
                                         <div>
                                             <h3 className="font-semibold text-lg">{gain.title}</h3>
-                                            <p className="text-foreground/80 text-base leading-relaxed">{gain.description}</p>
+                                            <p className="text-foreground/80 text-[17px] leading-relaxed">{gain.description}</p>
                                         </div>
                                     </Card>
                                 ))}

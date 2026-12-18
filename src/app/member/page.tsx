@@ -204,7 +204,7 @@ Join the community and grow with us!
                             {benefit.title}
                           </CardTitle>
                           {benefit.desc && (
-                            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed pt-1">
+                            <p className="text-base sm:text-[17px] text-muted-foreground leading-relaxed pt-1">
                               {benefit.desc}
                             </p>
                           )}
@@ -283,7 +283,7 @@ Join the community and grow with us!
                   <span className="font-bold text-xs sm:text-sm uppercase tracking-wider block text-amber-800 dark:text-amber-300">
                     ⚠️ IMPORTANT NOTICE
                   </span>
-                  <p className="text-xs sm:text-sm leading-relaxed">
+                  <p className="text-sm sm:text-base leading-relaxed">
                     This membership card is solely for community identification and recognition as a member of SheCodesHerWays. <strong className="font-semibold underline underline-offset-2">It is not valid for any money transactions, payments, financial services, or commercial claims.</strong> Any misuse or fraudulent claim is strictly prohibited.
                   </p>
                 </div>
@@ -485,7 +485,7 @@ Join the community and grow with us!
               <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground mb-3">
                 What&apos;s Next?
               </h2>
-              <p className="text-muted-foreground text-base sm:text-lg">
+              <p className="text-muted-foreground text-lg sm:text-xl">
                 After becoming a member, you can:
               </p>
             </div>
@@ -560,7 +560,7 @@ Join the community and grow with us!
             </DialogDescription>
           </DialogHeader>
 
-          <div className="py-2 text-center text-muted-foreground text-base leading-relaxed space-y-3">
+          <div className="py-2 text-center text-muted-foreground text-[17px] leading-relaxed space-y-3">
             <p className="font-medium text-foreground">
               You are now an official member of the SheCodesHerWays community.
             </p>

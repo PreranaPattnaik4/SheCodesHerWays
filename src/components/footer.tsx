@@ -12,7 +12,7 @@ export default function Footer() {
           {/* About Section */}
           <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
             <Logo />
-            <p className="mt-4 max-w-md text-base leading-relaxed text-secondary-foreground/80">
+            <p className="mt-4 max-w-md text-base md:text-[17px] leading-relaxed text-secondary-foreground/80">
               {brand.mission}
             </p>
              <p className="mt-4 text-xs text-secondary-foreground/60">

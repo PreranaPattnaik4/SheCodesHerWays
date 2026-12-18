@@ -39,7 +39,7 @@ export default function ProgramOverview() {
                 <p className="mt-4 max-w-2xl mx-auto text-lg text-primary">
                     "{brand.programTagline}"
                 </p>
-                <p className="mt-4 max-w-3xl mx-auto text-lg md:text-xl leading-relaxed text-foreground/80">
+                <p className="mt-4 max-w-3xl mx-auto text-xl leading-relaxed text-foreground/80">
                     Our flagship mentorship and empowerment program designed to build confidence, connection, and career readiness for women in technology and creative fields.
                 </p>
             </div>
@@ -65,7 +65,7 @@ export default function ProgramOverview() {
                              <CardTitle>{item.title}</CardTitle>
                         </CardHeader>
                         <CardContent className="flex-grow">
-                            <p className="text-base leading-relaxed text-foreground/80">{item.description}</p>
+                            <p className="text-[17px] md:text-lg leading-relaxed text-foreground/80">{item.description}</p>
                         </CardContent>
                     </Card>
                 ))}

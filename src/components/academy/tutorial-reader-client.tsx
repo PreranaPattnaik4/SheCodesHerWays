@@ -189,7 +189,7 @@ export default function TutorialReaderClient({
             {lesson.overviewSummary}
           </p>
 
-          <p className="mt-4 text-sm sm:text-base text-muted-foreground">
+          <p className="mt-4 text-base sm:text-[17px] text-muted-foreground">
             <span className="font-semibold text-foreground">Target audience:</span>{' '}
             {lesson.targetAudience}
           </p>
@@ -207,8 +207,8 @@ export default function TutorialReaderClient({
                 1. Prerequisites
               </h2>
             </div>
-            <p className="text-sm text-muted-foreground mb-3">What you should know before starting</p>
-            <ul className="space-y-2.5 text-base text-foreground/85 leading-relaxed">
+            <p className="text-base text-muted-foreground mb-3">What you should know before starting</p>
+            <ul className="space-y-2.5 text-[17px] text-foreground/85 leading-relaxed">
               {lesson.prerequisites.map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
                   <span className="h-1.5 w-1.5 rounded-full bg-primary mt-2.5 shrink-0" />
@@ -225,8 +225,8 @@ export default function TutorialReaderClient({
                 2. Learning Objectives
               </h2>
             </div>
-            <p className="text-sm text-muted-foreground mb-3">What you will be able to do after this lesson</p>
-            <ul className="space-y-2.5 text-base text-foreground/85 leading-relaxed">
+            <p className="text-base text-muted-foreground mb-3">What you will be able to do after this lesson</p>
+            <ul className="space-y-2.5 text-[17px] text-foreground/85 leading-relaxed">
               {lesson.learningObjectives.map((obj) => (
                 <li key={obj} className="flex items-start gap-2.5">
                   <CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-0.5" />
@@ -245,7 +245,7 @@ export default function TutorialReaderClient({
               3. Introduction & Why This Matters
             </h2>
           </div>
-          <div className="space-y-4 text-base sm:text-lg text-foreground/85 leading-relaxed">
+          <div className="space-y-4 text-[17px] sm:text-lg text-foreground/85 leading-relaxed">
             {lesson.introduction.map((para, i) => (
               <p key={i}>{para}</p>
             ))}
@@ -277,14 +277,14 @@ export default function TutorialReaderClient({
                 </h3>
               </div>
 
-              <p className="text-base sm:text-[17px] text-foreground/85 leading-relaxed">{mod.concept}</p>
+              <p className="text-[17px] sm:text-lg text-foreground/85 leading-relaxed">{mod.concept}</p>
 
               {mod.terminology && mod.terminology.length > 0 && (
                 <div className="bg-secondary/30 border border-border/70 rounded-xl p-4 sm:p-5">
                   <p className="text-xs font-semibold uppercase tracking-wider text-foreground mb-3">
                     Key Terms Explained Simply
                   </p>
-                  <dl className="space-y-2.5 text-base leading-relaxed">
+                  <dl className="space-y-2.5 text-[17px] leading-relaxed">
                     {mod.terminology.map((t) => (
                       <div key={t.term}>
                         <dt className="font-bold text-foreground inline">{t.term}: </dt>
@@ -301,7 +301,7 @@ export default function TutorialReaderClient({
                 </p>
                 <ol className="space-y-2.5">
                   {mod.steps.map((step, sIdx) => (
-                    <li key={sIdx} className="flex items-start gap-3 text-base sm:text-[17px] leading-relaxed text-foreground/85">
+                    <li key={sIdx} className="flex items-start gap-3 text-[17px] sm:text-lg leading-relaxed text-foreground/85">
                       <span className="font-mono tabular-nums text-xs font-bold text-primary bg-primary/10 w-6 h-6 rounded-md flex items-center justify-center shrink-0 mt-0.5">
                         {sIdx + 1}
                       </span>
@@ -392,7 +392,7 @@ export default function TutorialReaderClient({
 
           <ol className="space-y-2.5 pt-2">
             {lesson.practicalDemonstration.steps.map((step, i) => (
-              <li key={i} className="flex items-start gap-3 text-base sm:text-[17px] leading-relaxed text-foreground/85">
+              <li key={i} className="flex items-start gap-3 text-[17px] sm:text-lg leading-relaxed text-foreground/85">
                 <span className="font-mono text-xs font-bold text-primary mt-1.5">
                   {String(i + 1).padStart(2, '0')}.
                 </span>
@@ -452,8 +452,8 @@ export default function TutorialReaderClient({
               <h3 className="font-semibold text-lg text-foreground">
                 {lesson.miniProject.title}
               </h3>
-              <p className="text-base text-muted-foreground leading-relaxed">{lesson.miniProject.objective}</p>
-              <ol className="space-y-2 text-base leading-relaxed text-foreground/85 list-decimal list-inside">
+              <p className="text-[17px] text-muted-foreground leading-relaxed">{lesson.miniProject.objective}</p>
+              <ol className="space-y-2 text-[17px] leading-relaxed text-foreground/85 list-decimal list-inside">
                 {lesson.miniProject.steps.map((step, i) => (
                   <li key={i}>{step}</li>
                 ))}
@@ -463,7 +463,7 @@ export default function TutorialReaderClient({
               <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-2">
                 Project Outputs
               </p>
-              <ul className="space-y-1.5 text-base text-foreground/85">
+              <ul className="space-y-1.5 text-[17px] text-foreground/85">
                 {lesson.miniProject.deliverables.map((deliv) => (
                   <li key={deliv} className="flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
@@ -485,7 +485,7 @@ export default function TutorialReaderClient({
                   9. Knowledge Check
                 </h2>
               </div>
-              <p className="text-base text-muted-foreground">
+              <p className="text-[17px] text-muted-foreground">
                 Test your understanding with instant answer explanations.
               </p>
             </div>
@@ -589,7 +589,7 @@ export default function TutorialReaderClient({
                 const open = !!revealedShortAnswers[idx];
                 return (
                   <div key={idx} className="rounded-xl border border-border bg-muted/20 p-4 space-y-2">
-                    <p className="font-medium text-sm text-foreground">{sa.question}</p>
+                    <p className="font-medium text-base text-foreground">{sa.question}</p>
                     <button
                       type="button"
                       onClick={() =>
@@ -600,7 +600,7 @@ export default function TutorialReaderClient({
                       {open ? 'Hide Sample Answer' : 'Show Sample Answer'}
                     </button>
                     {(open || false) && (
-                      <p className="text-sm text-foreground/85 pt-1 border-t border-border/50">
+                      <p className="text-base text-foreground/85 pt-1 border-t border-border/50 leading-relaxed">
                         <span className="font-semibold text-foreground">Sample answer: </span>
                         {sa.sampleAnswer}
                       </p>
@@ -628,7 +628,7 @@ export default function TutorialReaderClient({
                     <p className="font-semibold text-base text-foreground">{res.title}</p>
                     <span className="text-xs font-mono text-primary">{res.type}</span>
                   </div>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{res.description}</p>
+                  <p className="text-base text-muted-foreground leading-relaxed">{res.description}</p>
                 </div>
               ))}
             </div>
@@ -649,7 +649,7 @@ export default function TutorialReaderClient({
                 11. Further Learning
               </h2>
             </div>
-            <p className="text-sm text-muted-foreground">Recommended next tutorials to continue your path</p>
+            <p className="text-base text-muted-foreground">Recommended next tutorials to continue your path</p>
             <div className="divide-y divide-border/70">
               {furtherTutorials.map((next) => (
                 <Link

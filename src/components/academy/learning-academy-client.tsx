@@ -158,7 +158,7 @@ export default function LearningAcademyClient() {
               <h1 className="font-headline text-4xl sm:text-5xl lg:text-[3.25rem] font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
                 From Learning to Employment, Entrepreneurship &amp; Leadership.
               </h1>
-              <p className="mt-5 text-lg sm:text-xl text-foreground/80 leading-relaxed max-w-xl">
+              <p className="mt-5 text-xl text-foreground/80 leading-relaxed max-w-xl">
                 Explore {totalTutorials} hands-on tutorials organized around women’s real goals—career
                 readiness, independent freelancing, AI literacy, graphic design, startup building,
                 branding, finance, and global leadership.
@@ -240,7 +240,7 @@ export default function LearningAcademyClient() {
               <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">
                 Three Primary Goals of SheCodesHerWay
               </h2>
-              <p className="text-lg text-muted-foreground mt-2 leading-relaxed">
+              <p className="text-lg sm:text-xl text-muted-foreground mt-2 leading-relaxed">
                 Every tutorial across our 10 departments serves one or more of these three outcomes:
                 preparing women for organisations, launching independent businesses, and building lasting financial and leadership independence.
               </p>
@@ -279,17 +279,17 @@ export default function LearningAcademyClient() {
                     <h3 className="font-headline text-2xl font-bold text-foreground mb-2">
                       {journey.title}
                     </h3>
-                    <p className="text-base font-medium text-primary mb-3 leading-snug">{journey.subtitle}</p>
-                    <p className="text-base text-muted-foreground leading-relaxed mb-5">
+                    <p className="text-[17px] font-medium text-primary mb-3 leading-snug">{journey.subtitle}</p>
+                    <p className="text-[17px] sm:text-lg text-muted-foreground leading-relaxed mb-5">
                       {journey.description}
                     </p>
                     <ul className="space-y-2 mb-6 border-t border-border/60 pt-4">
                       {journey.outcomes.map((outcome) => (
                         <li
                           key={outcome}
-                          className="text-sm text-foreground/80 flex items-start gap-2"
+                          className="text-base text-foreground/80 flex items-start gap-2"
                         >
-                          <CheckCircle2 className="h-3.5 w-3.5 text-primary shrink-0 mt-0.5" />
+                          <CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-1" />
                           <span>{outcome}</span>
                         </li>
                       ))}
@@ -356,7 +356,7 @@ export default function LearningAcademyClient() {
                 <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">
                   {AI_BUSINESS_BUILDER_PROGRAMME.title} — {AI_BUSINESS_BUILDER_PROGRAMME.subtitle}
                 </h2>
-                <p className="text-base sm:text-lg text-foreground/80 mt-3 leading-relaxed">
+                <p className="text-lg sm:text-xl text-foreground/80 mt-3 leading-relaxed">
                   {AI_BUSINESS_BUILDER_PROGRAMME.description}
                 </p>
               </div>
@@ -398,7 +398,7 @@ export default function LearningAcademyClient() {
                       <h3 className="font-headline text-lg font-bold text-foreground group-hover:text-primary transition-colors">
                         {item.title}
                       </h3>
-                      <p className="text-sm text-muted-foreground mt-1.5 leading-relaxed">
+                      <p className="text-base text-muted-foreground mt-1.5 leading-relaxed">
                         {item.summary}
                       </p>
                     </div>
@@ -423,7 +423,7 @@ export default function LearningAcademyClient() {
               <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">
                 Start With Our First 10 Vibe Coding &amp; Prototype Tutorials
               </h2>
-              <p className="text-lg text-muted-foreground mt-2 leading-relaxed">
+              <p className="text-lg sm:text-xl text-muted-foreground mt-2 leading-relaxed">
                 A practical launch path covering vibe coding, startup user flows, Google AI Studio,
                 Lovable, Bolt.new, v0, GitHub versioning, debugging, and live deployment.
               </p>
@@ -594,11 +594,11 @@ export default function LearningAcademyClient() {
                       <h3 className="font-headline text-xl sm:text-2xl font-bold text-foreground group-hover:text-primary transition-colors leading-snug">
                         {dept.title}
                       </h3>
-                      <p className="mt-2.5 text-base text-foreground/75 leading-relaxed line-clamp-2">
+                      <p className="mt-2.5 text-[17px] sm:text-lg text-foreground/75 leading-relaxed line-clamp-2">
                         {dept.purpose}
                       </p>
                       {dept.learningOutcomes[0] && (
-                        <p className="mt-2 text-sm text-muted-foreground line-clamp-1">
+                        <p className="mt-2 text-base text-muted-foreground line-clamp-1">
                           Outcome: {dept.learningOutcomes[0]}
                         </p>
                       )}
@@ -663,7 +663,7 @@ export default function LearningAcademyClient() {
                         <h3 className="font-headline text-2xl sm:text-3xl font-bold text-foreground">
                           {dept.title}
                         </h3>
-                        <p className="text-base sm:text-lg text-muted-foreground mt-2 max-w-3xl leading-relaxed">
+                        <p className="text-lg sm:text-xl text-muted-foreground mt-2 max-w-3xl leading-relaxed">
                           <span className="font-semibold text-foreground">Purpose:</span>{' '}
                           {dept.purpose}
                         </p>
@@ -674,17 +674,17 @@ export default function LearningAcademyClient() {
                         <p className="text-xs font-semibold uppercase tracking-wider text-primary mb-2">
                           Key Learning Outcomes
                         </p>
-                        <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-sm text-foreground/85">
+                        <ul className="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-base text-foreground/85">
                           {dept.learningOutcomes.map((outcome) => (
                             <li key={outcome} className="flex items-start gap-2">
-                              <CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+                              <CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-1" />
                               <span>{outcome}</span>
                             </li>
                           ))}
                         </ul>
                       </div>
                     )}
-                    <p className="mt-4 pt-4 border-t border-border/60 text-sm sm:text-base text-foreground/80 leading-relaxed">
+                    <p className="mt-4 pt-4 border-t border-border/60 text-base sm:text-lg text-foreground/80 leading-relaxed">
                       <span className="font-semibold text-primary">{dept.practicalLabel}:</span>{' '}
                       {dept.practicalSummary}
                     </p>
@@ -770,7 +770,7 @@ export default function LearningAcademyClient() {
             <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">
               Learn Through Real Brands
             </h2>
-            <p className="text-lg text-muted-foreground mt-2 leading-relaxed">
+            <p className="text-lg sm:text-xl text-muted-foreground mt-2 leading-relaxed">
               Study how real editorial, home fragrance, and botanical skincare brands move from
               initial concept to design, compliance, and launch.
             </p>
@@ -802,10 +802,10 @@ export default function LearningAcademyClient() {
                       <h3 className="font-headline text-2xl font-bold text-foreground">
                         {brandItem.name}
                       </h3>
-                      <p className="text-sm font-semibold text-primary mt-0.5">
+                      <p className="text-base font-semibold text-primary mt-0.5">
                         {brandItem.tagline}
                       </p>
-                      <p className="text-base text-muted-foreground mt-3 leading-relaxed">
+                      <p className="text-[17px] sm:text-lg text-muted-foreground mt-3 leading-relaxed">
                         {brandItem.summary}
                       </p>
                     </div>

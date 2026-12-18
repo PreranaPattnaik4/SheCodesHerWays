@@ -52,7 +52,7 @@ export default function ImpactGoals() {
                         <CardTitle className="pt-4">{goal.title}</CardTitle>
                     </CardHeader>
                     <CardContent>
-                        <p className="text-base md:text-[17px] leading-relaxed text-foreground/80">{goal.description}</p>
+                        <p className="text-lg leading-relaxed text-foreground/80">{goal.description}</p>
                     </CardContent>
                 </Card>
             ))}

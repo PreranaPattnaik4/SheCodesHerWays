@@ -394,14 +394,14 @@ export default function EntrepreneurPathClient() {
               <h1 className="font-headline text-4xl sm:text-5xl lg:text-[3.25rem] font-bold tracking-tight text-foreground leading-[1.1] max-w-2xl">
                 Your Entrepreneurial Journey Starts Here.
               </h1>
-              <p className="mt-4 text-base sm:text-lg font-semibold text-primary">
+              <p className="mt-4 text-lg sm:text-xl font-semibold text-primary">
                 Turn Your Ideas Into Opportunities. Build, Launch and Grow Your Business.
               </p>
-              <p className="mt-3 text-lg text-foreground/80 leading-relaxed max-w-xl">
+              <p className="mt-3 text-xl text-foreground/80 leading-relaxed max-w-xl">
                 Discover your potential, develop your business idea and gain the skills to become a
                 confident entrepreneur.
               </p>
-              <p className="mt-3 text-base text-muted-foreground leading-relaxed max-w-xl">
+              <p className="mt-3 text-lg text-muted-foreground leading-relaxed max-w-xl">
                 A practical learning journey designed to help women transform their ideas into
                 sustainable businesses—covering entrepreneurship fundamentals, business planning,
                 financial management, branding, marketing, and AI-powered modern businesses.
@@ -479,7 +479,7 @@ export default function EntrepreneurPathClient() {
             <h2 className="font-headline text-3xl sm:text-4xl font-bold text-foreground">
               Entrepreneurial Learning Path
             </h2>
-            <p className="text-lg text-muted-foreground mt-2 leading-relaxed">
+            <p className="text-lg sm:text-xl text-muted-foreground mt-2 leading-relaxed">
               Follow each stage sequentially from discovering your strengths to launching an AI-enabled venture.
             </p>
           </div>
@@ -546,7 +546,7 @@ export default function EntrepreneurPathClient() {
                     <h3 className="font-headline text-2xl sm:text-3xl font-bold text-foreground">
                       {stage.title}
                     </h3>
-                    <p className="text-base sm:text-lg text-muted-foreground mt-2 leading-relaxed">
+                    <p className="text-lg sm:text-xl text-muted-foreground mt-2 leading-relaxed">
                       {stage.summary}
                     </p>
                   </div>
@@ -555,7 +555,7 @@ export default function EntrepreneurPathClient() {
                     <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
                       Stage Deliverable
                     </p>
-                    <p className="text-sm font-semibold text-primary mt-1 max-w-xs">
+                    <p className="text-base font-semibold text-primary mt-1 max-w-xs">
                       {stage.deliverable}
                     </p>
                   </div>
@@ -586,7 +586,7 @@ export default function EntrepreneurPathClient() {
                               />
                             )}
                           </h4>
-                          <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
+                          <p className="text-base text-muted-foreground mt-2 leading-relaxed">
                             {mod.outcome}
                           </p>
                         </div>
@@ -614,7 +614,7 @@ export default function EntrepreneurPathClient() {
             <h3 className="font-headline text-2xl sm:text-3xl font-bold text-foreground">
               Continue Into AI Business Builder &amp; All 10 Departments
             </h3>
-            <p className="text-base sm:text-lg text-muted-foreground mt-2 leading-relaxed">
+            <p className="text-lg sm:text-xl text-muted-foreground mt-2 leading-relaxed">
               Ready to assemble your full Business Opportunity Report, Brand Identity, Website Prototype, and Launch Plan? Explore the full Learning Academy catalogue.
             </p>
           </div>

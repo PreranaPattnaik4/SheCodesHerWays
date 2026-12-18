@@ -63,7 +63,7 @@ export default function WhatWeOffer() {
                              <p className="mt-4 text-lg text-foreground/90 font-semibold italic">
                                 “{brand.programTagline}”
                             </p>
-                             <p className="mt-4 text-lg leading-relaxed text-foreground/80">
+                             <p className="mt-4 text-lg md:text-xl leading-relaxed text-foreground/80">
                                 A supportive, women-led empowerment journey designed to help you rise with confidence and fly beyond limits.
                             </p>
                         </div>
@@ -71,7 +71,7 @@ export default function WhatWeOffer() {
                             {keyHighlights.map((item, index) => (
                                 <div key={index} className="flex items-start gap-3">
                                     <item.icon className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
-                                    <p className="text-base md:text-lg text-foreground/90">{item.text}</p>
+                                    <p className="text-[17px] md:text-lg text-foreground/90">{item.text}</p>
                                 </div>
                             ))}
                         </div>
@@ -107,7 +107,7 @@ export default function WhatWeOffer() {
                             <CardDescription>{offering.subtitle}</CardDescription>
                         </CardHeader>
                         <CardContent className="flex-grow">
-                            <p className="text-base md:text-[17px] leading-relaxed text-foreground/80">{offering.description}</p>
+                            <p className="text-lg leading-relaxed text-foreground/80">{offering.description}</p>
                         </CardContent>
                         <CardFooter className="justify-center">
                             <Button asChild>
